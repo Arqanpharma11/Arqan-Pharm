@@ -1,0 +1,28 @@
+name: Arqan customer insights
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-customer-insights.py'
+      - '.github/workflows/arqan-customer-insights.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/arqan-customer-insights.yml'
+  schedule:
+    - cron: '43 17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  insights:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/arqan-customer-insights.py --test
+      - name: Read public comment topic totals only
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+        run: python3 scripts/arqan-customer-insights.py
