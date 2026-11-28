@@ -1,0 +1,16 @@
+name: Arqan FAQ reply checks
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-facebook-reply-drafts.py'
+      - '.github/workflows/arqan-facebook-reply-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/arqan-facebook-reply-drafts.py
