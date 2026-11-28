@@ -1,0 +1,29 @@
+name: Arqan page capability audit
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-page-capabilities.py'
+      - '.github/workflows/arqan-page-capabilities.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/arqan-page-capabilities.py'
+      - '.github/workflows/arqan-page-capabilities.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m py_compile scripts/arqan-page-capabilities.py
+          python3 scripts/arqan-page-capabilities.py --test
+      - name: Verify page capabilities
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+        run: python3 scripts/arqan-page-capabilities.py
