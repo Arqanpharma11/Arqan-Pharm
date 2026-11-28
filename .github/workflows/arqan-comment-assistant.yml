@@ -1,0 +1,36 @@
+name: Arqan comment assistant
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-comment-replies.py'
+      - '.github/workflows/arqan-comment-assistant.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/arqan-comment-replies.py'
+      - '.github/workflows/arqan-comment-assistant.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [audit, live]
+        default: audit
+permissions:
+  contents: read
+concurrency:
+  group: arqan-comment-assistant
+  cancel-in-progress: false
+jobs:
+  assistant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/arqan-comment-replies.py --test
+      - name: Check eligible comments
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          REPLY_MODE: ${{ inputs.mode || 'audit' }}
+        run: python3 scripts/arqan-comment-replies.py
