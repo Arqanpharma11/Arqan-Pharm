@@ -1,0 +1,33 @@
+name: Arqan Messenger reply assistant
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-messenger-replies.py'
+      - '.github/workflows/arqan-messenger-replies.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/arqan-messenger-replies.py'
+      - '.github/workflows/arqan-messenger-replies.yml'
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arqan-messenger-replies
+  cancel-in-progress: false
+jobs:
+  assistant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/arqan-messenger-replies.py --test
+      - name: Process inbound FAQ inquiries
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          REPLY_MODE: ${{ github.event_name == 'schedule' && 'live' || 'audit' }}
+        run: python3 scripts/arqan-messenger-replies.py
