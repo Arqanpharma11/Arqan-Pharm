@@ -1,0 +1,32 @@
+name: Arqan service health monitor
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-service-health.py'
+      - '.github/workflows/arqan-service-health.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/arqan-service-health.py'
+      - '.github/workflows/arqan-service-health.yml'
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arqan-service-health
+  cancel-in-progress: false
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/arqan-service-health.py --test
+      - name: Check live service health
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+        run: python3 scripts/arqan-service-health.py
