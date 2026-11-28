@@ -1,7 +1,7 @@
 """Configure Messenger greeting only; preserve existing menus and webhook integrations."""
 import os,json,sys,urllib.request,urllib.error
 PAGE="734225076447525"
-GREETING="أهلاً بيك في أركان فارم 💚 لتسجيل صيدليتك ومراجعة الخصومات وتوافر الأصناف، تفضل بزيارة منصتنا الرسمية."
+GREETING="أهلاً بيك في أركان فارم. لتسجيل صيدليتك ومراجعة الخصومات وتوافر الأصناف، تفضل بزيارة منصتنا الرسمية."
 def main():
     if "--test" in sys.argv:
         assert len(GREETING)<=160
@@ -18,7 +18,7 @@ def main():
     try:
         if call("me?fields=id").get("id")!=PAGE:
             print("Identity mismatch");return 1
-        path=PAGE+"/messenger_profile"
+        path="me/messenger_profile"
         desired={"locale":"default","text":GREETING}
         before=call(path+"?fields=greeting").get("data",[])
         greetings=before[0].get("greeting",[]) if before else []
