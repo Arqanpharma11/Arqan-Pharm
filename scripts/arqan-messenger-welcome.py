@@ -1,7 +1,7 @@
 """Configure Messenger greeting only; preserve existing menus and webhook integrations."""
 import os,json,sys,urllib.request,urllib.error
 PAGE="734225076447525"
-GREETING="أهلاً بيك في أركان فارم. لتسجيل صيدليتك ومراجعة الخصومات وتوافر الأصناف، تفضل بزيارة منصتنا الرسمية."
+GREETING="أهلاً بك في أركان فارم. يسعدنا مساعدتك في تسجيل صيدليتك والوصول إلى منصتنا."
 def main():
     if "--test" in sys.argv:
         assert len(GREETING)<=160
@@ -24,8 +24,9 @@ def main():
         greetings=before[0].get("greeting",[]) if before else []
         if not isinstance(greetings,list):
             print("Unrecognized greeting; no write");return 1
-        updated=[g for g in greetings if g.get("locale")!="default"]+[desired]
+        updated=[{"locale":g["locale"],"text":g["text"]} for g in greetings if g.get("locale")!="default" and "locale" in g and "text" in g]+[desired]
         if desired not in greetings:
+            print("Attempting greeting write; locale count:",len(updated))
             result=call(path,{"greeting":updated})
             if result.get("result")!="success" and result.get("success") is not True:
                 print("Write not confirmed");return 1
