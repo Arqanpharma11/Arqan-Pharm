@@ -22,7 +22,7 @@ def main():
     def check(name,url,predicate,auth=False):
         start=time.monotonic()
         try:
-            req=urllib.request.Request(url,headers={"Authorization":"Bearer "+token} if auth else {})
+            req=urllib.request.Request(url,headers={"Authorization":"Bearer "+token,"Accept":"application/json"} if auth else {"User-Agent":"Arqan-Service-Health/1.1","Accept":"application/json","Cache-Control":"no-cache"})
             with urllib.request.urlopen(req,timeout=12) as r:data=json.load(r)
             report[name]={"ok":bool(predicate(data)),"probe_ms":round((time.monotonic()-start)*1000)}
             return data
@@ -32,6 +32,10 @@ def main():
                 try:detail=json.load(e).get("error",{})
                 except (ValueError,OSError):pass
             report[name]={"ok":False,"http":e.code,"code":detail.get("code"),"subcode":detail.get("error_subcode")}
+            if not auth and e.code in (401,403,429):
+                report[name]["diagnosis"]="probe_denied_or_rate_limited; actual reply health unknown"
+            if auth and detail.get("code")==190:
+                report[name]["diagnosis"]="token rejected or expired; authorization renewal may be needed"
         except (OSError,ValueError,TypeError,KeyError):
             report[name]={"ok":False,"error":"probe_failed"}
         return {}
@@ -47,6 +51,6 @@ def main():
     with open(os.environ.get("GITHUB_STEP_SUMMARY",os.devnull),"a",encoding="utf-8") as f:
         f.write("## Arqan service health\n\n| Probe | Result | Probe latency |\n|---|---|---|\n")
         for k,v in report.items():f.write(f"| {k} | {'PASS' if v['ok'] else 'FAIL'} | {v.get('probe_ms','n/a')} ms |\n")
-        f.write("\nRead-only probes. Worker token validity and actual reply latency are not measured.\n")
+        f.write("\nRead-only probes. A blocked Worker probe is not proof of downtime. Worker token validity and actual reply latency are not measured.\n")
     return 0 if ok else 1
 if __name__=="__main__":sys.exit(main())
