@@ -4,6 +4,10 @@ on:
     paths:
       - 'scripts/arqan-marketing-readiness.py'
       - '.github/workflows/arqan-marketing-readiness.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/arqan-marketing-readiness.yml'
   workflow_dispatch:
     inputs:
       mode:
@@ -30,9 +34,9 @@ jobs:
           python3 -m py_compile scripts/arqan-marketing-readiness.py
           READINESS_MODE=drafts python3 scripts/arqan-marketing-readiness.py
       - name: Execute selected page preparation
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event_name == 'push')
         env:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
-          READINESS_MODE: ${{ inputs.mode }}
+          READINESS_MODE: ${{ github.event_name == 'push' && 'intro' || inputs.mode }}
         run: python3 scripts/arqan-marketing-readiness.py
