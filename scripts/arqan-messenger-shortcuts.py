@@ -15,13 +15,18 @@ def main():
         with urllib.request.urlopen(req,timeout=25) as response:return json.load(response)
     try:
         if call("me?fields=id").get("id")!=PAGE:return 1
-        path=PAGE+"/messenger_profile"
+        path="me/messenger_profile"
         data=call(path+"?fields=persistent_menu").get("data",[])
         old=data[0].get("persistent_menu",[]) if data else []
         if not isinstance(old,list):return 1
         if old:
             print("Existing menu preserved; manual review required")
             return 1
+        profile=call(path+"?fields=get_started").get("data",[])
+        if not any(d.get("get_started") for d in profile):
+            result=call(path,{"get_started":{"payload":"ARQAN_GET_STARTED"}})
+            if result.get("result")!="success" and result.get("success") is not True:
+                print("Get started write not confirmed");return 1
         result=call(path,{"persistent_menu":[MENU]})
         if result.get("result")!="success" and result.get("success") is not True:return 1
         data=call(path+"?fields=persistent_menu").get("data",[])
