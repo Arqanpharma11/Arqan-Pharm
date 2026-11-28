@@ -1,0 +1,38 @@
+name: Arqan Facebook page readiness
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-marketing-readiness.py'
+      - '.github/workflows/arqan-marketing-readiness.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Audit page, prepare FAQ drafts, or publish one official introduction
+        type: choice
+        options:
+          - audit
+          - drafts
+          - intro
+        default: audit
+permissions:
+  contents: read
+concurrency:
+  group: arqan-marketing
+  cancel-in-progress: false
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate code and drafts
+        run: |
+          python3 -m py_compile scripts/arqan-marketing-readiness.py
+          READINESS_MODE=drafts python3 scripts/arqan-marketing-readiness.py
+      - name: Execute selected page preparation
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          READINESS_MODE: ${{ inputs.mode }}
+        run: python3 scripts/arqan-marketing-readiness.py
