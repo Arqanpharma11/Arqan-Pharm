@@ -24,7 +24,7 @@ def main():
         print(json.dumps({"intro":INTRO,"faq":FAQ,"website":SITE},ensure_ascii=False))
         return 0
     token=os.environ.get("META_PAGE_ACCESS_TOKEN","")
-    if os.environ.get("META_PAGE_ID")!=PAGE or not token or mode not in ("audit","intro"):
+    if os.environ.get("META_PAGE_ID")!=PAGE or not token or mode not in ("audit","intro","analytics"):
         print("Invalid configuration"); return 1
     def call(path, body=None):
         req=urllib.request.Request("https://graph.facebook.com/v27.0/"+path, data=None if body is None else urllib.parse.urlencode(body).encode(), headers={"Authorization":"Bearer "+token})
@@ -41,6 +41,19 @@ def main():
         if not isinstance(posts,list) or feed.get("paging",{}).get("next"):
             print("Feed incomplete"); return 1
         print("Official website confirmed; posts examined:",len(posts))
+        if mode=="analytics":
+            totals={"posts":len(posts),"reactions":0,"comments":0,"shares":0,"measured":0}
+            for p in posts[:20]:
+                post=str(p.get("id",""))
+                if not re.fullmatch(PAGE+r"_[0-9]+",post):
+                    continue
+                metrics=call(post+"?fields=reactions.limit(0).summary(true),comments.limit(0).summary(true),shares")
+                for key in ("reactions","comments"):
+                    totals[key]+=int(metrics.get(key,{}).get("summary",{}).get("total_count",0))
+                totals["shares"]+=int(metrics.get("shares",{}).get("count",0))
+                totals["measured"]+=1
+            print("Aggregate engagement:",json.dumps(totals))
+            return 0
         if mode=="audit":
             print("Audit only; no writes."); return 0
         existing=next((p for p in posts if p.get("message")==INTRO),None)
