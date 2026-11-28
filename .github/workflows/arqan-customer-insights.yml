@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/arqan-customer-insights.yml'
+      - 'scripts/arqan-customer-insights.py'
   schedule:
     - cron: '43 17 * * *'
   workflow_dispatch:
