@@ -1,0 +1,30 @@
+name: Arqan Messenger welcome
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-messenger-welcome.py'
+      - '.github/workflows/arqan-messenger-welcome.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/arqan-messenger-welcome.py'
+      - '.github/workflows/arqan-messenger-welcome.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arqan-messenger-settings
+  cancel-in-progress: false
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/arqan-messenger-welcome.py --test
+      - name: Configure and verify greeting
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+        run: python3 scripts/arqan-messenger-welcome.py
