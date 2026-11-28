@@ -10,7 +10,7 @@ on:
       - 'scripts/arqan-messenger-replies.py'
       - '.github/workflows/arqan-messenger-replies.yml'
   schedule:
-    - cron: '47 * * * *'
+    - cron: '4-59/5 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,5 +29,5 @@ jobs:
         env:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
-          REPLY_MODE: ${{ github.event_name == 'schedule' && 'live' || 'audit' }}
+          REPLY_MODE: ${{ (github.event_name == 'schedule' || github.event_name == 'push') && 'live' || 'audit' }}
         run: python3 scripts/arqan-messenger-replies.py
