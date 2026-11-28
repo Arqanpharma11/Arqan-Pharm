@@ -1,0 +1,41 @@
+name: Arqan organic marketing
+on:
+  pull_request:
+    paths:
+      - 'scripts/arqan-marketing-organic.py'
+      - '.github/workflows/arqan-marketing-organic.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: arqan-marketing
+  cancel-in-progress: false
+jobs:
+  marketing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate publisher and duplicate guards
+        run: |
+          python3 -m py_compile scripts/arqan-marketing-organic.py
+          python3 - <<'PY'
+          import runpy
+          m=runpy.run_path("scripts/arqan-marketing-organic.py")
+          choose=m["choose"]
+          day="2026-11-28"
+          first=choose([],day)
+          assert first and "utm_source=facebook" in first
+          assert choose([{"created_time":day+"T08:00:00+0000"}],day) is None
+          assert choose([{"message":first}],day) != first
+          assert choose([{"message":x+"\n"+m["LINK"]} for x in m["MESSAGES"]],day) is None
+          PY
+      - name: Publish organic post
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: v27.0
+        run: python3 scripts/arqan-marketing-organic.py
