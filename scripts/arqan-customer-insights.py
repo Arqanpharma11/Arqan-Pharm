@@ -15,7 +15,10 @@ def main():
     token=os.environ.get("META_PAGE_ACCESS_TOKEN","")
     if not token or os.environ.get("META_PAGE_ID")!=PAGE:
         print("Invalid configuration");return 1
+    endpoint="initial"
     def get(path):
+        nonlocal endpoint
+        endpoint="published_posts" if "/published_posts?" in path else "comments"
         req=urllib.request.Request("https://graph.facebook.com/v27.0/"+path,headers={"Authorization":"Bearer "+token})
         with urllib.request.urlopen(req,timeout=20) as response:
             return json.load(response)
@@ -32,7 +35,12 @@ def main():
         print(json.dumps({"posts_sampled":len(posts["data"]),"comments_sampled":len(comments),"topics":aggregate(comments),"truncated":partial},ensure_ascii=False))
         return 0
     except urllib.error.HTTPError as e:
-        print("Meta HTTP",e.code);return 1
+        try:
+            err=json.load(e).get("error",{})
+            print("Meta diagnostic:",json.dumps({"endpoint":endpoint,"http":e.code,"code":err.get("code"),"subcode":err.get("error_subcode"),"type":err.get("type")}))
+        except (ValueError,TypeError,OSError):
+            print("Meta HTTP",e.code,"endpoint",endpoint)
+        return 1
     except (ValueError,OSError,KeyError,TypeError):
         print("Read failed");return 1
 if __name__=="__main__":
