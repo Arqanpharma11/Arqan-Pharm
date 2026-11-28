@@ -7,18 +7,26 @@ def main():
     token=os.environ.get("META_PAGE_ACCESS_TOKEN","")
     page=os.environ.get("META_PAGE_ID","")
     mode=os.environ.get("BRAND_MODE","check")
-    if page!=PAGE or not token or mode not in ("check","profile","cover"):
+    if page!=PAGE or not token or mode not in ("check","profile","cover","description"):
         print("Invalid configuration"); return 1
     def call(path, data=None):
         req=urllib.request.Request("https://graph.facebook.com/v27.0/"+path, data=None if data is None else urllib.parse.urlencode(data).encode(), headers={"Authorization":"Bearer "+token})
         with urllib.request.urlopen(req,timeout=30) as response:
             return json.load(response)
     try:
-        before=call(page+"?fields=id,cover,picture")
+        before=call(page+"?fields=id,cover,picture,about,website")
         if str(before.get("id"))!=PAGE:
             print("Page identity mismatch"); return 1
         if mode=="check":
             print("Page branding read successful. No writes."); return 0
+        if mode=="description":
+            about="أركان فارم | منصة إلكترونية لتجهيز طلبات الصيدليات المرخصة بأسعار الجملة، ومراجعة الخصومات وتوافر الأصناف."
+            website="https://arqanpharma11.github.io/Arqan-Pharm/"
+            result=call(page,{"about":about,"website":website})
+            after=call(page+"?fields=id,about,website")
+            ok=after.get("about")==about and str(after.get("website","")).rstrip("/")==website.rstrip("/")
+            print("Page description and website verified:",ok)
+            return 0 if ok else 1
         asset=ROOT+ASSETS[mode]
         with urllib.request.urlopen(asset,timeout=20) as response:
             if response.read(8)!=b"\x89PNG\r\n\x1a\n":
