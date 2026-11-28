@@ -17,6 +17,7 @@ on:
           - audit
           - drafts
           - intro
+          - analytics
         default: audit
 permissions:
   contents: read
