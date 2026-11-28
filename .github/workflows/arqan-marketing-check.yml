@@ -10,6 +10,10 @@ on:
         description: Graph API version shown in Meta Explorer (e.g. v25.0)
         required: true
         type: string
+      test_publish:
+        description: Create one unpublished test post (no public publication)
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -22,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate Python
-        run: python3 -m py_compile scripts/arqan-marketing-check.py
+        run: python3 -m py_compile scripts/arqan-marketing-*.py
       - name: Validate draft generator
         run: python3 scripts/arqan-marketing-draft.py
       - name: Check Meta page identity
@@ -32,3 +36,10 @@ jobs:
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
           META_GRAPH_VERSION: ${{ inputs.graph_version }}
         run: python3 scripts/arqan-marketing-check.py
+      - name: Test unpublished post permission
+        if: github.event_name == 'workflow_dispatch' && inputs.test_publish
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          META_GRAPH_VERSION: ${{ inputs.graph_version }}
+        run: python3 scripts/arqan-marketing-publish-test.py
