@@ -21869,6 +21869,7 @@ ${window.location.href}
             } else {
                 cart = {}; persistState(KEYS.CART, cart); renderPharmacistCatalog(); renderPharmacistCart();
                 showToast('تم إتمام الأوردر بنجاح! يمكنك متابعة حالته من خانة متابعة الأوردرات.');
+                try { window.ArqanInvoiceUI?.afterOrder(record.id); } catch (_) { /* optional UI only */ }
             }
         }
 
@@ -22909,5 +22910,6 @@ ${url}`);
 })();
 </script>
 
+<script src="./assets/arkan-invoice-ui.js?v=1"></script>
 </body>
 </html>
