@@ -1222,6 +1222,13 @@ window.arkanFirebaseReady=(function(){
                 </div>
             </div>
 
+            <div id="arkan-cart-invoice-send" hidden class="no-print" style="padding:12px 16px;background:#f0fdf4;border-bottom:1px solid #bbf7d0">
+                <div style="display:flex;flex-wrap:wrap;gap:8px">
+                    <button type="button" onclick="ArqanSendPreviewInvoice('admin')" style="flex:1 1 180px;min-height:46px;background:#087443;color:white;border-radius:12px;padding:10px;font-weight:800;cursor:pointer">إرسال الطلب للإدارة</button>
+                    <button type="button" onclick="ArqanSendPreviewInvoice('whatsapp')" style="flex:1 1 180px;min-height:46px;background:#166534;color:white;border-radius:12px;padding:10px;font-weight:800;cursor:pointer">إرسال الفاتورة عبر واتساب</button>
+                </div>
+                <p style="font-size:12px;color:#14532d;margin-top:6px">راجع الطلب ثم أكد الإرسال. واتساب يفتح رسالة الطلب الجاهزة إلى المخزن.</p>
+            </div>
             <!-- Printable Sheet -->
             <div id="invoice-printable-sheet" class="p-6 sm:p-8 space-y-5 bg-white text-arkan-dark">
                 <!-- Invoice Header -->
@@ -21992,6 +21999,8 @@ ${window.location.href}
 
         function openInvoiceSheetWithData(data) {
             document.getElementById('inv-modal-number').textContent = data.invNum;
+            const sendControls = document.getElementById('arkan-cart-invoice-send');
+            if (sendControls) sendControls.hidden = data.invNum !== 'معاينة غير معتمدة';
             document.getElementById('inv-modal-date').textContent = data.invDate;
             document.getElementById('inv-modal-pharm').textContent = data.pharmName || 'صيدلية';
             document.getElementById('inv-modal-doc').textContent = data.docName || '-';
@@ -22915,6 +22924,6 @@ ${url}`);
 </script>
 
 <script src="./assets/arkan-invoice-ui.js?v=1"></script>
-<script src="./assets/arkan-cart-invoice.js?v=1"></script>
+<script src="./assets/arkan-cart-invoice.js?v=2"></script>
 </body>
 </html>

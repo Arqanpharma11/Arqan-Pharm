@@ -10,4 +10,13 @@ window.ArqanPreviewCartInvoice=function(){
   if(!summary.lines.length){showToast('أضف الأصناف إلى السلة أولاً.','error');return;}
   openInvoiceSheetWithData({invNum:'معاينة غير معتمدة',invDate:new Date().toLocaleString('ar-EG'),pharmName:user?.pharmName,docName:user?.docName,address:user?.address,phone:user?.phone,payLabel:PAYMENT_LABELS[pharmPaymentMode],deliverySlot:getFormattedDeliverySlot(),lines:summary.lines,itemsCount:summary.itemsCount,totalPublic:summary.totalPublic,pharmProfit:summary.pharmProfit,totalClient:summary.totalClient});
 };
+window.ArqanSendPreviewInvoice=function(action){
+  if(action!=='admin'&&action!=='whatsapp')return;
+  const controls=document.getElementById('arkan-cart-invoice-send');
+  const portal=document.getElementById('pharmacist-portal-view');
+  if(!controls||controls.hidden||!portal||portal.classList.contains('hidden')||!currentSession?.user)return;
+  closeInvoicePrintModal();
+  if(action==='admin')completeOrderAndSendToAdmin();
+  else sendOrderDirectlyToWhatsApp();
+};
 })();
