@@ -33,7 +33,14 @@ def render(c,out):
 def validate(c):
     assert re.fullmatch(r"[a-z0-9_-]{3,80}",c["campaign_id"])
     with open("docs/pdf-master-4489-2026-11-23.csv",encoding="utf-8-sig") as f:assert any(x["Product_Name_PDF"]==c["product"] for x in csv.DictReader(f)), "Not in master catalog"
-    assert c["category"]=="cosmetic" and c["public_promotion_permitted"] is True and c["photo_verified"] is True and c["photo_rights_confirmed"] is True and c["official_logo_confirmed"] is True
+    assert c["category"] in {"cosmetic", "otc_medicine", "child_milk"}
+    if c["category"] != "cosmetic":
+        clearance = c["public_advertising_clearance"]
+        assert clearance["product"] == c["product"] and clearance["channel"] == "public_facebook"
+        assert clearance["approved_artwork"] == c["approved_artwork"]
+        assert clearance["reference"].strip() and clearance["source_url"].startswith("https://")
+        assert datetime.date.fromisoformat(clearance["valid_through"]) >= datetime.datetime.now(datetime.timezone.utc).date()
+    assert c["public_promotion_permitted"] is True and c["photo_verified"] is True and c["photo_rights_confirmed"] is True and c["official_logo_confirmed"] is True
     for k in ("stock_evidence","promotion_evidence","photo_evidence","market_evidence"):assert isinstance(c[k],str) and len(c[k].strip())>=12
     dt=datetime.datetime.fromisoformat(c["stock_checked_at"]);assert dt.tzinfo
     assert datetime.timedelta(0)<=datetime.datetime.now(datetime.timezone.utc)-dt<=datetime.timedelta(hours=24)
