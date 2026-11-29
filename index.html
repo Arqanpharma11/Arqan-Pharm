@@ -973,6 +973,7 @@ window.arkanFirebaseReady=(function(){
         </div>
         <!-- TAB A: CATALOG & CART -->
         <div id="pharm-tab-content-catalog" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-12 no-print"><button type="button" onclick="ArqanPreviewCartInvoice()" style="display:block;width:100%;min-height:48px;background:#087443;color:#fff;border:1px solid #065b35;border-radius:12px;font-weight:800;font-size:16px;padding:12px;cursor:pointer">📋 تحويل السلة إلى فاتورة — معاينة وطباعة</button></div>
 
             <!-- Left Column (8 Cols): Payment Terms + Search + Catalog Table -->
             <div class="lg:col-span-8 space-y-4">
@@ -1148,6 +1149,7 @@ window.arkanFirebaseReady=(function(){
 
                         <!-- Action Buttons -->
                         <div class="pt-3 space-y-2 no-print">
+                            <button type="button" onclick="ArqanPreviewCartInvoice()" style="display:block;width:100%;min-height:48px;background:#087443;color:#fff;border:1px solid #065b35;border-radius:12px;font-weight:800;font-size:16px;padding:12px;cursor:pointer">📋 تحويل السلة إلى فاتورة — معاينة وطباعة</button>
                             <button type="button" onclick="completeOrderAndSendToAdmin()"
                                 class="w-full bg-arkan-dark hover:bg-arkan-primary text-arkan-sand hover:text-white font-black text-xs sm:text-sm py-3 px-4 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all cursor-pointer border border-arkan-bronze/40">
                                 <span>✅ إتمام الأوردر وإرساله للإدارة</span>
@@ -22913,5 +22915,6 @@ ${url}`);
 </script>
 
 <script src="./assets/arkan-invoice-ui.js?v=1"></script>
+<script src="./assets/arkan-cart-invoice.js?v=1"></script>
 </body>
 </html>
