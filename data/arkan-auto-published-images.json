@@ -37424,6 +37424,22 @@
       "sha256": "d4fc49972871089e7b9d650333ef21cf56dc69652897930273d61d4fea94dc1e",
       "matchReason": "catalog_name_and_pack_details_checked_against_retailer_listing_and_image_ocr"
     },
+    "3763": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/3763.webp",
+      "source": "mymedicinemart.com",
+      "sourcePage": "https://mymedicinemart.com/product/mounjaro-7-5mg/",
+      "originalImageUrl": "https://mymedicinemart.com/wp-content/uploads/2025/06/Mounjaro-7.5-mg.jpg",
+      "catalogName": "مونجارو7.5",
+      "englishName": "Mounjaro",
+      "title": "Mounjaro مونجارو7.5",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "multi_source_2",
+      "sha256": "3573f015e9a387bd4cdff6fa95093b27d4e5e0cb50e7ed7950fa860a6477c6eb",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "3764": {
       "catalogName": "موندو كريم",
       "title": "Mondo Topical Skin Care Cream",
