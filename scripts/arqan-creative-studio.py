@@ -50,6 +50,8 @@ def publish(c,out):
     for p in prev["data"]:
         if mark in p.get("message",""):print("Existing campaign:",p.get("permalink_url"));return
     caption=c["product"]+" | أركان فارم\nللصيدليات المرخصة: اكتشف تفاصيل الصنف ضمن كتالوج أركان فارم.\nhttps://arqanpharma11.github.io/Arqan-Pharm/?utm_source=facebook&utm_medium=organic&"+mark
+    if c.get("caption"):
+        caption = c["caption"].strip() + "\nhttps://arqanpharma11.github.io/Arqan-Pharm/?utm_source=facebook&utm_medium=organic&" + mark
     boundary=uuid.uuid4().hex;parts=[]
     for k,v in {"caption":caption,"published":"true"}.items():parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode())
     parts.append(f"--{boundary}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"campaign.png\"\r\nContent-Type: image/png\r\n\r\n".encode()+out.read_bytes()+b"\r\n")
@@ -61,7 +63,14 @@ def main():
     out=pathlib.Path("creative-output/campaign.png");out.parent.mkdir(exist_ok=True)
     if args.test:
         render({"product":"معاينة تصميم — غير مخصصة للنشر","pack_photo":"og-preview.png","logo":"icon-192.png"},out);print("Render test passed; preview only");return
-    c=json.loads(safe(args.campaign).read_text());validate(c);render(c,out)
+    c=json.loads(safe(args.campaign).read_text());validate(c)
+    if c.get("approved_artwork"):
+        out = safe(c["approved_artwork"])
+        with Image.open(out) as artwork:
+            assert artwork.format == "PNG" and artwork.size == (1080, 1080)
+            artwork.verify()
+    else:
+        render(c,out)
     if args.publish:publish(c,out)
 if __name__=="__main__":
     try:main()
