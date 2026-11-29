@@ -1,0 +1,18 @@
+name: Update Prettier post artwork
+on:
+  push:
+    branches: [main]
+    paths: ['campaign-revisions/prettier-winter-v2.jpg']
+permissions:
+  contents: read
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace and verify the existing photo
+        env:
+          PAGE: ${{ secrets.META_PAGE_ID }}
+          PAGE_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+        run: python3 campaign-revisions/update_prettier.py
