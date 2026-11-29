@@ -1,9 +1,9 @@
 """Publish a branded platform-awareness photo; no stock or drug claims."""
 import os,json,urllib.request,urllib.parse,urllib.error,uuid,sys,pathlib
 PAGE="734225076447525"
-CAPTION="للصيدليات المرخصة | أركان فارم\nتصفح كتالوج الأصناف وجهّز احتياجات صيدليتك من مكان واحد.\nاكتشف المنصة: https://arqanpharma11.github.io/Arqan-Pharm/?utm_source=facebook&utm_medium=organic&utm_campaign=arqan_catalog_intro"
+CAPTION="بتحضّر طلبية الصيدلية؟ ابدأ بالأصناف اللي محتاج تجدّدها.\nافتح كتالوج أركان فارم، وابحث باسم الصنف، وراجع العبوة وحدّد الكمية. ولما تخلّص، راجع طلبيتك وابعتها من بوابة الصيدلي.\nللصيدليات المرخّصة في مصر.\nhttps://arqanpharma11.github.io/Arqan-Pharm/?utm_source=facebook&utm_medium=organic&utm_campaign=catalog-order-guide-20261129"
 def main():
-    photo=pathlib.Path("og-preview.png").read_bytes()
+    photo=pathlib.Path("campaign-revisions/catalog-order-guide.png").read_bytes()
     assert photo.startswith(b"\x89PNG\r\n\x1a\n")
     if "--test" in sys.argv:return
     token=os.environ["META_PAGE_ACCESS_TOKEN"]
@@ -17,7 +17,7 @@ def main():
     prev=call(PAGE+"/published_posts?fields=id,message,permalink_url&limit=100")
     assert "data" in prev
     for p in prev["data"]:
-        if "utm_campaign=arqan_catalog_intro" in p.get("message",""):
+        if "utm_campaign=catalog-order-guide-20261129" in p.get("message",""):
             print("Existing campaign:",p.get("permalink_url"));return
     b=uuid.uuid4().hex
     parts=[]
