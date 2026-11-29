@@ -32,9 +32,26 @@ jobs:
         with:
           name: creative-preview
           path: creative-output/campaign.png
+      - name: Import verified Facebook brand
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+        run: |
+          python3 scripts/arqan-brand-sync.py
+          echo "b78a0adf0c518af5aafb00d12a71733e02037809c61355d507364f2b1a13d54f  creative-output/page-brand.png" | sha256sum -c -
       - name: Render and publish verified campaign
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && hashFiles('marketing/creative-campaign.json') != ''
         env:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
-        run: python3 scripts/arqan-creative-studio.py --publish
+        run: |
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path("marketing/creative-campaign.json")
+          c=json.loads(p.read_text())
+          c["logo"]="creative-output/page-brand.png"
+          c["official_logo_confirmed"]=True
+          p.write_text(json.dumps(c,ensure_ascii=False))
+          PY
+          python3 scripts/arqan-creative-studio.py --publish
