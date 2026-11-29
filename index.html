@@ -957,7 +957,7 @@ window.arkanFirebaseReady=(function(){
                 <button type="button" id="arkan-notification-settings" class="bg-arkan-cream border border-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">🔔 الإشعارات</button>
                 <button type="button" id="pharm-view-tab-tracking" onclick="switchPharmPortalTab('tracking')"
                     class="bg-arkan-cream hover:bg-arkan-sand text-arkan-dark border border-arkan-sand px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5">
-                    <span>🚚 متابعة الأوردرات (التراكينج)</span>
+                    <span>📄 طلباتي وفواتيري</span>
                     <span id="pharm-my-orders-badge" class="num-en bg-arkan-primary text-white px-2 py-0.5 rounded-full text-[11px]">0</span>
                 </button>
             </div>
@@ -968,6 +968,9 @@ window.arkanFirebaseReady=(function(){
             </div>
         </div>
 
+        <div class="no-print" style="margin:0 0 16px">
+            <button type="button" onclick="switchPharmPortalTab('tracking')" style="display:block;width:100%;min-height:48px;background:#087443;color:#fff;border:1px solid #065b35;border-radius:12px;font-weight:800;font-size:16px;padding:12px;cursor:pointer">📄 فواتيري وطلباتي السابقة — عرض وتحميل الفاتورة</button>
+        </div>
         <!-- TAB A: CATALOG & CART -->
         <div id="pharm-tab-content-catalog" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
 
@@ -21921,9 +21924,8 @@ ${window.location.href}
                                 </p>
                             </div>
                             <div class="flex items-center gap-2">
-                                <button type="button" onclick="printSavedOrderInvoice(${o.id})"
-                                    class="bg-arkan-dark hover:bg-arkan-primary text-white px-4 py-2 rounded-xl text-xs font-extrabold shadow-sm cursor-pointer">
-                                    🖨️ طباعة الفاتورة
+                                <button type="button" onclick="printSavedOrderInvoice(${o.id})" style="display:inline-flex!important;min-height:44px;background:#087443;color:#fff;border-radius:12px;padding:10px 16px;font-weight:800;font-size:14px;cursor:pointer;align-items:center" >
+                                    📄 عرض وتحميل الفاتورة
                                 </button>
                                 ${st === 'pending' ? `<button type="button" onclick="requestOrderCancellation(${o.id})" class="bg-emerald-100 hover:bg-emerald-700 hover:text-white text-emerald-800 px-4 py-2 rounded-xl text-xs font-extrabold cursor-pointer">إلغاء الأوردر</button>` : ''}
                             </div>
