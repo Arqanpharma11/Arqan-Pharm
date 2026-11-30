@@ -37684,6 +37684,22 @@
       "manualVisualInspected": true,
       "matchReason": "product_pack_visually_checked_against_catalog_and_source_listing"
     },
+    "3784": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/3784.webp",
+      "source": "www.rosheta.com",
+      "sourcePage": "https://www.rosheta.com/en/3112/mepaclind",
+      "originalImageUrl": "https://www.rosheta.com/upload/025b3019161d9c5aa9ee5c40160aad0dd33b85813b7ab845dcc58712725ecd8f.jpg",
+      "catalogName": "ميباكليند300اقراص",
+      "englishName": "Mepaclind",
+      "title": "Mepaclind ميباكليند300اقراص",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "multi_source_2",
+      "sha256": "6dd9d103c018984665c2f941effde0d0029e509a0a6bef469f0c4c7540421c22",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "3785": {
       "catalogName": "ميباكو فينت شراب",
       "englishName": "Mepacovent Syrup",
@@ -42484,6 +42500,22 @@
       "attribution": "Azzam Pharmacy",
       "license": "external retailer image; rights not independently verified",
       "note": "Real retailer image URL; packaging pixels and remote availability not independently verified"
+    },
+    "4213": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/4213.webp",
+      "source": "media.gemini.media",
+      "sourcePage": "https://www.elconsolto.com/news/khadouk-fkalo/details/2021/8/23/2077622/يونيزيثرين-دواعي-الاستعمال-والموانع-والجرعات-والآثار-الجانبية",
+      "originalImageUrl": "https://media.gemini.media/img/large/2021/8/23/2021_8_23_20_41_21_621.jpg",
+      "catalogName": "يونيزيسرين500اقراص",
+      "englishName": "Unizithrin",
+      "title": "Unizithrin يونيزيسرين500اقراص",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "multi_source_2",
+      "sha256": "bf764c12ee951b9c7935fcf27d5afc9b123923117e4f47d0fd128069e5b89034",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
     },
     "4214": {
       "catalogName": "يونيفرسال كريم",
