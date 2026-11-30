@@ -7938,20 +7938,6 @@
       "sha256": "ff2577f4fef51bbb7907c0f1ed370f406f258c80e1ca56b3853e9f98a50703e6",
       "matchReason": "catalog_name_and_pack_details_checked_against_retailer_listing_and_image_ocr"
     },
-    "1298": {
-      "catalogName": "تادالاسيبى20 مج اقراص",
-      "englishName": "Tadalasby 20 mg 2 film coated tablets",
-      "title": "Tadalasby 20 mg 2 film coated tablets",
-      "url": "https://www.lotusonline.com/cdn/shop/files/3008942_processed.jpg?v=1767613897&width=750",
-      "source": "www.lotusonline.com",
-      "sourcePage": "https://www.lotusonline.com/products/tadalasby-20mg-4-tab",
-      "status": "candidate_preview",
-      "independentlyVerified": false,
-      "shownAsProductThumbnail": true,
-      "manualVisualInspected": true,
-      "matchReason": "visual_pack_and_source_title_review",
-      "note": "External preview. Reuse rights and live storefront delivery unconfirmed. Where source slug differs from packaging, pack count follows visible photo and official metadata."
-    },
     "1299": {
       "catalogName": "تادالونج20 مجم",
       "title": "Tadalong 20mg Tadalafil",
@@ -8088,21 +8074,6 @@
       "attribution": "Re3aya Pharmacy",
       "license": "external retailer image; rights not independently verified",
       "note": "Real retailer product image URL; exact pixels and availability not independently verified"
-    },
-    "1309": {
-      "catalogName": "تارجوماش12.5/160مجم قرص",
-      "englishName": "Targomash 12.5/160 mg Tablets",
-      "title": "Targomash Comb 160/12.5Mg 30Tab",
-      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_80a48861-9382-423b-8aa8-4d9a8fe11ffe.png?v=1795522195",
-      "sourcePage": "https://nourpharmacies.com/products/targomash-comb-160-12-5mg-30tab",
-      "source": "nourpharmacies.com",
-      "status": "candidate_preview",
-      "independentlyVerified": false,
-      "shownAsProductThumbnail": true,
-      "attribution": "Nour Pharmacies",
-      "sha256": "9dfddb840e11ab6e80fa4ebbd54d4981c25dcc75bee514f8ebdba9d2882064e2",
-      "manualVisualInspected": true,
-      "matchReason": "product_pack_visually_checked_against_catalog_and_source_listing"
     },
     "1310": {
       "catalogName": "تارجوماش12.5/80مجم قرص",
