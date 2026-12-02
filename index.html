@@ -1191,7 +1191,7 @@ window.arkanFirebaseReady=(function(){
                 </div>
             </div>
 
-            <div id="arkan-cart-invoice-send" hidden class="no-print" style="padding:12px 16px;background:#f0fdf4;border-bottom:1px solid #bbf7d0">
+            <div id="arqan-invoice-delivery-host"><div id="arqan-delivery-required" hidden class="no-print" style="padding:16px;background:#fffaf2;border-bottom:1px solid #e5d8c8;color:#38251f"><strong style="display:block;margin-bottom:8px">بيانات التسليم الإلزامية</strong><label for="arqan-delivery-address">عنوان الصيدلية بالتفصيل *</label><textarea id="arqan-delivery-address" required minlength="10" maxlength="500" rows="2" placeholder="المنطقة، الشارع، رقم العقار، علامة مميزة" style="display:block;width:100%;border:1px solid #bba083;border-radius:10px;padding:10px;background:white;color:#38251f"></textarea><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px"><label>تاريخ التسليم *<input type="date" id="arqan-delivery-date" required style="display:block;width:100%;border:1px solid #bba083;border-radius:10px;padding:8px;background:white;color:#38251f"></label><label>ساعة التسليم *<input type="time" id="arqan-delivery-time" required style="display:block;width:100%;border:1px solid #bba083;border-radius:10px;padding:8px;background:white;color:#38251f"></label></div><p id="arqan-delivery-error" role="alert" style="color:#a12620;font-weight:800;margin-top:6px"></p></div></div><div id="arkan-cart-invoice-send" hidden class="no-print" style="padding:12px 16px;background:#f0fdf4;border-bottom:1px solid #bbf7d0">
                 <div style="display:flex;flex-wrap:wrap;gap:8px">
                     <button type="button" onclick="ArqanSendPreviewInvoice('admin')" style="flex:1 1 180px;min-height:46px;background:#087443;color:white;border-radius:12px;padding:10px;font-weight:800;cursor:pointer">إرسال الطلب للإدارة</button>
                     <button type="button" onclick="ArqanSendPreviewInvoice('whatsapp')" style="flex:1 1 180px;min-height:46px;background:#166534;color:white;border-radius:12px;padding:10px;font-weight:800;cursor:pointer">إرسال الفاتورة عبر واتساب</button>
@@ -8946,6 +8946,7 @@ ${window.location.href}
         async function switchPortalLogout() {
             const wasAdmin = currentSession?.role === 'admin';
             currentSession = null;
+            window.ArqanDeliveryDetails?.reset();
             persistState(KEYS.SESSION, null);
             if (wasAdmin) { try { await firebase.auth().signOut(); } catch (err) { console.error(err); } }
             showGatewayView();
@@ -21711,6 +21712,7 @@ ${window.location.href}
         }
 
         function getFormattedDeliverySlot() {
+            if (window.ArqanDeliveryDetails?.slot()) return window.ArqanDeliveryDetails.slot();
             const day = document.getElementById('invoice-delivery-day')?.value || 'اليوم';
             const rawTime = document.getElementById('invoice-delivery-hour')?.value || '14:00';
             if (!rawTime) return day;
@@ -21731,7 +21733,8 @@ ${window.location.href}
             msg.push(`🏥 *الصيدلية:* ${user.pharmName}`);
             if (user.docName) msg.push(`👨‍⚕️ *المسؤول:* ${user.docName}`);
             if (user.phone) msg.push(`📞 *الموبايل:* ${user.phone}`);
-            if (user.address) msg.push(`📍 *العنوان:* ${user.address}`);
+            const deliveryAddress = window.ArqanDeliveryDetails?.address() || user.address;
+            if (deliveryAddress) msg.push(`📍 *العنوان:* ${deliveryAddress}`);
             msg.push(`💳 *نظام السداد:* ${payLabel}`);
             msg.push(`⏰ *وقت التسليم المطلوب:* ${deliverySlot}`);
             msg.push(`────────────────────`);
@@ -21759,7 +21762,7 @@ ${window.location.href}
                 pharmName: user.pharmName,
                 docName: user.docName || '',
                 phone: user.phone || '',
-                address: user.address || '',
+                address: window.ArqanDeliveryDetails?.address() || user.address || '',
                 deliverySlot: getFormattedDeliverySlot(),
                 payMode: pharmPaymentMode,
                 payLabel: PAYMENT_LABELS[pharmPaymentMode],
@@ -21785,6 +21788,7 @@ ${window.location.href}
             if (!summary.lines.length) { showToast('السلة فارغة! أضف أصنافاً للطلب أولاً.', 'error'); return; }
             if (!isMinimumOrderExempt(currentSession?.user) && summary.totalClient < 10000) { showToast('الحد الأدنى للفاتورة 10,000 جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }
             pendingOrderAction = action;
+            window.ArqanDeliveryDetails?.mountReview();
             const host = document.getElementById('order-review-items');
             host.innerHTML = summary.lines.map((line, index) => '<div class="py-3 border-b border-arkan-sand/70 last:border-0"><div class="flex justify-between gap-3"><div class="min-w-0"><p class="font-black text-arkan-dark">' + (index + 1) + '. ' + line.name + '</p><p dir="ltr" class="text-[10px] text-right ' + 'text-emerald-700 font-bold' + '">' + (line.englishName || '') + (line.englishVerified ? ' ✓' : '') + '</p><p class="text-[10px] text-slate-600 mt-1"><strong>الاستخدام:</strong> ' + (line.use || 'غير محدد') + '</p></div><div class="text-left shrink-0"><p class="font-black text-arkan-dark">' + fmtMoney(line.lineClient) + ' ج.م</p><p class="text-[10px] text-arkan-bronze">' + line.qty + ' × ' + fmtMoney(line.pharmPrice) + '</p></div></div></div>').join('');
             document.getElementById('order-review-count').textContent = summary.itemsCount;
@@ -21806,6 +21810,7 @@ ${window.location.href}
             const summary = calculateOrderSummary();
             if (!summary.lines.length) { closeOrderReview(); showToast('السلة فارغة. أعد إضافة الأصناف.', 'error'); return; }
             if (!isMinimumOrderExempt(currentSession?.user) && summary.totalClient < 10000) { closeOrderReview(); showToast('الحد الأدنى للفاتورة 10,000 جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }
+            if (!window.ArqanDeliveryDetails?.validate()) return;
             const whatsappText = action === 'whatsapp' ? buildWhatsAppOrderMessage(summary) : '';
             const record = saveOrderRecord(summary);
             if (action === 'print') {
@@ -21944,6 +21949,7 @@ ${window.location.href}
             document.getElementById('inv-modal-number').textContent = data.invNum;
             const sendControls = document.getElementById('arkan-cart-invoice-send');
             if (sendControls) sendControls.hidden = data.invNum !== 'معاينة غير معتمدة';
+            window.ArqanDeliveryDetails?.mountInvoice(data.invNum === 'معاينة غير معتمدة');
             document.getElementById('inv-modal-date').textContent = data.invDate;
             document.getElementById('inv-modal-pharm').textContent = data.pharmName || 'صيدلية';
             document.getElementById('inv-modal-doc').textContent = data.docName || '-';
@@ -22003,6 +22009,7 @@ ${window.location.href}
         }
 
         function triggerNativePrint() {
+            if (document.getElementById("inv-modal-number").textContent === "معاينة غير معتمدة" && !window.ArqanDeliveryDetails?.validate()) return;
             try {
                 window.focus();
                 window.print();
@@ -22012,6 +22019,7 @@ ${window.location.href}
         }
 
         function downloadInvoiceHTMLFile() {
+            if (document.getElementById('inv-modal-number').textContent === 'معاينة غير معتمدة' && !window.ArqanDeliveryDetails?.validate()) return;
             const sheetHtml = document.getElementById('invoice-printable-sheet').innerHTML;
             const fullDoc = `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -22446,7 +22454,7 @@ ${url}`);
     <div id="order-review-modal" class="hidden fixed inset-0 z-[70] bg-black/70 backdrop-blur-sm items-center justify-center p-3 sm:p-5 no-print" onclick="if(event.target===this)closeOrderReview()">
         <div class="bg-white rounded-3xl w-full max-w-2xl max-h-[92vh] overflow-hidden shadow-2xl border border-arkan-sand flex flex-col">
             <div class="bg-arkan-dark text-white px-5 py-4 flex items-center justify-between gap-3"><div><h3 id="order-review-title" class="font-black text-base">مراجعة الطلب</h3><p class="text-[11px] text-arkan-cream mt-1">راجع أسماء الأصناف والكميات والاستخدامات والإجمالي قبل التأكيد.</p></div><button type="button" onclick="closeOrderReview()" class="text-white text-2xl font-black px-2" aria-label="إغلاق">×</button></div>
-            <div id="order-review-items" class="p-4 overflow-y-auto flex-1 divide-y divide-arkan-sand/60"></div>
+            <div id="arqan-review-delivery-host" style="max-height:40vh;overflow:auto"></div><div id="order-review-items" class="p-4 overflow-y-auto flex-1 divide-y divide-arkan-sand/60"></div>
             <div class="p-4 bg-arkan-cream border-t border-arkan-sand space-y-3"><div class="flex items-center justify-between text-xs font-bold text-arkan-bronze"><span>إجمالي الوحدات: <strong id="order-review-count" class="num-en text-arkan-dark">0</strong></span><span>صافي الطلب: <strong id="order-review-total" class="num-en text-arkan-primary text-base">0.00 EGP</strong></span></div><div class="grid grid-cols-2 gap-2"><button type="button" onclick="closeOrderReview()" class="bg-white border border-arkan-sand text-arkan-dark rounded-xl py-3 text-xs font-black">رجوع للتعديل</button><button type="button" id="order-review-confirm-btn" onclick="confirmReviewedOrder()" class="bg-arkan-dark text-white rounded-xl py-3 text-xs font-black">تأكيد الطلب</button></div></div>
         </div>
     </div>
@@ -23037,5 +23045,36 @@ body>header button:not(#mobile-cart-trigger){border-radius:14px;min-height:42px;
 @media(max-width:720px){#arqan-premium-hero{min-height:0;border-radius:22px}.arqan-art-card{width:160px}#arqan-benefits article{min-height:75px}body>header>div{padding-block:10px}body>header button:not(#mobile-cart-trigger){min-height:36px;font-size:11px;padding:7px 10px}#pharmacist-portal-view{padding-inline:10px}#pharm-view-tab-catalog,#pharm-view-tab-tracking,#arkan-notification-settings{font-size:11px;min-height:40px;padding:8px 11px}#pharm-catalog-tbody td{padding-block:11px}#pharm-tab-content-catalog table th{padding-block:12px;font-size:11px}}
 }
 </style>
+<style id="arqan-contrast-delivery-v4">
+@media screen{
+#arqan-public-auth button[type=submit],#pharm-catalog-tbody button[onclick^="addPharmCartFromInput"]{background:linear-gradient(145deg,#fffaf1,#e7d1b4)!important;color:#38251f!important;-webkit-text-fill-color:#38251f!important;border:1px solid #bba083!important;box-shadow:0 3px 0 #ad8b65!important}
+#arqan-public-auth input,#arqan-public-auth input::placeholder{color:#38251f!important;-webkit-text-fill-color:#38251f!important;opacity:1}
+#arqan-public-auth button.bg-arkan-dark,#pharmacist-portal-view button.bg-arkan-dark,#pharmacist-portal-view button.bg-arkan-primary,#pharm-cart-sidebar button.bg-arkan-dark{color:#fff8ed!important;-webkit-text-fill-color:#fff8ed!important}
+#arqan-public-auth button[type=submit],#pharm-catalog-tbody button[onclick^="addPharmCartFromInput"]{color:#38251f!important;-webkit-text-fill-color:#38251f!important}
+#pharmacist-portal-view button.bg-arkan-cream,#pharmacist-portal-view button.bg-arkan-light,#pharmacist-portal-view button.bg-white,#pharmacist-portal-view select{color:#38251f!important;-webkit-text-fill-color:#38251f!important}
+#pharmacist-portal-view button.bg-emerald-700,#pharmacist-portal-view button.bg-emerald-600{color:white!important;-webkit-text-fill-color:white!important}
+#pharmacist-portal-view .text-arkan-bronze{color:#695141!important}
+#pharmacist-portal-view .bg-arkan-dark .text-arkan-sand,#pharmacist-portal-view .bg-arkan-dark .text-arkan-cream{color:#fff4e3!important}
+#arqan-delivery-required[hidden]{display:none!important}
+#arqan-delivery-required label{font-size:13px;font-weight:800;display:block}
+#arqan-delivery-required input,#arqan-delivery-required textarea{box-sizing:border-box;font:inherit;color:#38251f!important;-webkit-text-fill-color:#38251f!important}
+}
+@media print{#arqan-delivery-required{display:none!important}}
+</style>
+<script>
+(function(){
+'use strict';
+const el=id=>document.getElementById(id), box=el('arqan-delivery-required'),address=el('arqan-delivery-address'),date=el('arqan-delivery-date'),time=el('arqan-delivery-time'),err=el('arqan-delivery-error');
+if(!box||!address||!date||!time||!err)return;
+function today(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
+function slot(){return date.value&&time.value?date.value+' - الساعة '+time.value:'';}
+function mount(id,visible){el(id).appendChild(box);box.hidden=!visible;date.min=today();err.textContent='';}
+function sync(){if(el('inv-modal-number').textContent!=='معاينة غير معتمدة')return;el('inv-modal-addr').textContent=(address.value.trim()||'لم يتم إدخال العنوان')+' • '+(currentSession?.user?.phone||'');el('inv-modal-delivery').textContent=slot()||'لم يتم تحديد الموعد';}
+function validate(){date.min=today();let bad=address.value.trim().length<10?address:(!date.value||date.value<today()?date:(!time.value?time:null));if(bad){err.textContent='يجب كتابة عنوان تفصيلي واختيار تاريخ وساعة تسليم صالحين قبل المتابعة.';bad.focus();bad.scrollIntoView({block:'nearest'});return false;}err.textContent='';sync();return true;}
+for(const n of [address,date,time])n.addEventListener('input',function(){err.textContent='';sync();});
+window.ArqanDeliveryDetails={address:()=>address.value.trim(),slot,validate,mountReview:()=>mount('arqan-review-delivery-host',true),mountInvoice:(preview)=>{mount('arqan-invoice-delivery-host',preview);if(preview)requestAnimationFrame(sync);},reset:()=>{address.value='';date.value='';time.value='';err.textContent='';}};
+document.addEventListener('click',function(e){const b=e.target.closest('button[onclick^="ArqanSendPreviewInvoice"]');if(b&&!validate()){e.preventDefault();e.stopImmediatePropagation();}},true);
+})();
+</script>
 </body>
 </html>
