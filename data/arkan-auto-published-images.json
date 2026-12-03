@@ -12207,6 +12207,22 @@
       "sha256": "3e9782f39f9b8a7349a7c169a1b6e3585260b70361ea4f1b191ab7af55ae606f",
       "matchReason": "catalog_name_and_pack_details_checked_against_retailer_listing_and_image_ocr"
     },
+    "1632": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/1632.webp",
+      "source": "www.picclickimg.com",
+      "sourcePage": "https://picclick.co.uk/Ginkgo-Biloba-Ginseng-Tablets-365-Count-6600mg-237221010820.html",
+      "originalImageUrl": "https://www.picclickimg.com/XxMAAeSwZbdrD2qp/Ginkgo-Biloba-Ginseng-Tablets-365-Count-6600mg.webp",
+      "catalogName": "جنكوبيلوبا اقراص",
+      "englishName": "Ginkgo Biloba",
+      "title": "Ginkgo Biloba جنكوبيلوبا اقراص",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "6107c3018671c2cd6f9b301ffe025102e732f87c64a894ab622454f1481a43b5",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "1633": {
       "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/1633.webp",
       "source": "www.lotusonline.com",
