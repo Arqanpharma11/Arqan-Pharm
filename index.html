@@ -42,11 +42,11 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="./marketing/arqan-logo-3d.png">
     <meta property="og:description" content="بوابة الصيادلة والصيدليات المعتمدة للطلب المباشر ومتابعة الأوردرات ونواقص السوق - التوصيل داخل القاهرة فقط.">
-    <link rel="icon" type="image/svg+xml" href="./arkan-logo.svg?v=smooth3">
-    <link rel="icon" type="image/png" sizes="192x192" href="./icons/arkan-192.png?v=smooth3">
-    <link rel="icon" type="image/png" sizes="512x512" href="./icons/arkan-512.png?v=smooth3">
-    <link rel="apple-touch-icon" href="./icons/arkan-192.png?v=smooth3">
-    <link rel="shortcut icon" type="image/svg+xml" href="./arkan-logo.svg?v=smooth3">
+    <link rel="icon" type="image/svg+xml" href="./icons/arqan-emerald-202612.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/arqan-emerald-202612-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="./icons/arqan-emerald-202612-512.png">
+    <link rel="apple-touch-icon" href="./icons/arqan-emerald-202612-192.png">
+    <link rel="shortcut icon" type="image/svg+xml" href="./icons/arqan-emerald-202612.svg">
     <script>
         // Capture the install event before loading external scripts or the catalog.
         window.addEventListener("beforeinstallprompt", function (event) {
@@ -256,7 +256,7 @@ html:not(.arkan-ui-ready) #share-qr-modal>div{background:white;max-width:480px;p
     </style>
 
     <!-- PWA Manifest & Mobile/Desktop App Support -->
-    <link rel="manifest" href="./manifest.json?v=smooth3">
+    <link rel="manifest" href="./manifest.json">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="مخزن أركان">
@@ -22095,6 +22095,17 @@ ${window.location.href}
                     .then((registration) => {
                         swRegistrationSuccess = true;
                         registration.update().catch(() => {});
+                        // Refresh SW metadata opportunistically on returning to the installed app.
+                        // The browser/OS owns the launcher icon approval; never force a page reload.
+                        if (!window.arkanIconRefreshBound) {
+                            window.arkanIconRefreshBound = true;
+                            let lastIconCheck = Date.now();
+                            document.addEventListener('visibilitychange', () => {
+                                if (document.visibilityState !== 'visible' || !navigator.onLine || Date.now() - lastIconCheck < 30 * 60 * 1000) return;
+                                lastIconCheck = Date.now();
+                                registration.update().catch(() => {});
+                            });
+                        }
                         updatePWAStatusBadge();
                     })
                     .catch(() => {
@@ -22140,6 +22151,7 @@ ${window.location.href}
             const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
             if (isStandalone) {
                 badge.textContent = '✅ التطبيق مثبّت ويعمل الآن';
+                badge.title = 'الهوية الجديدة متاحة. لو الأيقونة القديمة لسه ظاهرة، راجع تحديث التطبيق من قائمة المتصفح، أو أعد إضافته للشاشة الرئيسية إذا لم يدعم الجهاز تحديث الأيقونة.';
                 badge.className = 'bg-emerald-100 border border-emerald-300 text-emerald-900 px-3 py-1.5 rounded-xl text-xs font-extrabold';
             } else if (deferredInstallPrompt) {
                 badge.textContent = '🟢 جاهز للتثبيت المباشر بضغطة واحدة';
