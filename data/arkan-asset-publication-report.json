@@ -5,5 +5,13 @@
   "rejected": {
     "not_high_confidence": 100
   },
+  "discoveryReasons": {
+    "review:conflicting_images": 8,
+    "not_found:no_title_match": 81,
+    "review:ocr_mismatch": 7,
+    "review:title_unconfirmed": 2,
+    "review:single_source": 1,
+    "not_found:no_good_image": 1
+  },
   "ids": []
 }
