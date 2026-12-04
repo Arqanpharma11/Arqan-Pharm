@@ -1,5 +1,5 @@
-// Arqan PWA v47: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
-const CACHE_NAME = 'arkan-pharma-cloud-v47';
+// Arqan PWA v48: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
+const CACHE_NAME = 'arkan-pharma-cloud-v48';
 const SHELL = ['./icons/arqan-emerald-202612-192.png', './icons/arqan-emerald-202612-512.png', './icons/arqan-emerald-202612.svg', './index.html', './manifest.json', './arkan-logo.svg', './icons/arkan-192.png', './icons/arkan-512.png', './assets/arkan-platform-qr.svg', './marketing/arqan-logo-3d.png', './marketing/arqan-mark-3d.png', './assets/arkan-ui.css?v=green1', './assets/arkan-cart-invoice.js?v=2', './assets/arkan-invoice-ui.js?v=1'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.allSettled(SHELL.map(path => cache.add(new Request(path, {cache:'reload'}))))));
@@ -59,7 +59,7 @@ self.addEventListener('fetch', (event) => {
       const cache = await caches.open(CACHE_NAME);
       try {
         const fresh = new URL(url.href);
-        fresh.searchParams.set('arqan_release', '47');
+        fresh.searchParams.set('arqan_release', '48');
         const response = await fetch(fresh.href, {cache:'no-cache', credentials:'same-origin'});
         if (response.ok) {
           try { await cache.put(request, response.clone()); } catch (_) {}
