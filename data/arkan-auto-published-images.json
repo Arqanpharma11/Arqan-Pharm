@@ -2790,6 +2790,22 @@
       "manualVisualInspected": true,
       "matchReason": "product_pack_visually_checked_against_catalog_and_source_listing"
     },
+    "683": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/683.webp",
+      "source": "assets.truemeds.in",
+      "sourcePage": "https://www.truemeds.in/medicine/oxoneg-500-mg-tablet-15-tm-tacr1-029860",
+      "originalImageUrl": "https://assets.truemeds.in/Images/ProductImage/TM-TACR1-029860/oxoneg-orange-flavour-effervescent-tablet-15_oxoneg-orange-flavour-effervescent-tablet-15--TM-TACR1-029860_1.png",
+      "catalogName": "اوكسانوميج اقراص",
+      "englishName": "Oxanomeg",
+      "title": "Oxanomeg اوكسانوميج اقراص",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "9b6005d89b437d56d4d65d9a64278c8bc908fc7db292014b25c08a302a54e8f8",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "684": {
       "catalogName": "اوكسى تروبيل1200 مجم",
       "title": "Oxitropil 1200mg Piracetam",
