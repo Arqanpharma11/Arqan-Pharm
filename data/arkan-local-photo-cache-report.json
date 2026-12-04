@@ -1,0 +1,464 @@
+{
+  "sources": 3356,
+  "attemptedThisRun": 220,
+  "cachedSources": 129,
+  "cachedProductIds": 123,
+  "failedThisRun": 91,
+  "failures": [
+    {
+      "id": "6",
+      "url": "https://cdnprod.mafretailproxy.com/sys-master-root/he5/h6f/48488005533726/480Wx480H_557896_main.jpg",
+      "error": "invalid size"
+    },
+    {
+      "id": "28",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005182_1.jpg?v=1767615836",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "32",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/11/Untitled-design-2023-11-26T102326.636.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "49",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/96/image_1024/%5Bcode%20in%20gad%3A68504--code%20in%20mourad%3A%5D%20Apixaguard%205mg%2030%20Tabs%20-%20%D8%A7%D8%A8%D9%8A%D9%83%D8%B3%D8%A7%D8%AC%D8%A7%D8%B1%D8%AF%205%20%D9%85%D8%AC%D9%85%2030%20%D9%82%D8%B1%D8%B5?unique=ea1b271",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "60",
+      "url": "https://api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com/medias/000000000000002334.jpg",
+      "error": "HTTP Error 400: "
+    },
+    {
+      "id": "79",
+      "url": "https://mtalaatpharmacy.com/storage/products/1759665557.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "83",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008741_processed.jpg?v=1767615005",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "87",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007717_1.jpg?v=1767616447&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "91",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/05/2025-05-18T152743.213.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "92",
+      "url": "https://www.mouradpharmacy.com/web/image/product.template/464187/image_1024?unique=b945631",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "96",
+      "url": "https://api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com/medias/000000000000034122.webp",
+      "error": "HTTP Error 400: "
+    },
+    {
+      "id": "103",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/277192/image_1920?unique=5cc9b35",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "105",
+      "url": "https://stgprevapi.al-dawaa.com/medias/Atozet-10-Mg20-Mg-Antihyperlipidemic-30-Tablets_2_1200.webp?context=bWFzdGVyfGltYWdlc3wzNDYyMnxpbWFnZS93ZWJwfGFEVTNMMmcyWkM4NU16QXpNRFV3TVRVNE1URXdMekV3TlRBeU1GOHlYMlZ1WHpFeU1EQlhlREV5TURCSVgxZEZRbEF1ZDJWaWNBfGMwODE3ODdiZTkzMGFhM2UwZjk0ODQyNjk3YWRkNDM4NDc0MzdiNTU0YmRiNWVmZmVlODE4N2MyZWFhZGM2ZWU",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "111",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3004702_processed.jpg?v=1773305705&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "116",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000157_1.jpg?v=1767615864",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "119",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000042_processed.jpg?v=1767615071",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "127",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_0118b756-89d9-4b77-aac7-b994c602d06e.png?v=1795518208",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "134",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005369_1.jpg?v=1767615530&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "135",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000031_1.jpg?v=1767615532",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "136",
+      "url": "https://adwia.com/upfiles/thumbs/000/0005388_2.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "137",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000034_1.jpg?v=1767615532",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "152",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008082_processed.jpg?v=1767615015",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "156",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007231_processed.jpg?v=1773306500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "157",
+      "url": "https://www.alandalous.org/storage/uploads/Product/YHQmQm3Ro0_1703068798.png",
+      "error": "cannot identify image file <_io.BytesIO object at 0x7ccdbead09a0>"
+    },
+    {
+      "id": "161",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/277044/image_1920?unique=f6f140f",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "163",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3009218_processed.jpg?v=1773701742",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "169",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3009386_processed.jpg?v=1773308121&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "177",
+      "url": "https://www.allam-pharmacy-shop.com/cdn/shop/files/arginine-citrulline-1000mg.jpg_1.webp?v=1749618765",
+      "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+    },
+    {
+      "id": "181",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/09/Untitled-design-11.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "182",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006700_processed.jpg?v=1773305568",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "189",
+      "url": "https://mtalaatpharmacy.com/storage/products/1760887390.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "191",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008447_processed.jpg?v=1767614971&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "196",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007257_1.jpg?v=1767615813&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "199",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007331_1.jpg?v=1767616511",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "207",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008792_processed.jpg?v=1767615013",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "208",
+      "url": "https://lotusonline.com/wp-content/uploads/2023/12/3003597_1.jpg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "211",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006053_1.jpg?v=1767615091&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "214",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008657_processed.jpg?v=1767614967&width=750",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "221",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007128_1.jpg?v=1767615947",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "227",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/10/67-2.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "231",
+      "url": "https://doctorak.com/uploads/medicines/4cd776404be2b6cc0b89db00edf2e57c.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "234",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006294_1.jpg?v=1767616993&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "239",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007183_2.jpg?v=1768405048&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "248",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003452_1.jpg?v=1767616125&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "249",
+      "url": "https://orchidiapharma.com/images/pages/Picture13.png",
+      "error": "cannot identify image file <_io.BytesIO object at 0x7ccdbeb5ce00>"
+    },
+    {
+      "id": "255",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/277886/image_1920?unique=3853efa",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "259",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008108_processed.jpg?v=1767614997&width=750",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "261",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006029_2.jpg?v=1768406142&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "275",
+      "url": "https://drnutrition.com/storage/media/sq4VloXH6IRbbIsuLD2BaCANebKDTHIDrlgacdWC.jpg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "281",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/05/2024-06-01T133008.347.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "284",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005125_1.jpg?v=1767615876&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "287",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_11592bf7-d402-444a-9947-a2e78159731d.png?v=1795518437",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "290",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000692_1.jpg?v=1767615924&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "300",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001723_1.jpg?v=1767615797&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "302",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001725_1.jpg?v=1767616011",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "304",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3009346_processed.jpg?v=1773307059",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "311",
+      "url": "https://lifemasr.com/wp-content/uploads/2024/03/6222001402735.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "314",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/Untitled-design-2023-09-09T114740.152.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "321",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3010083_processed.jpg?v=1773701375&width=750",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "344",
+      "url": "https://lifemasr.com/wp-content/uploads/2024/09/6221050130224.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "352",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003504_processed.jpg?v=1773306137&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "360",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006622_1.jpg?v=1767616175",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "363",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/1646125983_Alphabrinzima_box-867x800.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "374",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_9f8d92c9-2e38-4346-a770-9f7b1b8b7af9.png?v=1795518251",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "375",
+      "url": "https://abdinpharmacies.com/web/image/product.template/27951/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "377",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/08/ALPHA-MORE-15-SACHET.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "390",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008103_processed.jpg?v=1767615044&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "394",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000062_1.jpg?v=1767616984&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "398",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/Untitled-design-13-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "401",
+      "url": "https://stuhm.com/wp-content/uploads/2025/05/%D8%A7%D9%84%D9%88%D9%83%D9%8A%D8%AA%D8%A7-%D9%87%D9%8A%D8%B1-%D8%AC%D8%B1%D9%88%D8%AB-min.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "411",
+      "url": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/31bpETiXeLL._AC_US40.jpg?v=1787560640",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "416",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3004664_1.jpg?v=1767616978",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "419",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/08/ALERGOLIBER-10MG-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "423",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008244_processed_1.jpg?v=1779529604",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "429",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008850_processed.jpg?v=1767615050",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "431",
+      "url": "https://stgprevapi.al-dawaa.com/medias/Eliquis-25-Mg-Anticoagulant-60-Tablets_1_515.webp?context=bWFzdGVyfGltYWdlc3wxMDA5MnxpbWFnZS93ZWJwfGFEQTFMMmc0T1M4NU16QXlNams0TVRrNE1EUTJMekV3TWpneE9WOHhYMlZ1WHpVeE5WZDROVEUxU0Y5WFJVSlFMbmRsWW5BfGU0OWNmOWVlMDNlNDM2MmE4M2FmNGM5MDQ4ZDE4MDMwNTE3NWI4MDc3MWQ5NTY4ODhiN2ZmMzhiN2UwNTJjYWM",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "438",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000074_1.jpg?v=1767616398",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "444",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007816_1.jpg?v=1767616436",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "445",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006909_1.jpg?v=1767616389",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "446",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007187_1.jpg?v=1767616420&width=1500",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "447",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007505_1.jpg?v=1767616408",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "449",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/282072/image_1920?unique=3a4105f",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "450",
+      "url": "https://www.mouradpharmacy.com/web/image/product.template/483593/image_1024?unique=43fd190",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "452",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/282071/image_1920?unique=3a4105f",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "463",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000092_1.jpg?v=1767616646",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "465",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003757_processed_9710489c-661d-44f9-a0bb-c2a8e6e5b121.jpg?v=1767615025",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "466",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007088_1.jpg?v=1767615800",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "471",
+      "url": "https://taypharmacies.com/wp-content/uploads/2022/12/131683.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "474",
+      "url": "https://www.alandalous.org/storage/uploads/Product/abWfkeZIdG_1703066389.png",
+      "error": "cannot identify image file <_io.BytesIO object at 0x7ccdbc1524d0>"
+    },
+    {
+      "id": "487",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008474_processed.jpg?v=1773306098",
+      "error": "The read operation timed out"
+    },
+    {
+      "id": "489",
+      "url": "https://abdinpharmacies.com/web/image/product.template/30919/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}
