@@ -5322,6 +5322,22 @@
       "license": "external retailer image; rights not independently verified",
       "note": "Real retailer image URL; packaging pixels and remote availability not independently verified"
     },
+    "1054": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/1054.webp",
+      "source": "besheeny.com",
+      "sourcePage": "https://besheeny.com/shop/medical-treatments/pirfenex-200-mg-150-tablets/",
+      "originalImageUrl": "https://besheeny.com/wp-content/uploads/2024/04/pirfenidone-medication-pirfenex-bottle.jpg",
+      "catalogName": "بريدوفينكس اقراص س ج",
+      "englishName": "",
+      "title": "بريدوفينكس اقراص س ج",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "d9a0b6008a52ab6ef01885699c7efeef80386f68d91b2566d8da9fa85946ce73",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "1055": {
       "catalogName": "بريدوكايين كريم صغير15 جم",
       "title": "بريدوكايين كريم15جم",
