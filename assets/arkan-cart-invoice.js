@@ -240,3 +240,60 @@ style.id='arqan-performance-v48';
 style.textContent='@media screen{#pharmacist-portal-view .shortage-pill{animation:none!important}#pharmacist-portal-view #pharm-catalog-tbody tr,#pharmacist-portal-view #pharm-catalog-tbody button{transition:none!important}#pharmacist-portal-view #pharm-catalog-tbody img{filter:none!important}#invoice-print-modal,#order-review-modal,#product-image-modal{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.arkan-tap-glow{display:none!important}#arkan-reading-progress{will-change:auto!important}@media(max-width:760px){#pharmacist-portal-view #pharm-catalog-tbody button{box-shadow:none!important}#pharmacist-portal-view #pharm-cart-sidebar>.bg-white{box-shadow:0 2px 8px #123b2d14!important}}}';
 document.head.appendChild(style);
 })();
+
+
+/* Local photo copies: exact source URL match only; never change catalog identity or verification. */
+(function(){
+'use strict';
+const base=window.getArkanCatalogImage;
+if(typeof base!=='function')return;
+let mirrors=Object.create(null);
+window.getArkanCatalogImage=function(item){
+ const url=base(item);
+ const rec=mirrors[String(item.id)];
+ return rec&&rec.url===url&&/^assets\/catalog-photo-cache\/\d+-[a-f0-9]{16}\.webp$/.test(rec.path)?rec.path:url;
+};
+const oldError=window.arkanHandlePackError;
+window.arkanHandlePackError=function(img,id){
+ const rec=mirrors[String(id)];
+ if(rec&&img.getAttribute('src')===rec.path){
+   img.src=rec.url;return;
+ }
+ return oldError(img,id);
+};
+const origAuto=window.loadArkanAutoPublishedImages;
+if(typeof origAuto==='function'){
+ let pending=null;
+ window.loadArkanAutoPublishedImages=function(){
+   if(pending)return pending;
+   pending=(async()=>{
+     try{
+       const r=await fetch('./data/arkan-auto-photo-browse.json',{cache:'default'});
+       if(!r.ok)throw Error('compact index unavailable');
+       const data=await r.json();
+       if(!data||!data.byId||data.schema!==1)throw Error('invalid index');
+       const byId=new Map(products.map(p=>[String(p.id),p]));
+       for(const [id,rec] of Object.entries(data.byId)){
+         const product=byId.get(id);
+         if(!product||!rec||!['auto_published_strict_unverified_pack','candidate_preview'].includes(rec.status)||rec.catalogName!==product.name||!/^https:\/\//.test(rec.url||''))continue;
+         if(PROD_IMG_VERIFIED[id]===true&&PROD_IMAGES[id])continue;
+         ARKAN_AUTO_PUBLISHED_PACKS[id]=rec;
+       }
+       if(currentSession?.role==='pharmacist')requestAnimationFrame(()=>window.renderPharmacistCatalog());
+     }catch(e){await origAuto();}
+   })();
+   return pending;
+ };
+}
+async function loadMirrors(){
+ try{
+   const r=await fetch('./data/arkan-local-photo-cache.json',{cache:'default'});
+   if(!r.ok)return;
+   const data=await r.json();
+   if(data.schema!==1||!data.byId)return;
+   mirrors=data.byId;
+   if(currentSession?.role==='pharmacist')requestAnimationFrame(()=>window.renderPharmacistCatalog());
+ }catch(e){console.warn('Local photo cache unavailable',e);}
+}
+loadMirrors();
+})();
