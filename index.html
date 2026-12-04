@@ -46,15 +46,28 @@
     <link rel="icon" type="image/svg+xml" href="./icons/arqan-emerald-202612.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="./icons/arqan-emerald-202612-192.png">
     <link rel="icon" type="image/png" sizes="512x512" href="./icons/arqan-emerald-202612-512.png">
+    <link rel="manifest" href="./manifest.json">
     <link rel="apple-touch-icon" href="./icons/arqan-emerald-202612-192.png">
     <link rel="shortcut icon" type="image/svg+xml" href="./icons/arqan-emerald-202612.svg">
     <script>
-        // Capture the install event before loading external scripts or the catalog.
+        // One authoritative install state, initialized before the catalog and Firebase.
+        window.arkanInstallState = { event:null, installed:false, busy:false };
         window.addEventListener("beforeinstallprompt", function (event) {
             event.preventDefault();
-            window.arkanEarlyInstallPrompt = event;
+            window.arkanInstallState.event = event;
+            window.dispatchEvent(new Event("arkan-install-state"));
         });
-        window.addEventListener("appinstalled", function () { window.arkanEarlyInstallPrompt = null; });
+        window.addEventListener("appinstalled", function () {
+            window.arkanInstallState.event = null;
+            window.arkanInstallState.installed = true;
+            window.dispatchEvent(new Event("arkan-install-state"));
+        });
+        if ("serviceWorker" in navigator && window.isSecureContext) {
+            window.arkanEarlySW = navigator.serviceWorker.register("./sw.js", {updateViaCache:"none"})
+                .then(function(reg){return reg;},function(){return null;});
+        } else {
+            window.arkanEarlySW = Promise.resolve(null);
+        }
     </script>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -218,7 +231,7 @@ html:not(.arkan-ui-ready) #share-qr-modal>div{background:white;max-width:480px;p
     </style>
 
     <!-- PWA Manifest & Mobile/Desktop App Support -->
-    <link rel="manifest" href="./manifest.json">
+
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="مخزن أركان">
@@ -22030,7 +22043,7 @@ ${window.location.href}
         // =========================================================
         // 10. PWA INSTALLATION (MOBILE & DESKTOP), SHARE & QR CODE
         // =========================================================
-        let deferredInstallPrompt = window.arkanEarlyInstallPrompt || null;
+        const arkanInstallState = window.arkanInstallState;
         let swRegistrationSuccess = false;
 
         function getShareablePlatformUrl() {
@@ -22048,7 +22061,7 @@ ${window.location.href}
 
             // Register Service Worker if on HTTP/HTTPS
             if ('serviceWorker' in navigator && (window.location.protocol === 'https:' || window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
-                navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+                (window.arkanEarlySW || Promise.resolve(null)).then(reg => reg || navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }))
                     .then((registration) => {
                         swRegistrationSuccess = true;
                         registration.update().catch(() => {});
@@ -22090,31 +22103,28 @@ ${window.location.href}
             el.replaceChildren(canvas);
         }
 
-        window.addEventListener('beforeinstallprompt', (e) => {
-            e.preventDefault();
-            deferredInstallPrompt = e;
-            updatePWAStatusBadge();
-        });
-
+        window.addEventListener('arkan-install-state', updatePWAStatusBadge);
         window.addEventListener('appinstalled', () => {
-            deferredInstallPrompt = null;
             showToast('تم تثبيت تطبيق مخزن أركان بنجاح على جهازك!');
             updatePWAStatusBadge();
         });
+        function arkanCanInstallDirectly() {
+            return !!arkanInstallState.event || typeof navigator.install === 'function';
+        }
 
         function updatePWAStatusBadge() {
             const badge = document.getElementById('pwa-live-status-badge');
             if (!badge) return;
-            const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+            const isStandalone = isArkanAppInstalled();
             if (isStandalone) {
                 badge.textContent = '✅ التطبيق مثبّت ويعمل الآن';
                 badge.title = 'الهوية الجديدة متاحة. لو الأيقونة القديمة لسه ظاهرة، راجع تحديث التطبيق من قائمة المتصفح، أو أعد إضافته للشاشة الرئيسية إذا لم يدعم الجهاز تحديث الأيقونة.';
                 badge.className = 'bg-emerald-100 border border-emerald-300 text-emerald-900 px-3 py-1.5 rounded-xl text-xs font-extrabold';
-            } else if (deferredInstallPrompt) {
+            } else if (arkanCanInstallDirectly()) {
                 badge.textContent = '🟢 جاهز للتثبيت المباشر بضغطة واحدة';
                 badge.className = 'bg-emerald-50 border border-emerald-300 text-emerald-800 px-3 py-1.5 rounded-xl text-xs font-extrabold';
             } else if (window.location.protocol === 'https:' || window.location.hostname === 'localhost') {
-                badge.textContent = 'ℹ️ افتح قائمة المتصفح لمعرفة خيار التثبيت';
+                badge.textContent = 'ℹ️ التثبيت المباشر يظهر عند سماح المتصفح؛ زر التثبيت يعرض البديل عند الحاجة';
                 badge.className = 'bg-arkan-cream border border-arkan-sand text-arkan-dark px-3 py-1.5 rounded-xl text-xs font-extrabold';
             } else {
                 badge.textContent = 'ℹ️ يعمل محلياً (سيُفعّل التثبيت التلقائي فور الرفع على GitHub)';
@@ -22123,7 +22133,7 @@ ${window.location.href}
         }
 
         function isArkanAppInstalled() {
-            return window.matchMedia('(display-mode: standalone)').matches ||
+            return arkanInstallState.installed || window.matchMedia('(display-mode: standalone)').matches ||
                 window.matchMedia('(display-mode: fullscreen)').matches ||
                 window.navigator.standalone === true;
         }
@@ -22188,45 +22198,60 @@ ${window.location.href}
         }
 
         async function triggerPlatformInstall(targetDevice) {
+            const state = arkanInstallState;
             if (isArkanAppInstalled()) {
                 showToast('تطبيق مخزن أركان مثبت بالفعل على هذا الجهاز.');
                 updatePWAStatusBadge();
                 return;
             }
-
-            if (deferredInstallPrompt) {
-                const installEvent = deferredInstallPrompt;
-                window.arkanEarlyInstallPrompt = null;
+            if (state.busy) return;
+            // Start the native browser prompt synchronously in the original click.
+            // Never wait for a timer or an asynchronous service-worker check first.
+            if (state.event) {
+                const installEvent = state.event;
+                state.event = null;
+                state.busy = true;
                 try {
-                    // The browser install prompt is single-use. Invoke it synchronously
-                    // within this click, then release the event whether accepted or dismissed.
-                    const promptPromise = installEvent.prompt();
-                    deferredInstallPrompt = null;
-                    await promptPromise;
+                    await installEvent.prompt();
                     const choice = await installEvent.userChoice;
-                    if (choice && choice.outcome === 'accepted') {
+                    if (choice?.outcome === 'accepted') {
                         showToast('تمت الموافقة على تثبيت مخزن أركان.');
                     } else {
-                        showToast('لم يتم تأكيد التثبيت. يمكنك المحاولة مرة أخرى من قائمة المتصفح.');
+                        showToast('لم يتم تأكيد التثبيت.');
                     }
                 } catch (error) {
-                    deferredInstallPrompt = null;
-                    showInstallHelp(targetDevice, 'المتصفح لم يفتح نافذة التثبيت المباشر؛ استخدم الخطوات التالية لإتمام التثبيت.');
+                    showInstallHelp(targetDevice, 'تعذر فتح نافذة التثبيت؛ استخدم خيار التثبيت في قائمة المتصفح.');
+                } finally {
+                    state.busy = false;
+                    updatePWAStatusBadge();
                 }
-                updatePWAStatusBadge();
                 return;
             }
-
-            const isSecure = window.location.protocol === 'https:' || window.location.hostname === 'localhost';
             const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-            const isAndroid = /Android/i.test(navigator.userAgent);
+            // New Web Install API, where available, can request installation without waiting
+            // for the legacy engagement-driven beforeinstallprompt event.
+            if (!isIOS && typeof navigator.install === 'function') {
+                state.busy = true;
+                try {
+                    await navigator.install();
+                    showToast('تم إنهاء طلب التثبيت من المتصفح.');
+                } catch (error) {
+                    if (error?.name === 'AbortError' || error?.name === 'NotAllowedError') {
+                        showToast('لم يتم تأكيد التثبيت أو لم يسمح به المتصفح.');
+                    } else {
+                        showInstallHelp(targetDevice, 'المتصفح لم يسمح بالتثبيت المباشر؛ استخدم خيار التثبيت من القائمة.');
+                    }
+                } finally {
+                    state.busy = false;
+                    updatePWAStatusBadge();
+                }
+                return;
+            }
             const isChromium = /Chrome|Chromium|Edg|SamsungBrowser/i.test(navigator.userAgent);
-            let reason;
-            if (!isSecure) reason = 'التثبيت يتطلب رابط HTTPS آمن. افتح رابط المنصة الرسمي.';
-            else if (isIOS) reason = 'إذا فتحت الرابط داخل واتساب أو فيسبوك، انسخه وافتحه في Safari أولاً. نظام iOS يتطلب تأكيد الإضافة من قائمة المشاركة.';
-            else if (isAndroid) reason = 'لم يرسل المتصفح نافذة التثبيت التلقائي. افتح قائمة المتصفح واختر تثبيت التطبيق أو إضافة إلى الشاشة الرئيسية.';
-            else if (isChromium) reason = 'المتصفح لم يرسل حدث التثبيت التلقائي بعد. افتح قائمة المتصفح واختر تثبيت مخزن أركان أو Install app.';
-            else reason = 'هذا المتصفح لا يدعم تثبيت تطبيقات PWA مباشرة. افتح الرابط في Chrome أو Edge أو Safari حسب جهازك.';
+            const reason = !window.isSecureContext ? 'التثبيت يتطلب رابط HTTPS آمن.' :
+                isIOS ? 'على iPhone افتح Safari ثم أضف التطبيق إلى الشاشة الرئيسية.' :
+                isChromium ? 'المتصفح لم يجهّز نافذة التثبيت بعد، خصوصًا في أول زيارة. يمكنك التثبيت الآن من قائمة المتصفح، أو العودة للزر بمجرد ظهور حالة جاهز للتثبيت.' :
+                'افتح رابط المنصة في Chrome أو Edge لدعم التثبيت المباشر.';
             showInstallHelp(targetDevice, reason);
             updatePWAStatusBadge();
         }
