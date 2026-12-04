@@ -51,7 +51,7 @@
     <link rel="shortcut icon" type="image/svg+xml" href="./icons/arqan-emerald-202612.svg">
     <script>
         // One authoritative install state, initialized before the catalog and Firebase.
-        window.arkanInstallState = { event:null, installed:false, busy:false };
+        window.arkanInstallState = { event:null, busy:false };
         window.addEventListener("beforeinstallprompt", function (event) {
             event.preventDefault();
             window.arkanInstallState.event = event;
@@ -59,7 +59,6 @@
         });
         window.addEventListener("appinstalled", function () {
             window.arkanInstallState.event = null;
-            window.arkanInstallState.installed = true;
             window.dispatchEvent(new Event("arkan-install-state"));
         });
         if ("serviceWorker" in navigator && window.isSecureContext) {
@@ -22105,7 +22104,7 @@ ${window.location.href}
 
         window.addEventListener('arkan-install-state', updatePWAStatusBadge);
         window.addEventListener('appinstalled', () => {
-            showToast('تم تثبيت تطبيق مخزن أركان بنجاح على جهازك!');
+            showToast('المتصفح أبلغ بإتمام تثبيت أركان فارم.');
             updatePWAStatusBadge();
         });
         function arkanCanInstallDirectly() {
@@ -22115,14 +22114,14 @@ ${window.location.href}
         function updatePWAStatusBadge() {
             const badge = document.getElementById('pwa-live-status-badge');
             if (!badge) return;
-            const isStandalone = isArkanAppInstalled();
-            if (isStandalone) {
-                badge.textContent = '✅ التطبيق مثبّت ويعمل الآن';
-                badge.title = 'الهوية الجديدة متاحة. لو الأيقونة القديمة لسه ظاهرة، راجع تحديث التطبيق من قائمة المتصفح، أو أعد إضافته للشاشة الرئيسية إذا لم يدعم الجهاز تحديث الأيقونة.';
-                badge.className = 'bg-emerald-100 border border-emerald-300 text-emerald-900 px-3 py-1.5 rounded-xl text-xs font-extrabold';
-            } else if (arkanCanInstallDirectly()) {
-                badge.textContent = '🟢 جاهز للتثبيت المباشر بضغطة واحدة';
+            const isStandalone = isArkanStandaloneWindow();
+            badge.removeAttribute('title');
+            if (arkanInstallState.event || (!isStandalone && arkanCanInstallDirectly())) {
+                badge.textContent = '🟢 التثبيت المباشر متاح عند سماح المتصفح';
                 badge.className = 'bg-emerald-50 border border-emerald-300 text-emerald-800 px-3 py-1.5 rounded-xl text-xs font-extrabold';
+            } else if (isStandalone) {
+                badge.textContent = 'ℹ️ المنصة مفتوحة في نافذة مستقلة';
+                badge.className = 'bg-emerald-100 border border-emerald-300 text-emerald-900 px-3 py-1.5 rounded-xl text-xs font-extrabold';
             } else if (window.location.protocol === 'https:' || window.location.hostname === 'localhost') {
                 badge.textContent = 'ℹ️ التثبيت المباشر يظهر عند سماح المتصفح؛ زر التثبيت يعرض البديل عند الحاجة';
                 badge.className = 'bg-arkan-cream border border-arkan-sand text-arkan-dark px-3 py-1.5 rounded-xl text-xs font-extrabold';
@@ -22132,9 +22131,9 @@ ${window.location.href}
             }
         }
 
-        function isArkanAppInstalled() {
-            return arkanInstallState.installed || window.matchMedia('(display-mode: standalone)').matches ||
-                window.matchMedia('(display-mode: fullscreen)').matches ||
+        // Display mode describes this window, not whether an app is installed on the device.
+        function isArkanStandaloneWindow() {
+            return window.matchMedia('(display-mode: standalone)').matches ||
                 window.navigator.standalone === true;
         }
 
@@ -22148,11 +22147,6 @@ ${window.location.href}
             const isMacSafari = /Macintosh|Mac OS X/i.test(navigator.userAgent) && /Safari/i.test(navigator.userAgent) && !/Chrome|Chromium|Edg/i.test(navigator.userAgent);
             let title = targetDevice === 'mobile' ? 'تثبيت مخزن أركان على الموبايل' : 'تثبيت مخزن أركان على الكمبيوتر';
             let steps = '';
-
-            if (isArkanAppInstalled()) {
-                showToast('تطبيق مخزن أركان مثبت بالفعل على هذا الجهاز.');
-                return;
-            }
 
             if (isIOS) {
                 title = 'إضافة مخزن أركان إلى شاشة الآيفون';
@@ -22199,11 +22193,6 @@ ${window.location.href}
 
         async function triggerPlatformInstall(targetDevice) {
             const state = arkanInstallState;
-            if (isArkanAppInstalled()) {
-                showToast('تطبيق مخزن أركان مثبت بالفعل على هذا الجهاز.');
-                updatePWAStatusBadge();
-                return;
-            }
             if (state.busy) return;
             // Start the native browser prompt synchronously in the original click.
             // Never wait for a timer or an asynchronous service-worker check first.
@@ -22234,7 +22223,7 @@ ${window.location.href}
                 state.busy = true;
                 try {
                     await navigator.install();
-                    showToast('تم إنهاء طلب التثبيت من المتصفح.');
+                    showToast('تمت معالجة طلب التثبيت بواسطة المتصفح.');
                 } catch (error) {
                     if (error?.name === 'AbortError' || error?.name === 'NotAllowedError') {
                         showToast('لم يتم تأكيد التثبيت أو لم يسمح به المتصفح.');
