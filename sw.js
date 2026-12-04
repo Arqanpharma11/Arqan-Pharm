@@ -1,5 +1,5 @@
-// Arqan PWA v41: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
-const CACHE_NAME = 'arkan-pharma-cloud-v41';
+// Arqan PWA v42: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
+const CACHE_NAME = 'arkan-pharma-cloud-v42';
 const SHELL = ['./index.html', './manifest.json', './arkan-logo.svg', './icons/arkan-192.png', './icons/arkan-512.png', './assets/arkan-platform-qr.svg', './marketing/arqan-page-transparent.png', './marketing/arqan-logo-3d.png', './marketing/arqan-mark-3d.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.allSettled(SHELL.map(path => cache.add(new Request(path, {cache:'reload'}))))));
