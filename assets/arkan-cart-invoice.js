@@ -214,26 +214,27 @@ if(typeof originalRender==='function'){
  input.addEventListener('compositionstart',()=>{composition=true;clearTimeout(searchTimer);});
  input.addEventListener('compositionend',()=>{composition=false;searchSoon();});
 }
-function deferIndex(name){
+/* Start image indexes as soon as the catalog is initialized, not after entering the portal.
+   Coalesce the original delayed startup calls with the early requests. */
+function warmImageIndex(name){
  const original=window[name];
  if(typeof original!=='function')return;
- let started=false,pending=false,observer;
- function launch(){
-   if(started||!pending||(!visible(portal)&&!visible(admin)))return;
-   started=true;if(observer)observer.disconnect();
-   const task=()=>Promise.resolve(original()).catch(e=>console.warn('Optional image index:',e));
-   if(typeof requestIdleCallback==='function')requestIdleCallback(task,{timeout:1200});
-   else setTimeout(task,200);
- }
+ let running=null,completed=false;
  window[name]=function(){
-   if(started)return;
-   pending=true;
-   if(!observer){observer=new MutationObserver(launch);for(const n of [portal,admin])observer.observe(n,{attributes:true,attributeFilter:['class']});}
-   launch();
+   if(completed||running)return running;
+   running=Promise.resolve().then(()=>original()).then(result=>{completed=true;return result;}).catch(e=>console.warn('Image index:',e)).finally(()=>{running=null;});
+   return running;
  };
 }
-deferIndex('loadArkanQuickImageCandidates');
-deferIndex('loadArkanAutoPublishedImages');
+warmImageIndex('loadArkanQuickImageCandidates');
+warmImageIndex('loadArkanAutoPublishedImages');
+function warmImagesAfterInit(){
+ const ready=window.arkanPlatformReady;
+ if(!ready||typeof ready.then!=='function')return;
+ ready.then(()=>{window.loadArkanQuickImageCandidates();window.loadArkanAutoPublishedImages();});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',warmImagesAfterInit,{once:true});
+else warmImagesAfterInit();
 const style=document.createElement('style');
 style.id='arqan-performance-v48';
 style.textContent='@media screen{#pharmacist-portal-view .shortage-pill{animation:none!important}#pharmacist-portal-view #pharm-catalog-tbody tr,#pharmacist-portal-view #pharm-catalog-tbody button{transition:none!important}#pharmacist-portal-view #pharm-catalog-tbody img{filter:none!important}#invoice-print-modal,#order-review-modal,#product-image-modal{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.arkan-tap-glow{display:none!important}#arkan-reading-progress{will-change:auto!important}@media(max-width:760px){#pharmacist-portal-view #pharm-catalog-tbody button{box-shadow:none!important}#pharmacist-portal-view #pharm-cart-sidebar>.bg-white{box-shadow:0 2px 8px #123b2d14!important}}}';
