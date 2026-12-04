@@ -1,9 +1,9 @@
 {
   "sources": 3356,
-  "attemptedThisRun": 220,
-  "cachedSources": 129,
-  "cachedProductIds": 123,
-  "failedThisRun": 91,
+  "attemptedThisRun": 3227,
+  "cachedSources": 2978,
+  "cachedProductIds": 2887,
+  "failedThisRun": 378,
   "failures": [
     {
       "id": "6",
@@ -123,7 +123,7 @@
     {
       "id": "157",
       "url": "https://www.alandalous.org/storage/uploads/Product/YHQmQm3Ro0_1703068798.png",
-      "error": "cannot identify image file <_io.BytesIO object at 0x7ccdbead09a0>"
+      "error": "cannot identify image file <_io.BytesIO object at 0x756bd0012750>"
     },
     {
       "id": "161",
@@ -193,12 +193,12 @@
     {
       "id": "214",
       "url": "https://www.lotusonline.com/cdn/shop/files/3008657_processed.jpg?v=1767614967&width=750",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "221",
       "url": "https://www.lotusonline.com/cdn/shop/files/3007128_1.jpg?v=1767615947",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "227",
@@ -213,22 +213,22 @@
     {
       "id": "234",
       "url": "https://www.lotusonline.com/cdn/shop/files/3006294_1.jpg?v=1767616993&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "239",
       "url": "https://www.lotusonline.com/cdn/shop/files/3007183_2.jpg?v=1768405048&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "248",
       "url": "https://www.lotusonline.com/cdn/shop/files/3003452_1.jpg?v=1767616125&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "249",
       "url": "https://orchidiapharma.com/images/pages/Picture13.png",
-      "error": "cannot identify image file <_io.BytesIO object at 0x7ccdbeb5ce00>"
+      "error": "cannot identify image file <_io.BytesIO object at 0x756bd002bab0>"
     },
     {
       "id": "255",
@@ -238,12 +238,12 @@
     {
       "id": "259",
       "url": "https://www.lotusonline.com/cdn/shop/files/3008108_processed.jpg?v=1767614997&width=750",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "261",
       "url": "https://www.lotusonline.com/cdn/shop/files/3006029_2.jpg?v=1768406142&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "275",
@@ -258,7 +258,7 @@
     {
       "id": "284",
       "url": "https://www.lotusonline.com/cdn/shop/files/3005125_1.jpg?v=1767615876&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "287",
@@ -268,22 +268,22 @@
     {
       "id": "290",
       "url": "https://www.lotusonline.com/cdn/shop/files/3000692_1.jpg?v=1767615924&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "300",
       "url": "https://www.lotusonline.com/cdn/shop/files/3001723_1.jpg?v=1767615797&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "302",
       "url": "https://www.lotusonline.com/cdn/shop/files/3001725_1.jpg?v=1767616011",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "304",
       "url": "https://www.lotusonline.com/cdn/shop/files/3009346_processed.jpg?v=1773307059",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "311",
@@ -298,7 +298,7 @@
     {
       "id": "321",
       "url": "https://www.lotusonline.com/cdn/shop/files/3010083_processed.jpg?v=1773701375&width=750",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "344",
@@ -403,12 +403,12 @@
     {
       "id": "446",
       "url": "https://www.lotusonline.com/cdn/shop/files/3007187_1.jpg?v=1767616420&width=1500",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "447",
       "url": "https://www.lotusonline.com/cdn/shop/files/3007505_1.jpg?v=1767616408",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "449",
@@ -433,12 +433,12 @@
     {
       "id": "465",
       "url": "https://www.lotusonline.com/cdn/shop/files/3003757_processed_9710489c-661d-44f9-a0bb-c2a8e6e5b121.jpg?v=1767615025",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "466",
       "url": "https://www.lotusonline.com/cdn/shop/files/3007088_1.jpg?v=1767615800",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "471",
@@ -448,16 +448,1451 @@
     {
       "id": "474",
       "url": "https://www.alandalous.org/storage/uploads/Product/abWfkeZIdG_1703066389.png",
-      "error": "cannot identify image file <_io.BytesIO object at 0x7ccdbc1524d0>"
+      "error": "cannot identify image file <_io.BytesIO object at 0x756bd002bd30>"
     },
     {
       "id": "487",
       "url": "https://www.lotusonline.com/cdn/shop/files/3008474_processed.jpg?v=1773306098",
-      "error": "The read operation timed out"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "id": "489",
       "url": "https://abdinpharmacies.com/web/image/product.template/30919/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "511",
+      "url": "https://abdinpharmacies.com/web/image/product.template/28015/image_1920?unique=dd54b75",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "519",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003494_1.jpg?v=1767615927&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "527",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3009167_processed.jpg?v=1767614480&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "528",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008233_processed.jpg?v=1767614480&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "531",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003593_1.jpg?v=1767615317&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "533",
+      "url": "https://www.alandalous.org/storage/uploads/Product/tyUCvEZYi7_1702890295.jpg",
+      "error": "cannot identify image file <_io.BytesIO object at 0x756bd00499e0>"
+    },
+    {
+      "id": "536",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/02/ando.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "546",
+      "url": "https://re3ayapharmacy.com/cdn/shop/files/enrich-50-mg-1-ml-oral-drops-30-ml-942443.jpg?v=1735256967&width=1445",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "553",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/06/ANSELACOX-90MG-30TAB%D8%B3.%D8%AC.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "555",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005523_1.jpg?v=1767616522",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "557",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007259_1.jpg?v=1767616541&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "558",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006955_processed.jpg?v=1767614270&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "560",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_998f87fb-3ce5-4705-8805-e3ea18ebf13b.jpg?v=1795519637",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "561",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/285011/image_1920?unique=0e77ac0",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "562",
+      "url": "https://stgprevapi.al-dawaa.com/medias/Invega-Paliperidone-3-Mg-28-Tablets_0_1200.webp?context=bWFzdGVyfGltYWdlc3w1Njk5NnxpbWFnZS93ZWJwfGFESTRMMmhsWmk4NU16QTVOalE1TlRNMU1EQTJMekV3TVRFME1GOHdYMlZ1WHpFeU1EQlhlREV5TURCSVgxZEZRbEF1ZDJWaWNBfGZkMjZiMmYxNWE1NjBhMTc2ZTFkZjE1MmIzMDg3OTA2ZGNkZjY3OTFhZTQwNjY4MDk5ZGU3MTFlY2JlNGZkZDA",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "564",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/12/13-8.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "565",
+      "url": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/31zbrnpe9JL._AC_US40.jpg?v=1787522307",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "574",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/03/2025-03-03T104041.017.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "575",
+      "url": "https://abdinpharmacies.com/web/image/product.template/28005/image_1920?unique=dd54b75",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "584",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/08/2024-08-24T135631.734.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "589",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006711_2.jpg?v=1768408587",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "601",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/09/O-PEDAL-SERUM-SPRAY-60-ML-LICE.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "627",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/Untitled-design-2023-09-16T154604.059.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "632",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/289371/image_1920?unique=4e01483",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "634",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001615_1.jpg?v=1767615118",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "637",
+      "url": "https://re3ayapharmacy.com/cdn/shop/files/ursofalk-250-mg-20-capsules-163176.jpg?v=1735257809&width=1445",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "643",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005865_2.jpg?v=1768408726&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "666",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003297_1.jpg?v=1767615470&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "667",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3009007_processed.jpg?v=1773308250",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "668",
+      "url": "https://taypharmacies.com/wp-content/uploads/2022/12/19-7.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "674",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001239_processed.jpg?v=1767613591&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "679",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/12/68.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "681",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003463_processed.jpg?v=1773307902&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "694",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3002462_1.jpg?v=1767616077&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "695",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001242_processed.jpg?v=1773305813",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "696",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001243_processed.jpg?v=1773305778&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "700",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/08/2024-08-28T120938.416.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "706",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/08/ALWAYS-ULTRA-BLUE-7X24ALOE-VERA.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "721",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/289132/image_1920?unique=972b35c",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "731",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001252_1.jpg?v=1767615222&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "732",
+      "url": "https://anwar.store/cdn/shop/files/602074.png?v=1721130700",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "750",
+      "url": "https://lifemasr.com/wp-content/uploads/2023/08/6222001400229.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "751",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006114_processed.jpg?v=1773306874",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "760",
+      "url": "https://re3ayapharmacy.com/cdn/shop/files/erastapex-20-mg-30-tablets-532301.jpg?v=1735256968&width=1445",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "763",
+      "url": "https://api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com/medias/000000000000022401.jpg?context=bWFzdGVyfGltYWdlc3wyMTgxNDR8aW1hZ2UvanBlZ3xhRGhsTDJnd1lTOHhNRGc1TnpNMk1ERTVNVFV4T0M4d01EQXdNREF3TURBd01EQXdNakk0TURFdWFuQm58YTY4ZmE4NWYwODM2NzE5MzY5MDc1OTAyNTFjYzVjZTQ4YzNkN2UwMTI4NGQ2YjI1ZjY4OTNmNmI5OTQ0ZWJkMw",
+      "error": "HTTP Error 403: "
+    },
+    {
+      "id": "764",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005461_1.jpg?v=1767615894&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "765",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005459_1.jpg?v=1767615908&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "766",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005810_1.jpg?v=1767615861&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "781",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008781_processed.jpg?v=1767614452&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "782",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008828_processed.jpg?v=1767614453&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "783",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/12/2024-10-30T145758.204.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "784",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/282588/image_1920?unique=63c070c",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "786",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006019_processed.jpg?v=1773306532&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "793",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3005934_1.jpg?v=1767615125&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "794",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003339_1.jpg?v=1767615106&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "796",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003485_1.jpg?v=1767615184",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "806",
+      "url": "https://cdn.mafrservices.com/sys-master-root/h9d/hd1/50311402979358/73004_main.jpg",
+      "error": "invalid size"
+    },
+    {
+      "id": "809",
+      "url": "https://cdn.mafrservices.com/pim-content/EGY/media/product/37132/1727017204/37132_main.jpg",
+      "error": "invalid size"
+    },
+    {
+      "id": "810",
+      "url": "https://cdn.mafrservices.com/pim-content/EGY/media/product/177920/1727017204/177920_main.jpg",
+      "error": "invalid size"
+    },
+    {
+      "id": "813",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/ISIS-CARAWAY-12PACK.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "816",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/01/2025-01-21T143458.058.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "821",
+      "url": "https://cdn.mafrservices.com/pim-content/EGY/media/product/37136/1727017204/37136_main.jpg?im=Resize%3D400",
+      "error": "invalid size"
+    },
+    {
+      "id": "835",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/285285/image_1920?unique=166c507",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "852",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/320080/image_1920?unique=63c070c",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "853",
+      "url": "https://maipharmacy.co/cdn/shop/files/0_1_26751fed-e886-4788-a339-6dc66d07504d.webp?v=1747839671&width=533",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "855",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/08/2024-08-20T142853.116.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "862",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/282065/image_1920?unique=c5aa1d5",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "866",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/02/2024-02-08T152131.603.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "867",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/07/2025-07-26T164905.544.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "870",
+      "url": "https://abdinpharmacies.com/web/image/product.template/26322/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "873",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3000650_processed.jpg?v=1767614482",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "877",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008000_1.jpg?v=1767616681",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "878",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/282059/image_1920?unique=20d13fc",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "880",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/09/2024-09-07T134809.873.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "882",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/285049/image_1920?unique=88db6a1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "891",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3002823_1.jpg?v=1767615533",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "895",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008214_processed.jpg?v=1773307699",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "911",
+      "url": "https://alfouadpharmacies.com/cdn/shop/files/PANADOLADVANCE48TAB.webp?v=1765880919&width=500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "913",
+      "url": "https://cdn11.bigcommerce.com/s-4fff2/images/stencil/1280x1280/products/88042/881436/PanadolExtraTabs48s__68290.1693894041.jpg?c=2&imbypass=on",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "919",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006174_1.jpg?v=1767615162",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "930",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/08/PANTONAP-40MG-14-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "933",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008962_processed.jpg?v=1773305403",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "947",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/290452/image_1920?unique=80a2e2b",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "958",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003645_1.jpg?v=1767615879",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "959",
+      "url": "https://delmar-test.linkedgates.com/images/items/111847.JPEG",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "961",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3003623_1.jpg?v=1767615770",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "982",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/05/2025-05-21T144743.322.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "987",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3006964_processed.jpg?v=1767613691&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "998",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/06/PROSS-HAIR-CREAM-150GM.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1000",
+      "url": "https://d36hbw14aib5lz.cloudfront.net/310419663029549456/Zmu2R5pmNK2ZPGRJrPfjq8/prostasolveplus_c9aee885.webp?Expires=1787409581&Key-Pair-Id=K1MP89RTKNH4J&Signature=EAvC0fnMtIS7dqLTvnWpgIp0XRlqUpC3TxIBG3XOPheRpfYh8~QDN4zriU~xCLGotfWO-tQhSn55LXufTRTdq0rkDvWKYbSlFqWgMP4P5lwQ5VNfkRK2HQ6EdLx3kSM6fANKzk~GUveWdAJv6mNUumqu6wAmKysiNWS~tgqmZ5z4oW3CENnCczNB2lOEP0YbyKWtg93lOclZ-1UuQX-BP0AiRMCEtrNJZRx0KsUfPvvholfwAw7nDAOMjFZJwpOyjLLhLk6YRHAZxa4JZj3DTZUv5e-cRl-wWZJg8FT6jFLN8bQm7OStY3-5ubEJ3SKP4-mHp6crGvILgvk5mjlxIA__",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1020",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/02/32.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1023",
+      "url": "https://re3ayapharmacy.com/cdn/shop/files/prontogest-200-mg-30-vaginal-suppositories-910337.jpg?v=1735257176",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1032",
+      "url": "https://image-cdn.ubuy.com/1-broncho-vaxom-increases-the/400_400_100/697d99f8a77477127a0d6e0d.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1038",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008752_processed.jpg?v=1773307056",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1049",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/04/PREGNACARE-PLUS-OMEGA-3-56-CAP-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1070",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/06/Untitled-design-66.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1075",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/12/PRIMOXIZAR-400MG-10-FILM-COATED-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1080",
+      "url": "https://multicare-eg.com/storage/photos/66f91b89d4fae.png",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1088",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3004684_1.jpg?v=1767615987&width=1500",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1095",
+      "url": "https://www.wellcareonline.com/cdn/shop/files/blopress-8mg-plus-tablets-28s_3fa9b585-7873-48d7-8f55-88c444c42378.jpg?v=1762857626&width=533",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1097",
+      "url": "https://stgprevapi.al-dawaa.com/medias/%D8%A8%D9%84%D9%88%D8%A8%D8%B1%D9%8A%D8%B3-16-%D9%85%D8%AC%D9%85-%D9%84%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%81%D8%B9-28-%D9%82%D8%B1%D8%B5_0_515.webp?context=bWFzdGVyfGltYWdlc3w3NzYxMnxpbWFnZS93ZWJwfGFHVXpMMmd4Tnk4NU16WTVPVFUwTWpJeU1URXdMekV3TURNek5GOHdYMkZ5WHpVeE5WZDROVEUxU0Y5WFJVSlFMbmRsWW5BfDczZjk1MDYxMmFiYWIwMTAyZDZmODVlMWM4ZjQ5N2NkOTFkY2Q5NTQxMTU4MjNhY2Q2ZTk5Yzg1Yjk4MzJmZGQ",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1100",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/278293/image_1920?unique=b18e765",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1109",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/10/25-2.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1123",
+      "url": "https://abdinpharmacies.com/web/image/product.template/24671/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1125",
+      "url": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/41qtPKIDgEL._AC_US40.jpg?v=1787562100",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "1153",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/12/2024-12-19T131523.270.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1157",
+      "url": "https://mobicheckin-assets.s3.amazonaws.com/uploads/events/64cd1a777f55ae01a76d112a/guests/64e0dc8ef44ca220dbf9e4b1/guest_products/6505fa537ee91b352ea74ac9/illustration/small_be_ready_cream.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1159",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/05/B-FRESH_MINT_MOUTH_WASH_250ML_%D8%B3.%D8%AC_%D8%A3%D8%AE%D8%B6%D8%B1-removebg-preview.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1166",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/11/BEPRA-20-MG-28-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1201",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/04/BETOLVEX-MULTI-VITAMIN-PLUS-30-.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1214",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/PEDIAGROW-3-MILK-400GM.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1215",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/03/PEDIAMIL-LBW-MILK-350-GM.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1225",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/10/37-7.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1232",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/06/PEROLEAD-5MG-20-ORAL-DISINTEGRATING-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1242",
+      "url": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/180178.webp?v=1786652839",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "1271",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/WhatsApp-Image-2023-09-21-at-12.36.22-PM.jpeg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1273",
+      "url": "https://taypharmacies.com/wp-content/uploads/2022/12/2024-03-03T180700.731.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1278",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/09/BIOTICAFLOX-750MG-7-FILM-COATED-TABLETS-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1345",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/05/2024-07-15T164304.349.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1433",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/11/90-1.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1452",
+      "url": "https://abdinpharmacies.com/web/image/product.template/29531/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1512",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/03/Untitled-design-2026-03-31T113848.488.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1519",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/05/GABIMEDRA-15MG-10-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1562",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/02/GROWTH-FORMULA-FOR-KIDS-CHOCOLATE-400GM.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1600",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/284083/image_1920?unique=9a901c8",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1603",
+      "url": "https://abdinpharmacies.com/web/image/product.template/24747/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1619",
+      "url": "https://multicare-eg.com/storage/photos/XZgCDfToPZ4b1qp87XcePVGvW1hxOMXF10gQmb5W.jpg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1629",
+      "url": "https://taypharmacies.com/wp-content/uploads/2022/12/GINGER-30TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1637",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/JOGEL-ORAL-GEL.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1650",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/10/JOINT-GUARD-PLUS-30-CAPSULES.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1657",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/01/JEPARILON-10MG-10-CHEWABLE-TAB.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1681",
+      "url": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/400298.webp?v=1786652793",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "1686",
+      "url": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/394717.webp?v=1786659651",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "1698",
+      "url": "https://mtalaatpharmacy.com/storage/thumbnail/products/01KJ8C5E2B60F08XFTBCP726MX.webp",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "1715",
+      "url": "https://taypharmacies.com/wp-content/uploads/2022/12/2024-02-21T152421.508.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1790",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/05/DOZOVA-ALPHA-AMYLASE-MANDARIN-FLAVOR-SYRUP-200ML-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1822",
+      "url": "https://www.aptekavhurgade.com/upload/iblock/990/yjp7o16pqn40h041k20nyuezwzqa0nrl.JPG",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1831",
+      "url": "https://abdinpharmacies.com/web/image/product.template/30467/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1893",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/03/DIGICOMAG-20CHEWABLE-TAB.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1896",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/DERMA-SOFT-PLUS-CREAM-100-ML-.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1940",
+      "url": "https://abdinpharmacies.com/web/image/product.template/26301/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1958",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/08/Untitled-design-2023-08-12T120900.931.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "1993",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/12/RAVENNAVALLEY-HAIR-CREAM-PANTHENOL-100GM-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2077",
+      "url": "https://abdinpharmacies.com/web/image/product.template/26564/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2082",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008045_processed.jpg?v=1767613730",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2087",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3008761_processed.jpg?v=1767613724&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2115",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/05/2025-05-31T112321.296.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2116",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_4d773731-8947-4c14-b105-3f923fbeaa7f.jpg?v=1795441799",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2117",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3001701_processed.jpg?v=1767614073&width=750",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2125",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/03/ZSWEV-JOINT-20-FILM-COATED-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2126",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/05/ZKARDOVAL-10-160MG.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2127",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/04/ZKARDOVAL-5-160MG-30-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2133",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_dc2baa87-3d0b-492b-9e54-d42663266c37.jpg?v=1795441834",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2156",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/2024-10-02T151207.565.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2177",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3007004_1.jpg?v=1767615891",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2182",
+      "url": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/56173.webp?v=1786656918",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "2207",
+      "url": "https://marcyrl.com/program_images/2253.jpg",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2208",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/2024-10-09T140111.960.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2217",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3009358_processed.jpg?v=1773308955",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2225",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/09/SANSO-D3-PLUS-4000I.U.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2232",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/11/Sanso-Cod.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2335",
+      "url": "https://perpharm.com/storage/151.jfif",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "2336",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_9a4e4a70-165f-46db-ae5e-f7d0ed33eab9.jpg?v=1795522130",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2337",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/08/2025-08-12T112500.158.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2351",
+      "url": "https://alsaydaliya.com/wp-content/uploads/2025/09/سنتروم-ادلت-centrum-adult-30-tabs.jpg",
+      "error": "'ascii' codec can't encode characters in position 32-37: ordinal not in range(128)"
+    },
+    {
+      "id": "2363",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/SENSODERM-BABY-SOAP-80-GM-527x527-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2365",
+      "url": "https://abdinpharmacies.com/web/image/product.template/25648/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2388",
+      "url": "https://perpharm.com/storage/35-7.jfif",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "2389",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/02/2025-03-02T092835.185.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2396",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/07/SULFAX-JOINT-FORTE-30TAB.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2406",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_8d9751d9-6a56-40f2-84fd-a944c8375958.png?v=1795522069",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2459",
+      "url": "https://abdinpharmacies.com/web/image/product.template/25133/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2467",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/download_-_2023-09-18T103228.381-removebg-preview.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2490",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/11/1-1.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2515",
+      "url": "https://abdinpharmacies.com/web/image/product.template/22676/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2516",
+      "url": "https://abdinpharmacies.com/web/image/product.template/22675/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2518",
+      "url": "https://abdinpharmacies.com/web/image/product.template/22693/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2524",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/02/SYSTANE-HYDRATION-400x400-1.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2529",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/10/2024-01-18T145812.471.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2551",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/04/SECTOR_EXFOLATING_GEL_250_ML-removebg-preview.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2604",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_ebd7e4b9-9909-4fe3-94cb-f8a98d845c34.jpg?v=1795522177",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2643",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/04/Untitled-design-2024-04-14T143052.091.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2685",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/12/FAT-BOOM-30-HARD-GELATIN-CAPSULES.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2686",
+      "url": "https://abdinpharmacies.com/web/image/product.template/28545/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2727",
+      "url": "https://perpharm.com/storage/16-12.jfif",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "2741",
+      "url": "https://anwar.store/cdn/shop/files/1-nia_grande.png?v=1728484351",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2750",
+      "url": "https://perpharm.com/storage/39-12.jfif",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "2758",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/09/download_-_2023-09-14T141845.698-removebg-preview.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2833",
+      "url": "https://aptekavhurgade.com/upload/iblock/5f9/dn7hkerfsj0bzpatj53qtktv8unsonkx.JPG",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2835",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/VENTOLIN-EVOHALER-400x400-1.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2845",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/07/FORTADA-20MG-4FILM-COTED-TAB.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2869",
+      "url": "https://monibpharma.com/uploads/6966a9604259e.jpg",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "id": "2875",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/04/FOLLIGANT-HAIR-SERUM-SPRAY-120ML.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2876",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/04/FOLLIGANT-HAIR-CREAM-100GM.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2877",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/10/Untitled-design-2023-11-26T141154.248.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2884",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/07/VONASPIRE-20MG-30-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2888",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/02/2025-02-12T134507.410.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2892",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/12/38-3.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2910",
+      "url": "https://perpharm.com/storage/54-13.jfif",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "2911",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/11/8-4.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2922",
+      "url": "https://perpharm.com/storage/47-11.jfif",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "2924",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_678b4843-50f7-4dd5-9197-5957a07dc7e9.png?v=1795441736",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "2933",
+      "url": "https://drdawoodstore.com/wp-content/uploads/2024/05/first-voc-hair-cream100gm.webp",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "id": "2947",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/08/FEROGLOBIN-STRAWBERRY-BABY-DROPS-30ML.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "2954",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/09/VIRUSTAT-800MG-35-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3012",
+      "url": "https://abdinpharmacies.com/web/image/product.template/30746/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3038",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/11/44-5.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3064",
+      "url": "https://perpharm.com/storage/macro-carbamide-humectant-soothing-cream-50gm-xcod-01664360165.webp",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "3079",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_a988ceed-883a-429b-9bee-afb747dd61f7.jpg?v=1795518669",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3105",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/07/CALAMINE-LOTION-NOVEX-100ML.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3110",
+      "url": "https://perpharm.com/storage/calci-mash.jfif",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "3136",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/02/CANTINERA-10-HARD-GELATIN-CAPSULES.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3169",
+      "url": "https://perpharm.com/storage/000000000000010145.jpg",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "3213",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_8e809857-e9ad-4c02-b7ac-1966e5566787.png?v=1795518802",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3216",
+      "url": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/45215.webp?v=1786649899",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "3249",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/03/2024-03-13T120521.984.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3252",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_0d5243d4-d847-4b4a-9eeb-dc48b6f10a45.jpg?v=1795518870",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3273",
+      "url": "https://perpharm.com/storage/images-15-19.jpeg",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "3279",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/01/Untitled-design-2026-01-11T115912.339.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3282",
+      "url": "https://beseha.com/wp-content/uploads/2026/06/كولاجرا-رول-اون-عود-عرض-2-قطعة.jpg",
+      "error": "'ascii' codec can't encode characters in position 32-38: ordinal not in range(128)"
+    },
+    {
+      "id": "3290",
+      "url": "https://cdn.mafrservices.com/sys-master-root/h0e/h87/46169158221854/601143_main.jpg?im=Resize%3D480",
+      "error": "invalid size"
+    },
+    {
+      "id": "3334",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_6874bc28-657c-4a96-97cb-988346c7faef.jpg?v=1795445014",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3352",
+      "url": "https://taypharmacies.com/wp-content/uploads/2022/12/9-2.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3356",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/11/2023-11-26T144858.464.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3367",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_11848e91-b081-4821-873f-58db302821b3.jpg?v=1795521793",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3413",
+      "url": "https://www.lotusonline.com/cdn/shop/files/3009107_processed.jpg?v=1773701721",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3442",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_d2dac4f3-3dd1-4b34-b4e8-4d09e22c04da.png?v=1795519764",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3450",
+      "url": "https://abdinpharmacies.com/web/image/product.template/28856/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3451",
+      "url": "https://abdinpharmacies.com/web/image/product.template/28857/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3512",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/12/5-7.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3563",
+      "url": "https://abdinpharmacies.com/web/image/product.template/31116/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3584",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/Untitled-design-67-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3592",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/09/Untitled-design-2025-10-05T122634.145.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3623",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/05/2025-05-05T131103.878.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3642",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/12/60.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3643",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_f156dfbb-75b6-4839-9be3-c883ba027cdb.jpg?v=1795519990",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3658",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/10/%D9%85%D8%A7%D8%B3%D9%83-%D9%86%D9%8A%D8%A8%D9%88%D9%84%D9%8A%D8%B2%D8%B1-%D8%A7%D8%B7%D9%81%D8%A7%D9%84DOLPHIN.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3710",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/08/2025-08-09T150344.482.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3716",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_c6906b31-6bf3-46a2-860f-1d7062dd0090.jpg?v=1795520096",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3719",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/6222019602943-01.webp",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3724",
+      "url": "https://abdinpharmacies.com/web/image/product.template/31308/image_1024?unique=c280a7b",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3746",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/03/2024-04-06T113542.977.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3754",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_55e6b265-e564-49fd-9d63-a346bda12d72.png?v=1795520105",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3760",
+      "url": "https://alfouadpharmacies.com/cdn/shop/files/422.webp?v=1777803252&width=1615",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "3823",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/08/2024-08-05T112305.696.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3824",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/08/2024-08-07T111440.189.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3837",
+      "url": "https://abdinpharmacies.com/web/image/product.template/31305/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3869",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/02/MEMOCITO-CALM-30-SACHET-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3913",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/03/NAVILUCA-150MG-6-CAP.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3916",
+      "url": "https://cdn.mafrservices.com/pim-content/EGY/media/product/439985/1744534804/439985_main.jpg?im=Resize%3D480",
+      "error": "invalid size"
+    },
+    {
+      "id": "3949",
+      "url": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/378708.webp?v=1786660027",
+      "error": "invalid dimensions"
+    },
+    {
+      "id": "3954",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/09/NORMOCARD-10MG-30TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "3965",
+      "url": "https://abdinpharmacies.com/web/image/product.template/29107/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4015",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/01/Nexicure-40-2.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4037",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/08/NUTRIVILLE-VITAMIN-B-30-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4081",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/02/48-1.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4082",
+      "url": "https://abdinpharmacies.com/web/image/product.template/30889/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4089",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/11/HEPTA-PANTHENOL-PINK-WHITENING-WASH-SENSITIVE-AREAS-CLEANSING-250ML.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4090",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/04/HEPTA-PANTHENOL-MAX-BODY-LOTION-200ML.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4136",
+      "url": "https://abdinpharmacies.com/web/image/product.template/28673/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "4159",
+      "url": "https://nourpharmacies.com/cdn/shop/files/product-image_3fd1c875-76cc-4b5c-84cf-1f4e4d32b5c1.jpg?v=1795519524&width=1920",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "4194",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/02/2024-02-21T132001.250.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230034",
+      "url": "https://abdinpharmacies.com/web/image/product.template/25708/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230039",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/05/2025-05-26T155154.436.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230040",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/05/2025-05-19T121027.127.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230055",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_b4853050-6356-4d1d-bc75-fec00d8d9a94.jpg?v=1795518296",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "230076",
+      "url": "https://abdinpharmacies.com/web/image/product.template/29115/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230103",
+      "url": "https://abdinpharmacies.com/web/image/product.template/27464/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230197",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/08/GLAMY-LAB-PURIFYING-FOAM-CLEANSER-.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230237",
+      "url": "https://perpharm.com/storage/googlecom-embedded-2022-01-13t201645765.jpeg",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "230266",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_3724b98d-96f4-4b10-b27f-748a2dbc5b64.jpg?v=1795522118",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "230304",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/10/Untitled-design-2025-10-21T155125.306.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230326",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/10/C-RETARD-500MG-20CAP.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230332",
+      "url": "https://perpharm.com/storage/000000000000001897.jpg",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "id": "230443",
+      "url": "https://taypharmacies.com/wp-content/uploads/2025/07/COVERAM-5MG-5-MG-30-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230446",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/06/COLLAGEN-PEPTIDES-VANILLA-POWDER-NATURES-PLUS-364GM.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230461",
+      "url": "https://abdinpharmacies.com/web/image/product.template/23971/image_1024",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230462",
+      "url": "https://www.mouradpharmacy.com/web/image/product.product/286149/image_1920?unique=8246fce",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230475",
+      "url": "https://taypharmacies.com/wp-content/uploads/2023/03/LEZBERG-40MG-30-TAB.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230476",
+      "url": "https://cdn.shopify.com/s/files/1/0667/6270/2901/files/product-image_ca9f8578-e1a0-42ed-8753-3d0ac5fb70b9.png?v=1795519811",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "230483",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/10/LENTRA-PLUS-20-HARD-GELATIN-CAP.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230487",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/08/MAG-WHITES-PLUS-30-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230534",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/10/NUTRIVILLE-VITAMIN-C-1000MG-LIPOSOMAL-30-TAB-1.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230535",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/02/Untitled-design-2026-02-24T142923.004.png",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230537",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/08/NUTRIVILLE-MAGNESIUM-GLYCINATE-150MG-30-TAB.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230538",
+      "url": "https://taypharmacies.com/wp-content/uploads/2026/07/NUTRIVILLE-NAD-300MG-30-CAPSULES.jpg",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "230563",
+      "url": "https://taypharmacies.com/wp-content/uploads/2024/07/2024-07-10T134942.626.png",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
