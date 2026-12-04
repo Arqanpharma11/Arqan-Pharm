@@ -1,0 +1,108 @@
+name: Cache existing catalog photos locally
+on:
+  push:
+    paths:
+      - '.github/workflows/arqan-cache-existing-photos.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: arqan-existing-photo-cache
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Create thumbnails of existing sources without editing product records
+        run: |
+          cat > /tmp/arqan_photo_cache.py <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageOps
+          from io import BytesIO
+          from urllib.request import Request, urlopen
+          from urllib.parse import urlsplit
+          import json, re, hashlib, concurrent.futures, sys
+          dest=Path('assets/catalog-photo-cache')
+          dest.mkdir(exist_ok=True,parents=True)
+          output=Path('data/arkan-local-photo-cache.json')
+          report=Path('data/arkan-local-photo-cache-report.json')
+          html=Path('index.html').read_text(encoding='utf-8')
+          seedblock=html.split('const verifiedImageSeeds = {',1)[1].split('const imageSeedBatches',1)[0]
+          sources=set(re.findall(r"'(\d+)':\s*\{\s*src:\s*'(https://[^']+)'",seedblock))
+          auto=json.loads(Path('data/arkan-auto-published-images.json').read_text(encoding='utf-8'))
+          for pid,row in auto.get('byId',{}).items():
+              if row.get('status') in ('candidate_preview','auto_published_strict_unverified_pack'):
+                  sources.add((str(pid),row.get('url','')))
+          quick=json.loads(Path('data/arkan-quick-image-candidates.json').read_text(encoding='utf-8'))
+          for pid,row in quick.get('byId',{}).items():
+              if isinstance(row,list) and row: sources.add((str(pid),row[0]))
+          allowed=set()
+          for pid,url in sources:
+              if not re.fullmatch(r'\d+',pid) or not isinstance(url,str): continue
+              u=urlsplit(url)
+              if u.scheme!='https' or not u.hostname or u.username or u.password: continue
+              if u.hostname in ('raw.githubusercontent.com','arqanpharma11.github.io'): continue
+              allowed.add((pid,url))
+          current=json.loads(output.read_text()) if output.exists() else {'schema':1,'byId':{}}
+          existing={(pid,r['url']):r for pid,rows in current['byId'].items() for r in rows if Path(r['path']).is_file()}
+          todo=sorted(allowed-existing.keys(),key=lambda x:(int(x[0]),x[1]))
+          limit=int(sys.argv[1])
+          todo=todo[:limit]
+          Image.MAX_IMAGE_PIXELS=20_000_000
+          def run(pair):
+              pid,url=pair
+              try:
+                  req=Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/webp,image/png,image/jpeg,image/*;q=0.8'})
+                  with urlopen(req,timeout=8) as resp:
+                      raw=resp.read(6_000_001)
+                  if not 200<=len(raw)<=6_000_000: raise ValueError('invalid size')
+                  with Image.open(BytesIO(raw)) as image:
+                      image.load()
+                      if min(image.size)<80 or image.width*image.height>20_000_000: raise ValueError('invalid dimensions')
+                      im=ImageOps.exif_transpose(image)
+                      im.thumbnail((256,256),Image.Resampling.LANCZOS)
+                      im=im.convert('RGBA' if 'A' in im.getbands() or 'transparency' in im.info else 'RGB')
+                      path=dest/(pid+'-'+hashlib.sha256(url.encode()).hexdigest()[:16]+'.webp')
+                      im.save(path,'WEBP',quality=85,method=3)
+                  with Image.open(path) as check: check.verify()
+                  return pair,{'url':url,'path':path.as_posix()},None
+              except Exception as exc: return pair,None,str(exc)[:150]
+          failed=[]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=24) as pool:
+              for pair,record,error in pool.map(run,todo):
+                  if record: existing[pair]=record
+                  else: failed.append({'id':pair[0],'url':pair[1],'error':error})
+          by_id={}
+          for (pid,url),record in existing.items():
+              if (pid,url) in allowed: by_id.setdefault(pid,[]).append(record)
+          output.write_text(json.dumps({'schema':1,'byId':by_id},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+          report.write_text(json.dumps({'sources':len(allowed),'attemptedThisRun':len(todo),'cachedSources':sum(map(len,by_id.values())),'cachedProductIds':len(by_id),'failedThisRun':len(failed),'failures':failed},ensure_ascii=False,indent=2),encoding='utf-8')
+          print('Cached source URLs:',sum(map(len,by_id.values())),'failed this run:',len(failed))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python /tmp/arqan_photo_cache.py 220
+          git add assets/catalog-photo-cache data/arkan-local-photo-cache.json data/arkan-local-photo-cache-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish first batch of exact-source local catalog thumbnails"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          python /tmp/arqan_photo_cache.py 5000
+          git add assets/catalog-photo-cache data/arkan-local-photo-cache.json data/arkan-local-photo-cache-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish remaining reachable exact-source catalog thumbnails"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Validate existing catalog and UI scripts
+        run: |
+          node scripts/verify_pdf_master_catalog.cjs
+          node --check assets/arkan-cart-invoice.js
+          python scripts/check_portal_javascript.py
