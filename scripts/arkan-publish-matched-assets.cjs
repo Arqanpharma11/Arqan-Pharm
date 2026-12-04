@@ -47,12 +47,14 @@ const outDir='assets/product-images';fs.mkdirSync(outDir,{recursive:true});
 const repo=process.env.GITHUB_REPOSITORY||'Arqanpharma11/Arqan-Pharm';
 if(!/^[\w.-]+\/[\w.-]+$/.test(repo))throw Error('Invalid GitHub repo');
 const branch='main',budget=Math.min(250,Math.max(1,Number.parseInt(process.env.ARKAN_ASSET_PUBLISH_BUDGET,10)||8));
-const report={processed:0,published:0,skipped:0,rejected:{},ids:[]};
+const report={processed:0,published:0,skipped:0,rejected:{},discoveryReasons:{},ids:[]};
 const reject=reason=>{report.rejected[reason]=(report.rejected[reason]||0)+1};
 for(const values of rows){
   if(report.published>=budget)break;
   const r=Object.fromEntries(columns.map((k,i)=>[k,values[i]||'']));
   report.processed++;
+  const discoveryReason=(r.status||'missing_status')+':'+(r.reason||'missing_reason');
+  report.discoveryReasons[discoveryReason]=(report.discoveryReasons[discoveryReason]||0)+1;
   const id=r.code,product=catalog.get(id);
   if(!product||seeds.has(id)||manifest.byId[id]){report.skipped++;continue}
   // Require independent multi-source match or strict OCR. No contradictory review images.

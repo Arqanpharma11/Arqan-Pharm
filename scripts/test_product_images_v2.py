@@ -57,3 +57,20 @@ with patch.object(m, "download", return_value=object()) as download, \
     assert m.indexed_pack(product, name, names, "") is None
 
 print("PASS: public catalog index uses OCR and retains pack quantity, strength and URL checks")
+
+
+# A merchant count is not a mismatch when the master omits it; explicit SKU
+# differences and competing pack counts remain blocked. OCR is still mandatory.
+name = "بانادول 500مجم اقراص"
+names = ["Panadol 500mg tablets", name]
+merchant = {"title": "Panadol 500mg 20 tablets", "productPage": candidate["productPage"], "imageUrl": candidate["imageUrl"]}
+with patch.object(m, "download", return_value=object()) as download, \
+     patch.object(m, "quality_ok", return_value=True), \
+     patch.object(m, "ocr_check", return_value=True) as ocr:
+    assert m.indexed_pack({"name":name,"candidates":[merchant]},name,names,"") is not None
+    assert m.indexed_pack({"name":name,"candidates":[merchant,dict(merchant,title="Panadol 500mg 10 tablets")]},name,names,"") is None
+    assert m.indexed_pack({"name":name,"candidates":[dict(merchant,title="Panadol 250mg 20 tablets")]},name,names,"") is None
+    ocr.return_value = None
+    assert m.indexed_pack({"name":name,"candidates":[merchant]},name,names,"") is None
+assert m.forms_of("بانادول 500مجم 20قرص") == {"tablet"}
+print("PASS: merchant count handling, conflicting quantities and attached dosage form")

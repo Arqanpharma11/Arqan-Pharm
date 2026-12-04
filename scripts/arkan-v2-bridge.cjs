@@ -25,13 +25,18 @@ const publicationFile='data/arkan-auto-published-images.json';
 const published=fs.existsSync(publicationFile)?JSON.parse(fs.readFileSync(publicationFile,'utf8')).byId||{}:{};
 const uncovered=items.filter((x,i)=>!exclusions.has(i+1)&&!known.has(String(x.id)));
 // Prioritize absent links, but retain existing candidates for future verification.
-const order=(a,b)=>Number(a.cat==='أدوية')-Number(b.cat==='أدوية')||a.id-b.id;
+// Prefer products with real indexed storefront candidates, rather than spending
+// every search cycle on rate-limited open web discovery. The cursor still wraps.
+const indexedPath='data/arkan-image-candidate-review.json';
+const indexedIds=new Set(fs.existsSync(indexedPath)?(JSON.parse(fs.readFileSync(indexedPath,'utf8')).items||[]).filter(x=>x.candidates?.length).map(x=>String(x.id)):[]);
+const order=(a,b)=>Number(!indexedIds.has(String(a.id)))-Number(!indexedIds.has(String(b.id)))||Number(a.cat==='أدوية')-Number(b.cat==='أدوية')||a.id-b.id;
 const active=uncovered.filter(x=>!published[String(x.id)]?.url).sort(order);
 const cursorFile='data/arkan-v2-cursor.json';
 const cursor=fs.existsSync(cursorFile)?JSON.parse(fs.readFileSync(cursorFile,'utf8')):{offset:0};
 const prior=items.find(x=>x.id===Number(cursor.lastAttemptedId));
-const next=prior?active.findIndex(x=>order(x,prior)>0):-1;
-const offset=prior?Math.max(0,next):Number(cursor.offset||0)%Math.max(1,active.length);
+// Migrate old cursor once when changing priority order; subsequent runs rotate.
+const next=prior&&cursor.priorityVersion===2?active.findIndex(x=>order(x,prior)>0):-1;
+const offset=prior&&cursor.priorityVersion===2?Math.max(0,next):0;
 const budget=Math.max(1,Math.min(250,Number.parseInt(process.env.ARKAN_V2_BATCH_SIZE,10)||24));
 const batch=[...active.slice(offset),...active.slice(0,offset)].slice(0,budget);
 const dest='data/arkan-v2-search-input.csv';
@@ -107,7 +112,7 @@ if(process.argv.includes('--ingest')){
   const firstUnprocessed=orderedIds.findIndex(id=>!attempted.has(id));
   const finished=firstUnprocessed<0?orderedIds.length:firstUnprocessed;
   if(finished)fs.writeFileSync(cursorFile,JSON.stringify({
-    lastAttemptedId:orderedIds[finished-1]
+    lastAttemptedId:orderedIds[finished-1],priorityVersion:2
   },null,2)+'\n');
   console.log(JSON.stringify({searched:lines.length,publishedCandidateThumbnails:queued,arabicOnlyCandidates:arabicOnly,duplicateImages,remotePreviewEnabled,rejectedForAutoPublication:blocked}));
 }

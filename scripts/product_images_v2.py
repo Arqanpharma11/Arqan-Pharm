@@ -223,7 +223,7 @@ def ordered_tokens(text):
 
 
 def forms_of(text):
-    return {FORM_WORD[w] for w in re.findall(r"\w+", norm(text)) if w in FORM_WORD}
+    return {FORM_WORD[w] for w in re.findall(r"[^\W\d_]+", norm(text)) if w in FORM_WORD}
 
 
 def numbers_of(text):
@@ -567,7 +567,7 @@ def load_storefront_candidates(path):
 def indexed_pack(item, name, names, barcode):
     if item.get("name") != name:
         return None
-    for candidate in item["candidates"][:3]:
+    for candidate in item["candidates"][:8]:
         page, url = candidate["productPage"], candidate["imageUrl"]
         product, image = urlparse(page), urlparse(url)
         if (product.scheme != "https" or product.netloc not in INDEX_SHOP_HOSTS
@@ -575,13 +575,27 @@ def indexed_pack(item, name, names, barcode):
                 or image.scheme != "https" or image.netloc not in INDEX_IMAGE_HOSTS):
             continue
         title = candidate["title"]
-        score, verdict, _ = evaluate_any(names, title, url_text(page), barcode)
-        if (verdict != "ok" or score < 0.85 or evaluate(name, title, url_text(page), barcode)[1] == "reject"
+        # Merchant titles often include pack quantities absent from the master.
+        # Do not invent a catalog pack quantity, and never ignore a specified one.
+        # Preserve the dosage form while comparing names without the extra count.
+        expected_counts = pack_counts(name)
+        comparable_title = title if expected_counts else COUNT_RE.sub(
+            lambda m: re.sub(r"^\d+(?:[.,]\d+)?\s*(?:x\s*)?", "", m.group(0)),
+            norm(title))
+        score, verdict, _ = evaluate_any(names, comparable_title, url_text(page), barcode)
+        if (verdict != "ok" or score < 0.85 or evaluate(name, comparable_title, url_text(page), barcode)[1] == "reject"
                 or compare_numbers(numbers_of(name), numbers_of(title)) != "confirmed"
-                or (pack_counts(name) and pack_counts(name) != pack_counts(title))
+                or (expected_counts and expected_counts != pack_counts(title))
                 or not forms_of(name).issubset(forms_of(title))
                 or variants_of(ordered_tokens(name)) != variants_of(ordered_tokens(title))):
             continue
+        # A catalog lacking a pack count cannot disambiguate different sizes.
+        # Keep conflicting merchant pack quantities for manual review.
+        if not expected_counts:
+            other_counts = {tuple(pack_counts(c.get("title", ""))) for c in item["candidates"]
+                            if pack_counts(c.get("title", ""))}
+            if len(other_counts) > 1:
+                continue
         photo = download(url)
         if photo is not None and quality_ok(photo) and ocr_check(photo, names, strict=True) is True:
             return score, photo, url, page
