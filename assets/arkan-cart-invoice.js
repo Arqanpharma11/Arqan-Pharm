@@ -152,3 +152,90 @@ document.addEventListener('click',function(e){
  if(e.target.closest('button[onclick="downloadInvoiceHTMLFile()"],button[onclick="triggerNativePrint()"]'))fix();
 },true);
 })();
+
+
+/* Performance v48: reduce redundant search work, defer optional image indexes off the gateway. */
+(function(){
+'use strict';
+const portal=document.getElementById('pharmacist-portal-view');
+const admin=document.getElementById('admin-portal-view');
+const input=document.getElementById('pharm-search-input');
+const catalog=document.getElementById('pharm-tab-content-catalog');
+if(!portal||!admin||!input||!catalog)return;
+const visible=n=>!n.classList.contains('hidden');
+let searchTimer=0,composition=false;
+const originalMatch=window.productMatches;
+if(typeof originalMatch==='function'){
+ let lastRaw=null,prepared=null;
+ window.productMatches=function(p,rawQuery){
+   if(rawQuery!==lastRaw||!prepared){
+     const q=normAr(rawQuery).trim();
+     const tokens=tokenizeName(q).filter(t=>!/^(دواء|دوا|ادويه|ادوية|علاج|علاجات|ادوييه)$/.test(t)).map(t=>({t,d:/^\d/.test(t),k:keyOfTok(t)}));
+     prepared={q,tokens};lastRaw=rawQuery;
+   }
+   const {q,tokens}=prepared;
+   if(!q)return true;
+   const c=getSearchIdx(p);
+   if(c.ar.includes(q)||c.en.includes(q)||!tokens.length)return true;
+   return tokens.every(({t,d,k})=>c.ar.includes(t)||c.en.includes(t)||(d?c.toks.some(x=>x.d&&x.t.startsWith(t)):k.length>=2&&c.toks.some(x=>!x.d&&x.k.startsWith(k))));
+ };
+}
+const originalRender=window.renderPharmacistCatalog;
+const originalImageSearch=window.getGoogleProductImageUrl;
+let dirty=false;
+if(typeof originalRender==='function'){
+ window.renderPharmacistCatalog=function(){
+   if(!visible(portal)||!visible(catalog)){dirty=true;return;}
+   dirty=false;
+   // Avoid scanning the entire catalog once per displayed product to build an image-search URL.
+   const lookup=new Map(products.map(p=>[String(p.id),p]));
+   if(typeof originalImageSearch==='function'){
+     window.getGoogleProductImageUrl=function(id){
+       const item=lookup.get(String(id));
+       if(!item)return 'https://www.google.com/imghp';
+       const terms=[item.name,getEn(item),item.cat].map(v=>String(v||'').trim()).filter(Boolean);
+       return 'https://www.google.com/search?tbm=isch&q='+encodeURIComponent([...new Set(terms)].join(' '));
+     };
+   }
+   try{return originalRender.apply(this,arguments);}
+   finally{if(typeof originalImageSearch==='function')window.getGoogleProductImageUrl=originalImageSearch;}
+ };
+ const refreshIfNeeded=()=>{if(dirty&&visible(portal)&&visible(catalog))window.renderPharmacistCatalog();};
+ const routeObserver=new MutationObserver(refreshIfNeeded);
+ routeObserver.observe(portal,{attributes:true,attributeFilter:['class']});
+ routeObserver.observe(catalog,{attributes:true,attributeFilter:['class']});
+ function searchSoon(){
+   clearTimeout(searchTimer);
+   if(composition)return;
+   searchTimer=setTimeout(()=>{if(visible(portal)&&visible(catalog)){pharmCurrentPage=1;window.renderPharmacistCatalog();}},160);
+ }
+ // Capture the search field's inline input handler, not other form inputs or buttons.
+ input.addEventListener('input',e=>{e.stopImmediatePropagation();searchSoon();},true);
+ input.addEventListener('compositionstart',()=>{composition=true;clearTimeout(searchTimer);});
+ input.addEventListener('compositionend',()=>{composition=false;searchSoon();});
+}
+function deferIndex(name){
+ const original=window[name];
+ if(typeof original!=='function')return;
+ let started=false,pending=false,observer;
+ function launch(){
+   if(started||!pending||(!visible(portal)&&!visible(admin)))return;
+   started=true;if(observer)observer.disconnect();
+   const task=()=>Promise.resolve(original()).catch(e=>console.warn('Optional image index:',e));
+   if(typeof requestIdleCallback==='function')requestIdleCallback(task,{timeout:1200});
+   else setTimeout(task,200);
+ }
+ window[name]=function(){
+   if(started)return;
+   pending=true;
+   if(!observer){observer=new MutationObserver(launch);for(const n of [portal,admin])observer.observe(n,{attributes:true,attributeFilter:['class']});}
+   launch();
+ };
+}
+deferIndex('loadArkanQuickImageCandidates');
+deferIndex('loadArkanAutoPublishedImages');
+const style=document.createElement('style');
+style.id='arqan-performance-v48';
+style.textContent='@media screen{#pharmacist-portal-view .shortage-pill{animation:none!important}#pharmacist-portal-view #pharm-catalog-tbody tr,#pharmacist-portal-view #pharm-catalog-tbody button{transition:none!important}#pharmacist-portal-view #pharm-catalog-tbody img{filter:none!important}#invoice-print-modal,#order-review-modal,#product-image-modal{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.arkan-tap-glow{display:none!important}#arkan-reading-progress{will-change:auto!important}@media(max-width:760px){#pharmacist-portal-view #pharm-catalog-tbody button{box-shadow:none!important}#pharmacist-portal-view #pharm-cart-sidebar>.bg-white{box-shadow:0 2px 8px #123b2d14!important}}}';
+document.head.appendChild(style);
+})();
