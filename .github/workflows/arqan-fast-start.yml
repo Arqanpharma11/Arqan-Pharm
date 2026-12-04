@@ -1,0 +1,81 @@
+name: Optimize Arqan startup and brand images
+on:
+  push:
+    paths:
+      - '.github/workflows/arqan-fast-start.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: arqan-fast-start
+  cancel-in-progress: false
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Optimize actual brand assets and remove forced startup delay
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import re
+          root=Path('.')
+          index=root/'index.html'
+          page=index.read_text(encoding='utf-8')
+          before=page
+          for source,target,maxdim in [
+              ('marketing/arqan-logo-3d.png','marketing/arqan-logo-3d-fast.webp',512),
+              ('marketing/arqan-logo-3d.png','marketing/arqan-logo-3d-small.webp',112),
+              ('marketing/arqan-mark-3d.png','marketing/arqan-mark-3d-fast.webp',112)]:
+              with Image.open(source) as im:
+                  im=im.convert('RGBA')
+                  im.thumbnail((maxdim,maxdim),Image.Resampling.LANCZOS)
+                  im.save(target,'WEBP',quality=87,method=6)
+              assert Path(target).stat().st_size < Path(source).stat().st_size
+              print(f'{source}: {Path(source).stat().st_size} -> {target}: {Path(target).stat().st_size}')
+          page=page.replace('./marketing/arqan-logo-3d.png?v=intro44','./marketing/arqan-logo-3d-fast.webp')
+          page=page.replace('./marketing/arqan-mark-3d.png?v=smooth3','./marketing/arqan-mark-3d-fast.webp')
+          page=page.replace('./marketing/arqan-logo-3d.png?v=smooth3" alt=""','./marketing/arqan-logo-3d-fast.webp" alt=""')
+          page=page.replace('./marketing/arqan-logo-3d.png?v=smooth3" alt="Arkan"','./marketing/arqan-logo-3d-small.webp" alt="Arkan"')
+          page=page.replace('img[src*="arqan-logo-3d.png"][alt="Arkan"]','img[src*="arqan-logo-3d-small.webp"][alt="Arkan"]')
+          page=page.replace('Math.max(0,3000-(performance.now()-started))','Math.max(0,400-(performance.now()-started))')
+          page=page.replace('timer=setTimeout(reveal,8500);','timer=setTimeout(reveal,1200);')
+          page=page.replace('./assets/arkan-ui.css?v=green1','./assets/arkan-ui.css?v=fast49')
+          page=page.replace('./assets/arkan-cart-invoice.js?v=2','./assets/arkan-cart-invoice.js?v=fast49')
+          assert 'timer=setTimeout(reveal,1200);' in page
+          assert 'arqan-logo-3d-fast.webp' in page
+          assert 'arqan-mark-3d-fast.webp' in page
+          assert 'arqan-logo-3d-small.webp' in page
+          assert page.count('const imageLegacySeedSources = ')==before.count('const imageLegacySeedSources = ')
+          index.write_text(page,encoding='utf-8')
+          sw=Path('sw.js')
+          code=sw.read_text(encoding='utf-8')
+          code=code.replace('Arqan PWA v48','Arqan PWA v49').replace('arkan-pharma-cloud-v48','arkan-pharma-cloud-v49').replace("fresh.searchParams.set('arqan_release', '48')","fresh.searchParams.set('arqan_release', '49')")
+          code=code.replace("'./marketing/arqan-logo-3d.png', './marketing/arqan-mark-3d.png', './assets/arkan-ui.css?v=green1', './assets/arkan-cart-invoice.js?v=2'","'./marketing/arqan-logo-3d-fast.webp', './marketing/arqan-logo-3d-small.webp', './marketing/arqan-mark-3d-fast.webp', './assets/arkan-ui.css?v=fast49', './assets/arkan-cart-invoice.js?v=fast49'")
+          code=code.replace(r'marketing\/arqan-(?:logo|mark)-3d\.png',r'marketing\/arqan-(?:logo|mark)-3d(?:-fast|-small)?\.(?:png|webp)')
+          assert 'arkan-pharma-cloud-v49' in code
+          assert 'arqan-logo-3d-fast.webp' in code
+          sw.write_text(code,encoding='utf-8')
+          PY
+      - name: Validate application and catalog
+        run: |
+          python scripts/check_portal_javascript.py
+          node --check sw.js
+          node --check assets/arkan-cart-invoice.js
+          node scripts/verify_pdf_master_catalog.cjs
+      - name: Commit optimized files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html sw.js marketing/arqan-logo-3d-fast.webp marketing/arqan-logo-3d-small.webp marketing/arqan-mark-3d-fast.webp
+          if ! git diff --cached --quiet; then
+            git commit -m "Optimize original brand logos and remove startup delay v49"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
