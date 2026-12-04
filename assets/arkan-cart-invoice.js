@@ -250,41 +250,17 @@ if(typeof base!=='function')return;
 let mirrors=Object.create(null);
 window.getArkanCatalogImage=function(item){
  const url=base(item);
- const rec=mirrors[String(item.id)];
+ const rec=(mirrors[String(item.id)]||[]).find(x=>x.url===url);
  return rec&&rec.url===url&&/^assets\/catalog-photo-cache\/\d+-[a-f0-9]{16}\.webp$/.test(rec.path)?rec.path:url;
 };
 const oldError=window.arkanHandlePackError;
 window.arkanHandlePackError=function(img,id){
- const rec=mirrors[String(id)];
+ const rec=(mirrors[String(id)]||[]).find(x=>x.path===img.getAttribute('src'));
  if(rec&&img.getAttribute('src')===rec.path){
    img.src=rec.url;return;
  }
  return oldError(img,id);
 };
-const origAuto=window.loadArkanAutoPublishedImages;
-if(typeof origAuto==='function'){
- let pending=null;
- window.loadArkanAutoPublishedImages=function(){
-   if(pending)return pending;
-   pending=(async()=>{
-     try{
-       const r=await fetch('./data/arkan-auto-photo-browse.json',{cache:'default'});
-       if(!r.ok)throw Error('compact index unavailable');
-       const data=await r.json();
-       if(!data||!data.byId||data.schema!==1)throw Error('invalid index');
-       const byId=new Map(products.map(p=>[String(p.id),p]));
-       for(const [id,rec] of Object.entries(data.byId)){
-         const product=byId.get(id);
-         if(!product||!rec||!['auto_published_strict_unverified_pack','candidate_preview'].includes(rec.status)||rec.catalogName!==product.name||!/^https:\/\//.test(rec.url||''))continue;
-         if(PROD_IMG_VERIFIED[id]===true&&PROD_IMAGES[id])continue;
-         ARKAN_AUTO_PUBLISHED_PACKS[id]=rec;
-       }
-       if(currentSession?.role==='pharmacist')requestAnimationFrame(()=>window.renderPharmacistCatalog());
-     }catch(e){await origAuto();}
-   })();
-   return pending;
- };
-}
 async function loadMirrors(){
  try{
    const r=await fetch('./data/arkan-local-photo-cache.json',{cache:'default'});
