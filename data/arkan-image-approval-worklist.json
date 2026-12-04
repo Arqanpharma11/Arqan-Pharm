@@ -8,7 +8,7 @@
  "rejectionCounts": {
   "metadata_pass_needs_visual_review": 637,
   "modified_release_not_confirmed": 1,
-  "strength_or_stage_not_present_in_catalog": 968,
+  "strength_or_stage_not_present_in_catalog": 965,
   "strength_stage_or_pack_mismatch": 80,
   "previous_verified_listing_form_mismatch": 4,
   "dosage_form_mismatch": 12,
@@ -2785,12 +2785,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Isis Pharma Teen Derm Hydra - 40ml",
+     "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
+     "title": "Isis Pharma Ruboril Expert SPF 50 + 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -2844,12 +2844,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Isis Pharma Teen Derm Hydra - 40ml",
+     "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
+     "title": "Isis Pharma Ruboril Expert SPF 50 + 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -3005,12 +3005,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Isis Pharma Teen Derm Hydra - 40ml",
+     "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
+     "title": "Isis Pharma Ruboril Expert SPF 50 + 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -8855,7 +8855,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Ashwagandha KSM-66 300mg - 60 Capsules",
+     "title": "Dozova Ashwagandha KSM-66 600mg - 60 Capsules",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -8918,7 +8918,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Ashwagandha KSM-66 300mg - 60 Capsules",
+     "title": "Dozova Ashwagandha KSM-66 600mg - 60 Capsules",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -8961,7 +8961,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Ashwagandha KSM-66 300mg - 60 Capsules",
+     "title": "Dozova Ashwagandha KSM-66 600mg - 60 Capsules",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -9011,7 +9011,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Ashwagandha KSM-66 300mg - 60 Capsules",
+     "title": "Dozova Ashwagandha KSM-66 600mg - 60 Capsules",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -11831,11 +11831,6 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Sanso C Plus - 28 Tablets",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "SANSO C PLUS 900 MG ( VIT. A 450 MCG + VIT. C 900 MG + VIT. D3 1000 IU + VIT. E 15 MG + ZINC  11 MG ) 28 TABLETS",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -11856,17 +11851,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Sanso C Plus - 28 Tablets",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Sanso Zinc 25 mg 30-Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Sanso D3 Plus 28-Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "SANSO CAL-D ( VIT. D 400 IU + CALCIUM 800 MG + MAGNESIUM 130 MG + ZINC 5 MG + COPPER 440 MCG + SELENIUM 30 MCG + BORON 7.38 MG ) 30 CHEWABLE TABLETS",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12134,7 +12129,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12159,7 +12154,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12184,7 +12179,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12209,7 +12204,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12234,7 +12229,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12259,7 +12254,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12284,7 +12279,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12309,7 +12304,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12384,7 +12379,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Starville Whitening Roll-On - 60ml",
+     "title": "Starville Sweet Vanilla Whitening Roll On – 60ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -15671,18 +15666,18 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Shaan Tulip Rose Body Milk Lotion - 300ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/shaan-tulip-rose-body-milk-lotion-300ml-237890.jpg?v=1733361271",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/shaan-tulip-rose-body-milk-lotion-300ml",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "Shaan Body Milk Lotion - 300ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/products/shaan-body-milk-lotion-for-dry-to-very-dry-skin-300ml-550864.jpg?v=1708357949",
      "sourceName": "Bloom Pharmacy",
      "productPage": "https://www.bloompharmacy.com/products/shaan-body-milk-lotion-for-dry-to-very-dry-skin-300ml",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Shaan BODY MILK VANILLA COCONUT 300ML",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/75.webp?v=1779986529",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/shaan-body-milk-vanilla-coconut-300ml",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -15698,11 +15693,6 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Shaan Cica Cream Face & Body Double Repair Moisturizer - 60gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Shaan CICA ARNICA+ CREAM 40GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -15710,6 +15700,11 @@
     {
      "title": "Shaan CICA CREAM 60GM",
      "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Shaan Cica Cream 60Gm",
+     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -15764,18 +15759,18 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Shaan Cica Cream Face & Body Double Repair Moisturizer - 60gm",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/shaan-cica-cream-face-body-double-repair-moisturizer-60gm-826563.jpg?v=1739273607",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/shaan-cica-cream-double-repair-moisturizer-face-body-60gm",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "Shaan Hand Cream - 60gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/products/shaan-hand-cream-60gm-789768.jpg?v=1708357950",
      "sourceName": "Bloom Pharmacy",
      "productPage": "https://www.bloompharmacy.com/products/shaan-hand-cream-50gm",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Shaan OILY MATTE MATTIFYING GEL CREAM 60GM",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/OILYMATTE60GM_1.webp?v=1779986644",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/shaan-oily-matte-mattifying-gel-cream-60gm",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -16149,12 +16144,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Sebio Control Acne Prone Skin Cream - 60ml",
+     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16169,17 +16164,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Vacation Sebio Control Acne Prone Skin Cream - 60ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Vacation SPF 50+ Sunscreen Cream - 60ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Vacation Aqua repair cica cream gel 60ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Vacation Sunscreen Cream SPF50+ 60 ml | واقي شمس فاكيشن SPF50+ 60 مل",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "VACATION WHITE NIGHT CREAM  60ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16199,12 +16194,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Sebio Control Acne Prone Skin Cream - 60ml",
+     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16224,12 +16219,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Sebio Control Acne Prone Skin Cream - 60ml",
+     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16244,17 +16239,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Vacation Sebio Control Acne Prone Skin Cream - 60ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Vacation SPF 50+ Sunscreen Cream - 60ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Vacation Aqua repair cica cream gel 60ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Vacation Sunscreen Cream SPF50+ 60 ml | واقي شمس فاكيشن SPF50+ 60 مل",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "VACATION WHITE NIGHT CREAM  60ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16274,12 +16269,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Sebio Control Acne Prone Skin Cream - 60ml",
+     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -17621,11 +17616,6 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Ferroduonal 100 mg - 30 Capsules",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "FERRODUONAL ( Ferrous II Glycine Sulphate 567.7 mg Equivalent to 100 mg Elemental Iron ) 30 Capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -17978,7 +17968,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18003,7 +17993,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18028,7 +18018,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18053,7 +18043,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18078,7 +18068,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18103,7 +18093,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18128,7 +18118,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18153,7 +18143,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18178,7 +18168,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18203,7 +18193,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Capixy Advance Repair Leave In Hair Mask - 250ml",
+     "title": "Capixy Hair Fertilizer Shampoo - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -23482,14 +23472,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Mounjaro Kwikpen 15 Mg / 0.6 Ml x 4 Doses",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/mounjaro-kwikpen-15-mg-06-ml-x-4-doses-1391073.jpg?v=1760600765",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/mounjaro-kwikpen-15-mg-0-6-ml-x-4-doses",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "Mounjaro  15 Mg / 0.6 Ml  S.c.  1 Kwik-Pen  2.4 Ml / 4 Doses",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/616588.webp?v=1786656394",
      "sourceName": "Azzam Pharmacy",
@@ -25449,17 +25431,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25509,17 +25491,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25549,17 +25531,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25574,17 +25556,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25599,17 +25581,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25624,17 +25606,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25649,17 +25631,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25674,17 +25656,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25699,17 +25681,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta panthenol cream for face & body 50g",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25724,17 +25706,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta panthenol cream for face & body 50g",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25749,17 +25731,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta panthenol cream for face & body 50g",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25774,17 +25756,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta panthenol cream for face & body 50g",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25829,17 +25811,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25854,17 +25836,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Panthenol Light Body Lotion - 100ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25879,17 +25861,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Carbamide Twenty Cream 20% Urea - 50gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Hepta Panthenol Hair Cream - 100gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta panthenol cream for face & body 50g",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25919,11 +25901,6 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Carbamide Twenty Cream 20% Urea - 50gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Hepta Carbamide  50 Gm  Cream",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -25939,11 +25916,6 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hepta Carbamide Twenty Cream 20% Urea - 50gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "HEPTA CARBAMIDE LOTION 120ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -25951,6 +25923,11 @@
     {
      "title": "HEPTA CARBAMIDE BODY WASH FOR DRY TO VERY DRY SKIN 300ML",
      "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hepta Carbamide  50 Gm  Cream",
+     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
