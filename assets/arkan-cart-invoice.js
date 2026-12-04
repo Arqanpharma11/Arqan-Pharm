@@ -20,3 +20,89 @@ window.ArqanSendPreviewInvoice=function(action){
   else sendOrderDirectlyToWhatsApp();
 };
 })();
+
+
+/* Pharmacist contrast and repeat orders. Historical invoices are never edited. */
+(function(){
+'use strict';
+const portal=document.getElementById('pharmacist-portal-view');
+const list=document.getElementById('pharm-tracking-orders-list');
+if(!portal||!list)return;
+const style=document.createElement('style');
+style.id='arqan-pharm-order-contrast-v5';
+style.textContent=String.raw`
+@media screen{
+#pharmacist-portal-view #pharm-catalog-tbody button[onclick^="addPharmCartFromInput"]{background:#124b37!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:2px solid #082d20!important;box-shadow:0 3px 0 #082d20!important;min-height:40px;font-weight:900!important}
+#pharmacist-portal-view :is(#pharm-view-tab-catalog,#pharm-view-tab-tracking,#arkan-notification-settings,#pharm-shortage-btn,#pharm-clear-search,.pmode-btn,#arkan-comfort-bar button,button[onclick="ArqanPreviewCartInvoice()"],button[onclick="switchPharmPortalTab('tracking')"],a[href="./pack-guide.html"]){border:2px solid #24543d!important;box-shadow:0 2px 0 #24543d!important;font-weight:800!important}
+#pharmacist-portal-view :is(#pharm-view-tab-catalog,#pharm-view-tab-tracking,#pharm-shortage-btn,.pmode-btn).bg-arkan-dark,#pharmacist-portal-view #pharm-tab-content-catalog button[onclick="ArqanPreviewCartInvoice()"],#pharmacist-portal-view button[onclick="switchPharmPortalTab('tracking')"][style]{background:#124b37!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+#pharmacist-portal-view :is(#pharm-view-tab-catalog,#pharm-view-tab-tracking,#arkan-notification-settings,#pharm-shortage-btn,.pmode-btn,#pharm-clear-search,#arkan-comfort-bar button):not(.bg-arkan-dark){background:#e3eee5!important;color:#123b2d!important;-webkit-text-fill-color:#123b2d!important}
+#pharmacist-portal-view #pharm-my-orders-badge,#pharmacist-portal-view #pharm-shortage-count{background:#124b37!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+#pharmacist-portal-view .pmode-btn.cursor-not-allowed{border-style:dashed!important;background:#f2f5f2!important;color:#4b6355!important;-webkit-text-fill-color:#4b6355!important;box-shadow:none!important}
+#pharmacist-portal-view :is(#pharm-cat-filter,#pharm-use-filter){border:2px solid #24543d!important}
+#pharmacist-portal-view .arqan-reorder-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 13px;border:2px solid #24543d!important;border-radius:12px;background:#e3eee5!important;color:#123b2d!important;-webkit-text-fill-color:#123b2d!important;font:800 13px/1.5 Cairo,Tajawal,system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 0 #24543d}
+#pharmacist-portal-view .arqan-reorder-primary{background:#124b37!important;color:white!important;-webkit-text-fill-color:white!important}
+#pharmacist-portal-view .arqan-reorder-btn:focus-visible{outline:3px solid #bfa05a;outline-offset:3px}
+}
+`;
+document.head.appendChild(style);
+const norm=value=>String(value??'').trim().replace(/\s+/g,' ').toLowerCase();
+const phone=value=>String(value??'').replace(/\D/g,'');
+function repeat(orderId,edit){
+ const user=currentSession?.user;
+ if(currentSession?.role!=='pharmacist'||!user||portal.classList.contains('hidden'))return;
+ const source=orders.find(o=>String(o.id)===String(orderId)&&phone(o.phone)&&phone(o.phone)===phone(user.phone));
+ if(!source||!Array.isArray(source.lines)||!source.lines.length){showToast('تعذر العثور على طلب صالح تابع لحسابك.','error');return;}
+ const next={},missing=[],byName=new Map();
+ for(const p of products){const k=norm(p.name);if(!byName.has(k))byName.set(k,[]);byName.get(k).push(p);}
+ for(const line of source.lines){
+   let matches=byName.get(norm(line.name))||[];
+   if(matches.length>1&&line.englishName)matches=matches.filter(x=>norm(getEn(x))===norm(line.englishName));
+   const p=matches.length===1?matches[0]:null,q=Number(line.qty);
+   if(!p||!Number.isInteger(q)||q<1||q>9999||(Number(next[p.id])||0)+q>9999){missing.push(String(line.name||'صنف غير معروف'));continue;}
+   next[p.id]=(Number(next[p.id])||0)+q;
+ }
+ if(!Object.keys(next).length){showToast('الأصناف السابقة غير قابلة للمطابقة في الكتالوج الحالي.','error');return;}
+ if(missing.length){
+   const info='تعذر مطابقة أو إعادة بعض الأصناف: '+missing.slice(0,10).join('، ')+(missing.length>10?' ...':'');
+   if(!edit){showToast(info+' — اختر طلب مرة أخرى مع التعديل.','error');return;}
+   if(!window.confirm(info+'\nهل تريد متابعة الأصناف المطابقة فقط؟'))return;
+ }
+ if(Object.keys(cart).some(k=>Number(cart[k])>0)&&!window.confirm('لديك أصناف في السلة الحالية. هل تريد استبدالها بأصناف الطلب السابق؟'))return;
+ cart=next;persistState(KEYS.CART,cart);
+ const mode=source.payMode,allowed=Object.prototype.hasOwnProperty.call(PAYMENT_LABELS,mode)&&(mode==='cash'||isCreditUnlockedForUser(user));
+ pharmPaymentMode=allowed?mode:'cash';
+ window.ArqanDeliveryDetails?.reset();
+ const address=document.getElementById('arqan-delivery-address'),date=document.getElementById('arqan-delivery-date'),time=document.getElementById('arqan-delivery-time');
+ if(address)address.value=source.address||user.address||'';
+ const slot=String(source.deliverySlot||'').match(/^(\d{4}-\d{2}-\d{2})\s*-\s*الساعة\s*(\d{2}:\d{2})$/);
+ if(slot&&date&&time&&new Date(slot[1]+'T'+slot[2]).getTime()>Date.now()){date.value=slot[1];time.value=slot[2];}
+ switchPharmPortalTab('catalog');updatePharmPaymentUI();renderPharmacistCatalog();renderPharmacistCart();
+ if(edit){
+   const sidebar=document.getElementById('pharm-cart-sidebar');
+   if(sidebar){sidebar.classList.remove('hidden');sidebar.scrollIntoView({behavior:'smooth',block:'start'});}
+   showToast('تم تجهيز الطلب للتعديل. عدّل الأصناف والكميات، ثم حوّل السلة إلى فاتورة لتعديل العنوان وموعد التسليم.');
+ }else{
+   showToast('تم تجهيز الطلب مرة أخرى بالأسعار الحالية. راجع الفاتورة وحدد موعد التسليم قبل الإرسال.');
+   window.ArqanPreviewCartInvoice();
+ }
+}
+function enhance(){
+ for(const b of list.querySelectorAll('button[onclick^="printSavedOrderInvoice("]')){
+   if(b.dataset.arqanRepeatReady==='1')continue;
+   const m=b.getAttribute('onclick').match(/^printSavedOrderInvoice\((\d+)\)$/);
+   if(!m||!b.parentElement)continue;
+   const parent=b.parentElement;
+   parent.style.flexWrap='wrap';
+   for(const edit of [false,true]){
+     const btn=document.createElement('button');
+     btn.type='button';btn.className='arqan-reorder-btn'+(edit?'':' arqan-reorder-primary');
+     btn.textContent=edit?'✎ طلب مرة أخرى مع التعديل':'↻ طلب مرة أخرى';
+     btn.addEventListener('click',()=>repeat(m[1],edit));
+     parent.insertBefore(btn,b);
+   }
+   b.dataset.arqanRepeatReady='1';
+ }
+}
+enhance();
+new MutationObserver(enhance).observe(list,{childList:true});
+})();
