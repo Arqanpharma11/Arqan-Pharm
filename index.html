@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preload" as="image" href="./marketing/arqan-logo-3d.png?v=intro44" fetchpriority="high">
+    <link rel="preload" as="image" href="./marketing/arqan-logo-3d-fast.webp" fetchpriority="high">
 <style>.hidden{display:none!important}body{background:#edf5ef;color:#123b2d}
 #arkan-pharm-search-wrap{min-width:0;flex:0 0 100%;width:100%;position:static}
 #arkan-pharm-search-wrap svg{pointer-events:none}
@@ -105,7 +105,7 @@ window.arkanTailwindConfig = {
    document.head.appendChild(script);
  }
  const link=document.createElement('link');
- link.rel='stylesheet';link.media='print';link.href='./assets/arkan-ui.css?v=green1';
+ link.rel='stylesheet';link.media='print';link.href='./assets/arkan-ui.css?v=fast49';
  link.onload=function(){link.onload=null;link.media='all';requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.classList.add('arkan-ui-ready')));};
  link.onerror=function(){link.remove();fallback();};
  document.head.appendChild(link);
@@ -254,7 +254,7 @@ window.arkanFirebaseReady=(function(){
 <body class="min-h-screen flex flex-col selection:bg-arkan-sand selection:text-arkan-dark">
     <div id="arkan-launch-intro" aria-label="أركان فارما" role="presentation">
         <div class="arkan-intro-content">
-            <img src="./marketing/arqan-logo-3d.png?v=intro44" alt="أركان فارم" width="768" height="768" fetchpriority="high" decoding="async">
+            <img src="./marketing/arqan-logo-3d-fast.webp" alt="أركان فارم" width="768" height="768" fetchpriority="high" decoding="async">
         </div>
     </div>
 
@@ -284,10 +284,10 @@ window.arkanFirebaseReady=(function(){
             await waitForStyles();
             await frame();
             await frame();
-            const remaining=Math.max(0,3000-(performance.now()-started));
+            const remaining=Math.max(0,400-(performance.now()-started));
             setTimeout(reveal,remaining);
         }
-        timer=setTimeout(reveal,8500);
+        timer=setTimeout(reveal,1200);
         if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready,{once:true});
         else ready();
         window.addEventListener('pageshow',e=>{if(e.persisted)reveal();});
@@ -306,7 +306,7 @@ window.arkanFirebaseReady=(function(){
                 <!-- Custom SVG Logo & Brand Title -->
                 <div id="arqan-brand-trigger" class="flex items-center gap-3.5">
                     <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-arkan-dark via-arkan-primary to-arkan-bronze p-1.5 shadow-md flex items-center justify-center shrink-0 border border-arkan-sand">
-                        <img src="./marketing/arqan-mark-3d.png?v=smooth3" alt="شعار أركان فارما" class="w-full h-full object-contain" width="56" height="56" style="display:block;max-width:56px;max-height:56px;object-fit:contain">
+                        <img src="./marketing/arqan-mark-3d-fast.webp" alt="شعار أركان فارما" class="w-full h-full object-contain" width="56" height="56" style="display:block;max-width:56px;max-height:56px;object-fit:contain">
                     </div>
                     <div>
                         <div class="flex items-center gap-2">
@@ -363,7 +363,7 @@ window.arkanFirebaseReady=(function(){
     <section id="portal-gateway-view" class="flex-1 flex items-center justify-center py-8 px-4 sm:px-6">
         <div class="max-w-5xl w-full space-y-6">
 
-            <div id="arqan-premium-hero"><div class="arqan-hero-copy"><span class="arqan-eyebrow">أركان فارم • القاهرة</span><h2>إدارة أذكى<br><em>لمشتريات صيدليتك</em></h2><p>اكتشف الأصناف والأسعار والخصومات، وجهّز طلبات صيدليتك وفواتيرها من مكان واحد.</p><div class="arqan-hero-actions"><button type="button" data-arqan-auth="register">ابدأ الآن</button><button type="button" data-arqan-auth="login">تسجيل الدخول</button></div></div><div class="arqan-hero-art" aria-hidden="true"><div class="arqan-art-ring"></div><div class="arqan-art-card"><img src="./marketing/arqan-logo-3d.png?v=smooth3" alt="" width="240" height="240"></div><div class="arqan-float arqan-float-one">✚</div><div class="arqan-float arqan-float-two">%</div></div></div>
+            <div id="arqan-premium-hero"><div class="arqan-hero-copy"><span class="arqan-eyebrow">أركان فارم • القاهرة</span><h2>إدارة أذكى<br><em>لمشتريات صيدليتك</em></h2><p>اكتشف الأصناف والأسعار والخصومات، وجهّز طلبات صيدليتك وفواتيرها من مكان واحد.</p><div class="arqan-hero-actions"><button type="button" data-arqan-auth="register">ابدأ الآن</button><button type="button" data-arqan-auth="login">تسجيل الدخول</button></div></div><div class="arqan-hero-art" aria-hidden="true"><div class="arqan-art-ring"></div><div class="arqan-art-card"><img src="./marketing/arqan-logo-3d-fast.webp" alt="" width="240" height="240"></div><div class="arqan-float arqan-float-one">✚</div><div class="arqan-float arqan-float-two">%</div></div></div>
 <div id="arqan-benefits"><article><span>⌕</span><div><strong>بحث سريع عن الأصناف</strong><p>استعرض الكتالوج بسهولة</p></div></article><article><span>٪</span><div><strong>أسعار وخصومات واضحة</strong><p>راجع احتياجات صيدليتك</p></div></article><article><span>✓</span><div><strong>طلبات وفواتير إلكترونية</strong><p>التوزيع داخل القاهرة</p></div></article></div>
             <!-- Two Portals Selection Grid -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
@@ -22389,7 +22389,7 @@ ${url}`);
             if (device === 'mobile') {
                 box.innerHTML = `
                     <div class="flex items-center gap-3">
-                        <img src="./marketing/arqan-logo-3d.png?v=smooth3" alt="Arkan" class="w-11 h-11 rounded-xl border border-arkan-sand">
+                        <img src="./marketing/arqan-logo-3d-small.webp" alt="Arkan" class="w-11 h-11 rounded-xl border border-arkan-sand">
                         <div class="flex-1">
                             <p class="font-black text-arkan-dark">تثبيت التطبيق على الموبايل (معاينة)</p>
                             <p class="text-[11px] text-arkan-bronze">مخزن أركان • يظهر كأيقونة مستقلة على شاشة الهاتف ويفتح بدون شريط متصفح.</p>
@@ -22400,7 +22400,7 @@ ${url}`);
             } else {
                 box.innerHTML = `
                     <div class="flex items-center gap-3">
-                        <img src="./marketing/arqan-logo-3d.png?v=smooth3" alt="Arkan" class="w-11 h-11 rounded-xl border border-arkan-sand">
+                        <img src="./marketing/arqan-logo-3d-small.webp" alt="Arkan" class="w-11 h-11 rounded-xl border border-arkan-sand">
                         <div class="flex-1">
                             <p class="font-black text-arkan-dark">تثبيت برنامج سطح المكتب للكمبيوتر (معاينة)</p>
                             <p class="text-[11px] text-arkan-bronze">مخزن أركان • يُثبّت في قائمة ابدأ (Start Menu) وسطح المكتب لطباعة الفواتير بسرعة.</p>
@@ -22859,7 +22859,7 @@ ${url}`);
 </script>
 
 <script src="./assets/arkan-invoice-ui.js?v=1"></script>
-<script src="./assets/arkan-cart-invoice.js?v=2"></script>
+<script src="./assets/arkan-cart-invoice.js?v=fast49"></script>
 <style>
 #arqan-private-admin[hidden]{display:none!important}
 #portal-gateway-view>div{max-width:1240px;width:100%}
@@ -23086,7 +23086,7 @@ body>header{background:#f6faf7;border-bottom-color:#d6e6dc}
 #arqan-brand-trigger:hover img{transform:translateY(-1px)}
 .arqan-art-card{background:radial-gradient(ellipse at 30% 15%,#cfe8d8,#9ecbb1 75%);border:0;box-shadow:0 15px 32px #052d2250,inset 0 1px 0 #d6eddba0;border-radius:30px;overflow:visible;padding:7px;transform:none}
 .arqan-art-card img{width:100%;height:100%;object-fit:contain;filter:none}
-img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transparent!important;box-shadow:none!important;object-fit:contain}
+img[src*="arqan-logo-3d-small.webp"][alt="Arkan"]{border:0!important;background:transparent!important;box-shadow:none!important;object-fit:contain}
 @media(max-width:720px){.arqan-art-card{width:min(70%,220px);border-radius:22px}.arqan-hero-art{min-height:225px}}
 @media(prefers-reduced-motion:reduce){#arqan-brand-trigger img{transition:none;transform:none!important}}
 }
