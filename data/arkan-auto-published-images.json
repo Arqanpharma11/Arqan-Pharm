@@ -12190,6 +12190,20 @@
       "matchReason": "manual_visible_pack_and_product_source_match",
       "sha256": "8b11a38a7eb273851a8d65c4b5c4f7ff58a86850e42b96ade2eb9f8da7e39b36"
     },
+    "1635": {
+      "url": "https://cdn.dawaagate.com/images/medicines/guava-syrup-120-ml-21551-a673cd.webp",
+      "source": "www.dawaagate.com",
+      "sourcePage": "https://www.dawaagate.com/medicine/guava-syrup-120-ml",
+      "license": "not_verified_for_redistribution",
+      "catalogName": "جوافة شراب ك25",
+      "englishName": "Guava syrup 120 ml",
+      "title": "Guava syrup 120 ml",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchReason": "brand_form_visible; catalog volume unspecified",
+      "provenance": "Manually inspected external reference image; no image file copied; commercial reuse rights unconfirmed"
+    },
     "1636": {
       "catalogName": "جوتال وايتنج لوشن",
       "englishName": "Gotal Waitnag Lotion",
@@ -13732,6 +13746,20 @@
       "sha256": "3c29691f000b98015d8457fcbf88a4ec84480825cd70cda3c2f4073eee278347",
       "manualVisualInspected": true,
       "matchReason": "product_pack_visually_checked_against_catalog_and_source_listing"
+    },
+    "1776": {
+      "url": "https://cdn.dawaagate.com/thumbs/320/images/medicines/deltasone-075mg-30-tab-23490-726199.webp",
+      "source": "www.dawaagate.com",
+      "sourcePage": "https://www.dawaagate.com/medicine/deltasone-075mg-30-tab",
+      "license": "not_verified_for_redistribution",
+      "catalogName": "دلتازون3 شريط",
+      "englishName": "Deltasone 0.75 mg 30 tablets",
+      "title": "Deltasone 0.75 mg 30 tablets",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchReason": "brand_visible; source lists 3 units; catalog strength unspecified",
+      "provenance": "Manually inspected external reference image; no image file copied; commercial reuse rights unconfirmed"
     },
     "1777": {
       "catalogName": "دلتازون شراب س جديد",
@@ -28205,6 +28233,20 @@
       "matchReason": "manual_catalog_and_retailer_title_comparison",
       "attribution": "Azzam Pharmacy",
       "note": "External candidate preview; image availability and visual package not independently verified."
+    },
+    "2983": {
+      "url": "https://cdn.dawaagate.com/images/medicines/philozac-20mg-30-caps-7785-8e328b.webp",
+      "source": "www.dawaagate.com",
+      "sourcePage": "https://www.dawaagate.com/medicine/philozac-20mg-30-caps",
+      "license": "not_verified_for_redistribution",
+      "catalogName": "فيلوزاك20 كبسول",
+      "englishName": "Philozac 20 mg 30 capsules",
+      "title": "Philozac 20 mg 30 capsules",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchReason": "brand_strength_form_visible; count unspecified in catalog",
+      "provenance": "Manually inspected external reference image; no image file copied; commercial reuse rights unconfirmed"
     },
     "2984": {
       "catalogName": "فيلوسيف1 جم اقراص",
