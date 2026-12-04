@@ -106,3 +106,49 @@ function enhance(){
 enhance();
 new MutationObserver(enhance).observe(list,{childList:true});
 })();
+
+
+/* Invoice columns: keep numeric cells as actual table cells in preview, print and exported HTML. */
+(function(){
+'use strict';
+const body=document.getElementById('inv-modal-tbody');
+if(!body)return;
+const table=body.closest('table'),sheet=document.getElementById('invoice-printable-sheet');
+if(!table||!sheet)return;
+const widths=[5,35,9,13,9,14,15];
+const set=(el,key,value)=>el.style.setProperty(key,value,'important');
+const style=document.createElement('style');
+style.id='arqan-invoice-table-layout-v1';
+style.textContent='@media screen and (max-width:640px){#invoice-printable-sheet table{min-width:600px!important}} @media print{@page{size:A4;margin:10mm}#invoice-print-modal:not(.hidden){position:absolute!important;inset:0 auto auto 0!important;width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important;backdrop-filter:none!important}#invoice-print-modal:not(.hidden)>div{width:100%!important;max-width:none!important;overflow:visible!important;border:0!important;box-shadow:none!important;margin:0!important}#invoice-printable-sheet{padding:0!important}#invoice-printable-sheet table{min-width:0!important}#invoice-printable-sheet table tr{break-inside:avoid;page-break-inside:avoid}#invoice-printable-sheet table thead{display:table-header-group!important}#invoice-printable-sheet table tbody{display:table-row-group!important}#invoice-printable-sheet .overflow-x-auto{overflow:visible!important}}';
+document.head.appendChild(style);
+function fix(){
+ set(table,'display','table');set(table,'width','100%');set(table,'table-layout','fixed');set(table,'border-collapse','collapse');set(table,'direction','rtl');set(table,'font-size','11px');
+ if(!table.querySelector('colgroup[data-arqan-invoice-cols]')){
+   const cols=document.createElement('colgroup');cols.dataset.arqanInvoiceCols='1';
+   widths.forEach(w=>{const c=document.createElement('col');c.style.width=w+'%';cols.appendChild(c);});
+   table.insertBefore(cols,table.firstChild);
+ }
+ const head=table.tHead;
+ if(head)set(head,'display','table-header-group');
+ set(body,'display','table-row-group');
+ for(const row of table.rows){
+   set(row,'display','table-row');set(row,'break-inside','avoid');set(row,'page-break-inside','avoid');
+   const header=row.parentElement===head;
+   Array.from(row.cells).forEach((cell,i)=>{
+     set(cell,'display','table-cell');set(cell,'box-sizing','border-box');set(cell,'vertical-align','middle');
+     set(cell,'padding','9px 4px');set(cell,'text-align',i===1?'right':'center');set(cell,'border-bottom','1px solid #d6e6dc');
+     set(cell,'white-space',header||i===1?'normal':'nowrap');
+     set(cell,'overflow-wrap',header||i===1?'anywhere':'normal');
+     if(header){set(cell,'background-color','#123b2d');set(cell,'color','#fff');set(cell,'font-weight','800');set(cell,'direction','rtl');}
+     else if(i!==1){set(cell,'direction','ltr');set(cell,'unicode-bidi','isolate');set(cell,'font-variant-numeric','tabular-nums');set(cell,'font-family','Arial,system-ui,sans-serif');}
+     else{set(cell,'direction','rtl');}
+   });
+ }
+}
+fix();
+new MutationObserver(fix).observe(body,{childList:true});
+window.addEventListener('beforeprint',fix);
+document.addEventListener('click',function(e){
+ if(e.target.closest('button[onclick="downloadInvoiceHTMLFile()"],button[onclick="triggerNativePrint()"]'))fix();
+},true);
+})();
