@@ -1,5 +1,5 @@
-// Arqan PWA v50: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
-const CACHE_NAME = 'arkan-pharma-cloud-v50';
+// Arqan PWA v51: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
+const CACHE_NAME = 'arkan-pharma-cloud-v51';
 const SHELL = ['./icons/arqan-emerald-202612-192.png', './icons/arqan-emerald-202612-512.png', './icons/arqan-emerald-202612.svg', './index.html', './manifest.json', './arkan-logo.svg', './icons/arkan-192.png', './icons/arkan-512.png', './assets/arkan-platform-qr.svg', './marketing/arqan-logo-3d.png', './marketing/arqan-mark-3d.png', './assets/arkan-ui.css?v=green1', './assets/arkan-cart-invoice.js?v=2', './assets/arkan-invoice-ui.js?v=1'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.allSettled(SHELL.map(path => cache.add(new Request(path, {cache:'reload'}))))));
@@ -55,6 +55,12 @@ self.addEventListener('fetch', (event) => {
   }
   // Always let the browser load UI files directly; no rewritten request or worker interception.
   if (/\/assets\/arkan-(?:ui\.css|cart-invoice\.js|invoice-ui\.js)$/.test(url.pathname)) return;
+  // Reuse normal HTTP cache for the two public image indexes, including on reload.
+  // No product image mapping is changed and no large CacheStorage write is added.
+  if (/\/data\/arkan-(?:auto-published-images|quick-image-candidates)\.json$/.test(url.pathname)) {
+    event.respondWith(fetch(new Request(request, {cache:'default'})));
+    return;
+  }
   // Let the browser's native HTTP cache handle product photos. Caching every
   // full-resolution pharmacy image into the service-worker cache caused
   // excessive writes and memory pressure when browsing large lists.
