@@ -1,6 +1,6 @@
-// Arqan PWA v43: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
-const CACHE_NAME = 'arkan-pharma-cloud-v43';
-const SHELL = ['./icons/arqan-emerald-202612-192.png', './icons/arqan-emerald-202612-512.png', './icons/arqan-emerald-202612.svg', './index.html', './manifest.json', './arkan-logo.svg', './icons/arkan-192.png', './icons/arkan-512.png', './assets/arkan-platform-qr.svg', './marketing/arqan-page-transparent.png', './marketing/arqan-logo-3d.png', './marketing/arqan-mark-3d.png'];
+// Arqan PWA v44: conditional network-first HTML, lightweight static shell, no bulk photo CacheStorage writes.
+const CACHE_NAME = 'arkan-pharma-cloud-v44';
+const SHELL = ['./icons/arqan-emerald-202612-192.png', './icons/arqan-emerald-202612-512.png', './icons/arqan-emerald-202612.svg', './index.html', './manifest.json', './arkan-logo.svg', './icons/arkan-192.png', './icons/arkan-512.png', './assets/arkan-platform-qr.svg', './marketing/arqan-logo-3d.png?v=intro44', './marketing/arqan-logo-3d.png', './marketing/arqan-mark-3d.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.allSettled(SHELL.map(path => cache.add(new Request(path, {cache:'reload'}))))));
   self.skipWaiting();
@@ -44,7 +44,7 @@ self.addEventListener('fetch', (event) => {
   // excessive writes and memory pressure when browsing large lists.
   if (url.pathname.includes('/assets/product-images/')) return;
   // Static icons and manifest remain available offline without caching catalog media.
-  const staticNames = ['/icons/arqan-emerald-202612-192.png', '/icons/arqan-emerald-202612-512.png', '/icons/arqan-emerald-202612.svg', '/manifest.json', '/arkan-logo.svg', '/icons/arkan-192.png', '/icons/arkan-512.png', '/assets/arkan-platform-qr.svg', '/assets/arkan-ui.css', '/marketing/arqan-page-transparent.png', '/marketing/arqan-logo-3d.png', '/marketing/arqan-mark-3d.png'];
+  const staticNames = ['/icons/arqan-emerald-202612-192.png', '/icons/arqan-emerald-202612-512.png', '/icons/arqan-emerald-202612.svg', '/manifest.json', '/arkan-logo.svg', '/icons/arkan-192.png', '/icons/arkan-512.png', '/assets/arkan-platform-qr.svg', '/assets/arkan-ui.css', '/marketing/arqan-logo-3d.png', '/marketing/arqan-mark-3d.png'];
   if (staticNames.some(name => url.pathname.endsWith(name))) {
     event.respondWith((async () => {
       try { return await fetch(new Request(request, {cache:'no-cache'})); }
