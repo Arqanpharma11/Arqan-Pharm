@@ -900,7 +900,7 @@ window.arkanFirebaseReady=(function(){
                 </button>
             </div>
             <div class="flex flex-wrap items-center gap-3 text-xs">
-                <span class="font-bold text-arkan-dark">التوصيل داخل القاهرة فقط • الحد الأدنى 10,000 ج.م (إلا للحسابات المعفاة من الإدارة)</span>
+                <span class="font-bold text-arkan-dark">التوصيل داخل القاهرة فقط • أول طلب مؤهل 5,000 ج.م بعد مراجعة الطلبات السابقة • الطلبات التالية 10,000 ج.م (إلا للحسابات المعفاة)</span>
                 <span class="text-arkan-sand">|</span>
                 <span class="font-extrabold text-arkan-bronze">المتاح: <span id="pharm-visible-count" class="num-en text-arkan-dark">0</span> صنف</span>
             </div>
@@ -8847,7 +8847,36 @@ ${window.location.href}
             ).filter(o => o.payMode === 'cash' || (o.payLabel && o.payLabel.includes('نقدي'))).length;
         }
 
-        function isMinimumOrderExempt(user) {
+        // The first saved order is eligible only when current and archived histories are clear.
+function arqanOrderPhone(value) {
+    let v=String(value||'').replace(/[٠-٩]/g,d=>String(d.charCodeAt(0)-1632)).replace(/[^0-9]/g,'');
+    if(v.startsWith('0020'))v=v.slice(2);
+    if(v.startsWith('20')&&v.length===12)v='0'+v.slice(2);
+    return v;
+}
+function arqanPriorOrder(user,list) {
+    const phone=arqanOrderPhone(user?.phone), name=String(user?.pharmName||'').trim();
+    return list.some(o=>o&&((phone&&arqanOrderPhone(o.phone)===phone)||(!o.phone&&name&&String(o.pharmName||'').trim()===name)));
+}
+async function arqanFirstOrderMinimum(user) {
+    if(isMinimumOrderExempt(user))return 0;
+    if(!user?.phone||arqanPriorOrder(user,[...orders,...ordersArchive])||!firestoreDB)return 10000;
+    try {
+        const phone=String(user.phone), normalized=arqanOrderPhone(phone);
+        const variants=[...new Set([phone,normalized,'20'+normalized.slice(1),'+20'+normalized.slice(1),'0020'+normalized.slice(1)])];
+        const tests=[];
+        for(const collection of ['orders','ordersArchive']){
+            const ref=firestoreDB.collection(collection);
+            tests.push(ref.where('phone','in',variants).limit(1).get({source:'server'}));
+            if(user.pharmName)tests.push(ref.where('pharmName','==',user.pharmName).get({source:'server'}));
+        }
+        const result=await arqanLoginTimeout(Promise.all(tests),10000,'تعذر مراجعة الطلبات السابقة');
+        if(result.some(q=>arqanPriorOrder(user,q.docs.map(d=>d.data()))))return 10000;
+        if(arqanPriorOrder(user,[...orders,...ordersArchive]))return 10000;
+        return 5000;
+    }catch(_){return 10000;}
+}
+function isMinimumOrderExempt(user) {
             if (!user) return false;
             const latestRecord = pharmacists.find(p => p.phone === user.phone) || user;
             return latestRecord.minOrderExempt === true;
@@ -8942,45 +8971,42 @@ ${window.location.href}
         }
 
         async function handlePharmacistRegister(e) {
-            e.preventDefault();
-            if(window.arkanPlatformReady) await window.arkanPlatformReady;
-            const pharmName = document.getElementById('reg-pharm-name').value.trim();
-            const docName = document.getElementById('reg-doc-name').value.trim();
-            const phone = document.getElementById('reg-phone').value.trim();
-            const address = document.getElementById('reg-address').value.trim();
-            const password = document.getElementById('reg-password').value.trim();
-
-            if (!pharmName || !docName || !phone || !address || !password) {
-                showToast('يرجى إدخال جميع الحقول المطلوبة.', 'error');
-                return;
-            }
-
-            const existingIdx = pharmacists.findIndex(p => p.phone === phone);
-            const existingUser = existingIdx > -1 ? pharmacists[existingIdx] : null;
-            const newUser = {
-                id: existingUser ? existingUser.id : Date.now(),
-                pharmName,
-                docName,
-                phone,
-                address,
-                password,
-                creditOverride: existingUser?.creditOverride || 'auto',
-                createdAt: existingUser?.createdAt || new Date().toLocaleDateString('ar-EG')
-            };
-
-            if (existingIdx > -1) {
-                pharmacists[existingIdx] = newUser;
-            } else {
-                pharmacists.push(newUser);
-            }
-            persistState(KEYS.PHARMACISTS, pharmacists);
-            cloudSavePharmacist(newUser);
-
-            enterPharmacistPortal(newUser);
-            showToast(`تم إنشاء حساب ${pharmName} والدخول بنجاح!`);
-            // Optional new-account welcome signal; no persistence or business logic.
-            if (existingIdx === -1) window.dispatchEvent(new Event('arkan-new-pharmacy-welcome'));
-        }
+    e.preventDefault();
+    const form=e.target, btn=form.querySelector('button[type="submit"]');
+    if(btn?.disabled)return;
+    const status=document.getElementById('arqan-register-status');
+    function message(text){if(status)status.textContent=text;else showToast(text,'error');}
+    const pharmName=document.getElementById('reg-pharm-name').value.trim();
+    const docName=document.getElementById('reg-doc-name').value.trim();
+    const phone=arqanOrderPhone(document.getElementById('reg-phone').value);
+    const address=document.getElementById('reg-address').value.trim();
+    const password=document.getElementById('reg-password').value.trim();
+    if(!pharmName||!docName||!phone||!address||!password){message('يرجى استكمال بيانات الصيدلية.');return;}
+    if(!/^01[0125][0-9]{8}$/.test(phone)){message('يرجى إدخال رقم موبايل مصري صحيح من 11 رقمًا.');return;}
+    if(btn)btn.disabled=true;
+    message('جاري تأكيد التسجيل…');
+    try {
+        await arqanLoginReady();
+        if(!firestoreDB)throw Error('الاتصال غير متاح. حاول مرة أخرى.');
+        if(pharmacists.some(p=>arqanOrderPhone(p.phone)===phone))throw Error('هذا الرقم مسجل بالفعل. استخدم تسجيل الدخول أو تواصل مع الدعم.');
+        const newUser={id:Date.now(),pharmName,docName,phone,address,password,creditOverride:'auto',createdAt:new Date().toLocaleDateString('ar-EG')};
+        const ref=firestoreDB.collection('pharmacists').doc(phone);
+        await firestoreDB.runTransaction(async tx=>{
+            const existing=await tx.get(ref);
+            if(existing.exists)throw Error('هذا الرقم مسجل بالفعل. استخدم تسجيل الدخول.');
+            tx.set(ref,{...newUser,updatedAtMs:Date.now()});
+        });
+        const idx=pharmacists.findIndex(p=>p.phone===phone);
+        if(idx===-1)pharmacists.push(newUser);else pharmacists[idx]=newUser;
+        persistState(KEYS.PHARMACISTS,pharmacists);
+        window.ArqanAcquisitionEvent?.('register_success');
+        enterPharmacistPortal(newUser);
+        message('');
+        showToast('تم إنشاء حساب الصيدلية والدخول بنجاح!');
+        window.dispatchEvent(new Event('arkan-new-pharmacy-welcome'));
+    }catch(err){message(err?.message&&err.message.includes('مسجل بالفعل')?err.message:'تعذر تأكيد إنشاء الحساب. تحقق من الاتصال أو تواصل مع المبيعات.');}
+    finally{if(btn)btn.disabled=false;}
+}
 
         function arqanLoginTimeout(promise, ms, message) {
             let timer;
@@ -21752,10 +21778,12 @@ ${window.location.href}
             return record;
         }
 
-        function openOrderReview(action) {
+        async function openOrderReview(action) {
             const summary = calculateOrderSummary();
             if (!summary.lines.length) { showToast('السلة فارغة! أضف أصنافاً للطلب أولاً.', 'error'); return; }
-            if (!isMinimumOrderExempt(currentSession?.user) && summary.totalClient < 10000) { showToast('الحد الأدنى للفاتورة 10,000 جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }
+            window.ArqanAcquisitionEvent?.('order_attempt');
+    const minimum = await arqanFirstOrderMinimum(currentSession?.user);
+    if (summary.totalClient < minimum) { showToast('الحد الأدنى للفاتورة ' + fmtMoney(minimum) + ' جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }
             pendingOrderAction = action;
             window.ArqanDeliveryDetails?.mountReview();
             const host = document.getElementById('order-review-items');
@@ -21773,12 +21801,20 @@ ${window.location.href}
             pendingOrderAction = null;
         }
 
-        function confirmReviewedOrder() {
+        async function confirmReviewedOrder() {
             const action = pendingOrderAction;
             if (!action) return;
             const summary = calculateOrderSummary();
             if (!summary.lines.length) { closeOrderReview(); showToast('السلة فارغة. أعد إضافة الأصناف.', 'error'); return; }
-            if (!isMinimumOrderExempt(currentSession?.user) && summary.totalClient < 10000) { closeOrderReview(); showToast('الحد الأدنى للفاتورة 10,000 جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }
+            const confirmButton=document.getElementById('order-review-confirm-btn');
+    if(confirmButton?.disabled)return;
+    if(confirmButton)confirmButton.disabled=true;
+    let minimum;
+    try { minimum=await arqanFirstOrderMinimum(currentSession?.user); }
+    finally { if(confirmButton)confirmButton.disabled=false; }
+    if(pendingOrderAction!==action)return;
+    if(calculateOrderSummary().totalClient!==summary.totalClient){showToast('تم تغيير السلة. أعد فتح مراجعة الطلب.','error');closeOrderReview();return;}
+    if (summary.totalClient < minimum) { closeOrderReview(); showToast('الحد الأدنى للفاتورة ' + fmtMoney(minimum) + ' جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }
             if (!window.ArqanDeliveryDetails?.validate()) return;
             const whatsappText = action === 'whatsapp' ? buildWhatsAppOrderMessage(summary) : '';
             const record = saveOrderRecord(summary);
@@ -22860,6 +22896,7 @@ ${url}`);
 
 <script src="./assets/arkan-invoice-ui.js?v=1"></script>
 <script src="./assets/arkan-cart-invoice.js?v=2"></script>
+<script defer src="./assets/arkan-acquisition.js?v=1"></script>
 <style>
 #arqan-private-admin[hidden]{display:none!important}
 #portal-gateway-view>div{max-width:1240px;width:100%}

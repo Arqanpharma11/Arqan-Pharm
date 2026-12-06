@@ -45,6 +45,16 @@ service cloud.firestore {
       allow read, update, delete: if isAdmin();
     }
 
+    // Anonymous funnel events; no user identifiers, form data or product data.
+    match /acquisitionEvents/{eventId} {
+      allow create: if request.resource.data.keys().hasOnly(['stage', 'at'])
+        && request.resource.data.keys().hasAll(['stage', 'at'])
+        && request.resource.data.stage in ['visit','demo','register_start','register_submit','register_success','whatsapp','order_attempt']
+        && request.resource.data.at == request.time;
+      allow read: if isAdmin();
+      allow update, delete: if false;
+    }
+
     // Default deny for every collection not explicitly listed above.
     match /{document=**} {
       allow read, write: if false;
