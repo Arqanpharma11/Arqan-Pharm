@@ -1,0 +1,60 @@
+name: Creative voice rendering (isolated)
+on:
+  push:
+    branches: ['creative/voice-render-isolated']
+    paths: ['.github/workflows/creative-voice-render.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip -q install gradio_client
+      - name: Generate Egyptian speech using public model demo
+        run: |
+          python - <<'PY'
+          from gradio_client import Client
+          import shutil, os
+          text = "عندك صيدلية في القاهرة؟ مع أركان فارم، جَهِّز طلباتك من موبايلك. سَجِّل حسابك، أو ادخل بحسابك الحالي. دَوَّر على الأصناف اللي محتاجها في الكتالوج. راجِع الأسعار، وحَدِّد الكَمِّيّات، وضيف الأصناف للسَّلَّة. راجِع سَلَّة المشتريات، وعَدِّل الكَمِّيّات. حَوِّل السَّلَّة لفاتورة، وراجِع الإجمالي. حَدِّد العنوان وميعاد التوصيل، وابعت طلبك للإدارة. تابِع حالة طلباتك، وحَمِّل فواتيرك، وكرَّر طلباتك بكل سهولة. أركان فارم. كلّ طلبات صيدليتك في مكان واحد."
+          c=Client("mohammedaly22/VoiceTut-TTS", verbose=False)
+          info=c.view_api(return_format="dict")
+          eps=info["named_endpoints"]
+          print([(k,[(p.get("parameter_name"),p.get("label"),p.get("parameter_default")) for p in v["parameters"]]) for k,v in eps.items()])
+          options=[]
+          for k,v in eps.items():
+              pp=v["parameters"]
+              names=[str(x.get("parameter_name","")).lower() for x in pp]
+              if any("speaker" in x for x in names) and any("text" in x for x in names) and not any("ref_audio" in x for x in names) and "stream" not in k:
+                  options.append((k,pp))
+          if not options: raise RuntimeError("No built-in speaker endpoint")
+          k,pp=options[0]
+          args={}
+          for x in pp:
+              n=x.get("parameter_name","")
+              if "speaker" in n.lower(): args[n]="Mohamed"
+              elif "text" in n.lower(): args[n]=text
+              elif n.lower() in ("speed","sp"): args[n]=1.05
+              elif n.lower() in ("normalize","nm"): args[n]=False
+              elif not x.get("parameter_has_default",False):
+                  val=x.get("parameter_default")
+                  if val is None: raise RuntimeError("Required field "+n)
+                  args[n]=val
+          result=c.predict(api_name=k,**args)
+          def paths(x):
+              if isinstance(x,str) and os.path.isfile(x): yield x
+              elif isinstance(x,dict):
+                  for y in x.values(): yield from paths(y)
+              elif isinstance(x,(tuple,list)):
+                  for y in x: yield from paths(y)
+          f=next(paths(result))
+          shutil.copyfile(f,"voice.wav")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arqan-voice
+          path: voice.wav
+          retention-days: 1
