@@ -1,0 +1,43 @@
+name: Publish premium acquisition interface
+on:
+  push:
+    paths: ['.github/workflows/arqan-premium-acquisition.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update public contact and invalidate old acquisition asset
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('index.html')
+          s=p.read_text(encoding='utf-8')
+          anchor='./assets/arkan-acquisition.js?v=1'
+          if anchor in s:
+              assert s.count(anchor)==1
+              s=s.replace(anchor,'./assets/arkan-acquisition.js?v=3',1)
+          start=s.index('<dialog id="arqan-contact-dialog"')
+          end=s.index('</dialog>',start)
+          dialog=s[start:end]
+          dialog=dialog.replace('https://wa.me/201025658832','https://wa.me/201027291835').replace('01025658832','01027291835').replace('م. محمود عربي','م. مصطفى علاء الدين')
+          s=s[:start]+dialog+s[end:]
+          assert './assets/arkan-acquisition.js?v=3' in s
+          assert '201025658832' not in dialog
+          p.write_text(s,encoding='utf-8')
+          PY
+          node --check assets/arkan-acquisition.js
+          python scripts/check_portal_javascript.py
+      - name: Publish verified changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh premium public interface asset and use owner sales contact"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
