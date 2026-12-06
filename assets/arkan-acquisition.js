@@ -45,7 +45,11 @@ if(inputs.every(Boolean)){
  const stage=make('p','إنشاء حساب صيدلية — املأ بياناتك الخمس لفتح الكتالوج.');stage.id='arqan-register-stage';form.prepend(stage);
  const status=make('p');status.id='arqan-register-status';status.setAttribute('role','status');form.append(status);
  form.addEventListener('focusin',()=>mark('register_start'));
- form.addEventListener('submit',()=>mark('register_submit'),true);
+ // The existing document-level submit dispatcher stops propagation before the form listener.
+ const registerHandler=window.handlePharmacistRegister;
+ if(typeof registerHandler==='function')window.handlePharmacistRegister=function(e){
+   mark('register_submit');return registerHandler.call(this,e);
+ };
 }
 const admin=document.getElementById('adm-sec-crm');
 if(admin){
@@ -61,9 +65,19 @@ if(admin){
    const counts=Object.fromEntries(events.map(e=>[e,0]));snap.forEach(d=>{const e=d.data().stage;if(e in counts)counts[e]++;});
    for(const e of events)list.append(make('dt',labels[e]),make('dd',String(counts[e])));
    status.textContent=snap.size===5000?'عرض أول 5,000 حدث فقط؛ النتائج جزئية.':'تم تحديث البيانات من السحابة.';
-  }catch(_){status.textContent='القياس المركزي غير متاح؛ تحقق من تفعيل قواعد مجموعة acquisitionEvents في Firebase.';}
+  }catch(err){const code=String(err?.code||err?.message||'unknown');
+   status.textContent=code.includes('permission-denied')?'Firebase رفض القراءة: انشر قاعدة acquisitionEvents من لوحة Firebase Rules.':code.includes('unavailable')?'اتصال Firebase أو جلسة الإدارة غير جاهزة. أعد المحاولة.':'تعذر تحديث الإحصائيات ('+code+').';
  }
- panel.querySelector('button').addEventListener('click',refresh);
+ }
+ let busy=false;
+ async function update(){if(busy)return;busy=true;try{await refresh();}finally{busy=false;}}
+ panel.querySelector('button').addEventListener('click',update);
+ const portal=document.getElementById('admin-portal-view');
+ const visible=()=>portal&&!portal.classList.contains('hidden')&&!admin.classList.contains('hidden');
+ const observer=new MutationObserver(()=>{if(visible())update();});
+ observer.observe(admin,{attributes:true,attributeFilter:['class']});
+ if(portal)observer.observe(portal,{attributes:true,attributeFilter:['class']});
+ if(visible())update();
 }
 function visit(){if(!gateway.classList.contains('hidden'))mark('visit');}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',visit,{once:true});else visit();
