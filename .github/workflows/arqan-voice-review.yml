@@ -1,0 +1,43 @@
+name: Render Egyptian narration review
+on:
+  push:
+    branches: ['media/arqan-voiceover-review']
+    paths: ['.github/workflows/arqan-voice-review.yml']
+permissions:
+  contents: read
+jobs:
+  speech:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate Egyptian Arabic narration for review
+        run: |
+          python -m pip install --quiet edge-tts
+          mkdir -p voice
+          python - <<'PY'
+          import asyncio, edge_tts, pathlib
+          script = [
+          'عندك صيدلية في القاهرة؟ مع أركان فارم، جهِّز طلباتك من موبايلك.',
+          'سجِّل حساب صيدليتك، أو ادخل بحسابك الحالي.',
+          'افتح الكتالوج، ودوَّر على الأصناف اللي محتاجها.',
+          'راجِع الأسعار، وحدِّد الكَمِّيّات، وضيف الأصناف للسَّلَّة.',
+          'راجِع سَلَّة المشتريات، وعدِّل الكَمِّيّات زي ما تحبّ.',
+          'حوِّل السَّلَّة لفاتورة، وراجِع إجمالي طلبك.',
+          'حدِّد عنوان صيدليتك وميعاد التوصيل، وابعت الأوردر للإدارة.',
+          'تابِع حالة طلبيّاتك من بوابة الصيدلي.',
+          'حمِّل فواتيرك، وكرَّر طلباتك بكل سهولة.',
+          'أركان فارم... كل طلبات صيدليتك في مكان واحد.'
+          ]
+          async def main():
+              for i,line in enumerate(script):
+                  await edge_tts.Communicate(line,'ar-EG-ShakirNeural', rate='+5%').save(f'voice/{i:02}.mp3')
+          asyncio.run(main())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: egyptian-voice-review
+          path: voice/*.mp3
+          retention-days: 1
