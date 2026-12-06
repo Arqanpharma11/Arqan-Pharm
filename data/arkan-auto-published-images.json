@@ -4807,6 +4807,22 @@
       "sha256": "68ea2bba4bd45e37d11ca862e4f17049b3dc9ba5b34c0d9436da494ebe943832",
       "matchReason": "catalog_name_and_pack_details_checked_against_retailer_listing_and_image_ocr"
     },
+    "979": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/979.webp",
+      "source": "ecombe.nahdionline.com",
+      "sourcePage": "https://www.nahdionline.com/ar-sa/now-foods-probiotic-10-50-billion-powder-57-g/pdp/102000175",
+      "originalImageUrl": "https://ecombe.nahdionline.com/media/catalog/product/1/0/102000175_62a1fce94eace4bca.png",
+      "catalogName": "بروبيوتك فيم نيو",
+      "englishName": "Probiotic",
+      "title": "Probiotic بروبيوتك فيم نيو",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "43aab0c996e1216d63870fced10895d5206440438087ebb38acbc215de387da3",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "980": {
       "catalogName": "بروبيوتك كومبلكس نيو",
       "englishName": "Probiotic Complex New",
