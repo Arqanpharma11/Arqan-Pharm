@@ -1,0 +1,159 @@
+name: Publish Arqan acquisition improvements
+on:
+  push:
+    paths:
+      - '.github/workflows/arqan-acquisition-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: arqan-acquisition-release
+  cancel-in-progress: false
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply narrowly scoped registration and first-order changes
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          p=Path('index.html')
+          s=p.read_text(encoding='utf-8')
+          original=s
+          def replace(old,new):
+              global s
+              if s.count(old)!=1: raise RuntimeError('Expected exactly one anchor: '+old[:100])
+              s=s.replace(old,new,1)
+          if 'function arqanFirstOrderMinimum(' not in s:
+              replace('        function isMinimumOrderExempt(user) {', '''        // The first saved order is eligible only when current and archived histories are clear.
+          function arqanOrderPhone(value) {
+              let v=String(value||'').replace(/[٠-٩]/g,d=>String(d.charCodeAt(0)-1632)).replace(/[^0-9]/g,'');
+              if(v.startsWith('0020'))v=v.slice(2);
+              if(v.startsWith('20')&&v.length===12)v='0'+v.slice(2);
+              return v;
+          }
+          function arqanPriorOrder(user,list) {
+              const phone=arqanOrderPhone(user?.phone), name=String(user?.pharmName||'').trim();
+              return list.some(o=>o&&((phone&&arqanOrderPhone(o.phone)===phone)||(!o.phone&&name&&String(o.pharmName||'').trim()===name)));
+          }
+          async function arqanFirstOrderMinimum(user) {
+              if(isMinimumOrderExempt(user))return 0;
+              if(!user?.phone||arqanPriorOrder(user,[...orders,...ordersArchive])||!firestoreDB)return 10000;
+              try {
+                  const phone=String(user.phone), normalized=arqanOrderPhone(phone);
+                  const variants=[...new Set([phone,normalized,'20'+normalized.slice(1),'+20'+normalized.slice(1),'0020'+normalized.slice(1)])];
+                  const tests=[];
+                  for(const collection of ['orders','ordersArchive']){
+                      const ref=firestoreDB.collection(collection);
+                      tests.push(ref.where('phone','in',variants).limit(1).get({source:'server'}));
+                      if(user.pharmName)tests.push(ref.where('pharmName','==',user.pharmName).get({source:'server'}));
+                  }
+                  const result=await arqanLoginTimeout(Promise.all(tests),10000,'تعذر مراجعة الطلبات السابقة');
+                  if(result.some(q=>arqanPriorOrder(user,q.docs.map(d=>d.data()))))return 10000;
+                  if(arqanPriorOrder(user,[...orders,...ordersArchive]))return 10000;
+                  return 5000;
+              }catch(_){return 10000;}
+          }
+          function isMinimumOrderExempt(user) {''')
+              replace('التوصيل داخل القاهرة فقط • الحد الأدنى 10,000 ج.م (إلا للحسابات المعفاة من الإدارة)','التوصيل داخل القاهرة فقط • أول طلب مؤهل 5,000 ج.م بعد مراجعة الطلبات السابقة • الطلبات التالية 10,000 ج.م (إلا للحسابات المعفاة)')
+              replace('function openOrderReview(action) {','async function openOrderReview(action) {')
+              replace("if (!isMinimumOrderExempt(currentSession?.user) && summary.totalClient < 10000) { showToast('الحد الأدنى للفاتورة 10,000 جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }",'''window.ArqanAcquisitionEvent?.('order_attempt');
+              const minimum = await arqanFirstOrderMinimum(currentSession?.user);
+              if (summary.totalClient < minimum) { showToast('الحد الأدنى للفاتورة ' + fmtMoney(minimum) + ' جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }''')
+              replace('function confirmReviewedOrder() {','async function confirmReviewedOrder() {')
+              replace("if (!isMinimumOrderExempt(currentSession?.user) && summary.totalClient < 10000) { closeOrderReview(); showToast('الحد الأدنى للفاتورة 10,000 جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }",'''const confirmButton=document.getElementById('order-review-confirm-btn');
+              if(confirmButton?.disabled)return;
+              if(confirmButton)confirmButton.disabled=true;
+              let minimum;
+              try { minimum=await arqanFirstOrderMinimum(currentSession?.user); }
+              finally { if(confirmButton)confirmButton.disabled=false; }
+              if(pendingOrderAction!==action)return;
+              if(calculateOrderSummary().totalClient!==summary.totalClient){showToast('تم تغيير السلة. أعد فتح مراجعة الطلب.','error');closeOrderReview();return;}
+              if (summary.totalClient < minimum) { closeOrderReview(); showToast('الحد الأدنى للفاتورة ' + fmtMoney(minimum) + ' جنيه. إجمالي سلتك الحالي ' + fmtMoney(summary.totalClient) + ' جنيه.', 'error'); return; }''')
+              start=s.index('        async function handlePharmacistRegister(e) {')
+              end=s.index('        function arqanLoginTimeout(',start)
+              s=s[:start]+'''        async function handlePharmacistRegister(e) {
+              e.preventDefault();
+              const form=e.target, btn=form.querySelector('button[type="submit"]');
+              if(btn?.disabled)return;
+              const status=document.getElementById('arqan-register-status');
+              function message(text){if(status)status.textContent=text;else showToast(text,'error');}
+              const pharmName=document.getElementById('reg-pharm-name').value.trim();
+              const docName=document.getElementById('reg-doc-name').value.trim();
+              const phone=arqanOrderPhone(document.getElementById('reg-phone').value);
+              const address=document.getElementById('reg-address').value.trim();
+              const password=document.getElementById('reg-password').value.trim();
+              if(!pharmName||!docName||!phone||!address||!password){message('يرجى استكمال بيانات الصيدلية.');return;}
+              if(!/^01[0125][0-9]{8}$/.test(phone)){message('يرجى إدخال رقم موبايل مصري صحيح من 11 رقمًا.');return;}
+              if(btn)btn.disabled=true;
+              message('جاري تأكيد التسجيل…');
+              try {
+                  await arqanLoginReady();
+                  if(!firestoreDB)throw Error('الاتصال غير متاح. حاول مرة أخرى.');
+                  if(pharmacists.some(p=>arqanOrderPhone(p.phone)===phone))throw Error('هذا الرقم مسجل بالفعل. استخدم تسجيل الدخول أو تواصل مع الدعم.');
+                  const newUser={id:Date.now(),pharmName,docName,phone,address,password,creditOverride:'auto',createdAt:new Date().toLocaleDateString('ar-EG')};
+                  const ref=firestoreDB.collection('pharmacists').doc(phone);
+                  await firestoreDB.runTransaction(async tx=>{
+                      const existing=await tx.get(ref);
+                      if(existing.exists)throw Error('هذا الرقم مسجل بالفعل. استخدم تسجيل الدخول.');
+                      tx.set(ref,{...newUser,updatedAtMs:Date.now()});
+                  });
+                  const idx=pharmacists.findIndex(p=>p.phone===phone);
+                  if(idx===-1)pharmacists.push(newUser);else pharmacists[idx]=newUser;
+                  persistState(KEYS.PHARMACISTS,pharmacists);
+                  window.ArqanAcquisitionEvent?.('register_success');
+                  enterPharmacistPortal(newUser);
+                  message('');
+                  showToast('تم إنشاء حساب الصيدلية والدخول بنجاح!');
+                  window.dispatchEvent(new Event('arkan-new-pharmacy-welcome'));
+              }catch(err){message(err?.message&&err.message.includes('مسجل بالفعل')?err.message:'تعذر تأكيد إنشاء الحساب. تحقق من الاتصال أو تواصل مع المبيعات.');}
+              finally{if(btn)btn.disabled=false;}
+          }
+
+          '''+s[end:]
+              replace('<script src="./assets/arkan-cart-invoice.js?v=2"></script>','<script src="./assets/arkan-cart-invoice.js?v=2"></script>\n<script defer src="./assets/arkan-acquisition.js?v=1"></script>')
+              # Existing product array and images must be byte-for-byte unchanged.
+              for a,b in [('const EXACT_MASTER_ITEMS = [','const PDF_EXCLUDED_MASTER_POSITIONS'),('const verifiedImageSeeds = {','const imageSeedBatches')]:
+                  assert original.split(a,1)[1].split(b,1)[0]==s.split(a,1)[1].split(b,1)[0],a
+              p.write_text(s,encoding='utf-8')
+          rules=Path('firestore.rules')
+          r=rules.read_text()
+          if 'match /acquisitionEvents/' not in r:
+              anchor='    // Default deny for every collection not explicitly listed above.'
+              assert r.count(anchor)==1
+              r=r.replace(anchor,'''    // Anonymous funnel events; no user identifiers, form data or product data.
+              match /acquisitionEvents/{eventId} {
+                allow create: if request.resource.data.keys().hasOnly(['stage', 'at'])
+                  && request.resource.data.keys().hasAll(['stage', 'at'])
+                  && request.resource.data.stage in ['visit','demo','register_start','register_submit','register_success','whatsapp','order_attempt']
+                  && request.resource.data.at == request.time;
+                allow read: if isAdmin();
+                allow update, delete: if false;
+              }
+
+          '''+anchor,1)
+              rules.write_text(r)
+          PY
+      - name: Validate catalog and scripts before publishing
+        run: |
+          node scripts/verify_pdf_master_catalog.cjs
+          python scripts/check_portal_javascript.py
+          node --check assets/arkan-acquisition.js
+          node --check assets/arkan-cart-invoice.js
+          node --check sw.js
+      - name: Publish code and proposed analytics rules
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html firestore.rules
+          if ! git diff --cached --quiet; then
+            git commit -m "Enable first-order 5000 EGP offer and registration acquisition improvements"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
