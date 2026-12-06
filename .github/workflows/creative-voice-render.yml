@@ -20,8 +20,15 @@ jobs:
           from gradio_client import Client
           import shutil, os
           text = "عندك صيدلية في القاهرة؟ مع أركان فارم، جَهِّز طلباتك من موبايلك. سَجِّل حسابك، أو ادخل بحسابك الحالي. دَوَّر على الأصناف اللي محتاجها في الكتالوج. راجِع الأسعار، وحَدِّد الكَمِّيّات، وضيف الأصناف للسَّلَّة. راجِع سَلَّة المشتريات، وعَدِّل الكَمِّيّات. حَوِّل السَّلَّة لفاتورة، وراجِع الإجمالي. حَدِّد العنوان وميعاد التوصيل، وابعت طلبك للإدارة. تابِع حالة طلباتك، وحَمِّل فواتيرك، وكرَّر طلباتك بكل سهولة. أركان فارم. كلّ طلبات صيدليتك في مكان واحد."
-          c=Client("mohammedaly22/VoiceTut-TTS", verbose=False)
-          info=c.view_api(return_format="dict")
+          for space in ["danibrahim/VoiceTut-TTS","a7mid/VoiceTut-TTS","ahmedffffff/VoiceTut-TTS"]:
+              try:
+                  c=Client(space, verbose=False)
+                  info=c.view_api(return_format="dict")
+                  print("Selected",space)
+                  break
+              except Exception as e:
+                  print(space,str(e))
+          else: raise RuntimeError("No live public VoiceTut demo")
           eps=info["named_endpoints"]
           print([(k,[(p.get("parameter_name"),p.get("label"),p.get("parameter_default")) for p in v["parameters"]]) for k,v in eps.items()])
           options=[]
@@ -35,7 +42,9 @@ jobs:
           args={}
           for x in pp:
               n=x.get("parameter_name","")
-              if "speaker" in n.lower(): args[n]="Mohamed"
+              if "speaker" in n.lower():
+                  choices=x.get("type",{}).get("enum",[])
+                  args[n]=next((v for v in choices if "Mohamed" in str(v)), "Mohamed")
               elif "text" in n.lower(): args[n]=text
               elif n.lower() in ("speed","sp"): args[n]=1.05
               elif n.lower() in ("normalize","nm"): args[n]=False
