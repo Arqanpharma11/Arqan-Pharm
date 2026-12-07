@@ -2532,6 +2532,22 @@
       "matchReason": "manual_visible_pack_and_product_source_match",
       "sha256": "e0500538a7ef1f0ca193c04a31b8cbaf3329afb37064cf63845b8736bbbe9f12"
     },
+    "636": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/636.webp",
+      "source": "media.tractorsupply.com",
+      "sourcePage": "https://www.tractorsupply.com/tsc/product/ursodiol-tablet-250-mg-2545109",
+      "originalImageUrl": "https://media.tractorsupply.com/is/image/TractorSupplyCompany/2545109?wid=554&hei=554&fmt=jpeg&qlt=100,0&resMode=sharp2&op_usm=0.9,1.0,8,0",
+      "catalogName": "اورسوديول250 مجم اقراص",
+      "englishName": "Ursodiol",
+      "title": "Ursodiol اورسوديول250 مجم اقراص",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "da66cfd69ba3ac7e3cbcacfee6d2a341a83aecd562d2962e7c738ec8de9a79d3",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "639": {
       "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/639.webp",
       "source": "www.vezeeta.com",

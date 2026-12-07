@@ -1,17 +1,20 @@
 {
   "processed": 100,
-  "published": 0,
+  "published": 1,
   "skipped": 0,
   "rejected": {
-    "not_high_confidence": 100
+    "not_high_confidence": 99
   },
   "discoveryReasons": {
-    "not_found:no_title_match": 58,
-    "review:conflicting_images": 8,
-    "review:ocr_mismatch": 15,
+    "not_found:no_title_match": 73,
     "review:title_unconfirmed": 11,
-    "not_found:no_good_image": 3,
-    "review:single_source": 5
+    "review:ocr_mismatch": 7,
+    "review:single_source": 6,
+    "review:conflicting_images": 1,
+    "not_found:no_good_image": 1,
+    "auto:ocr": 1
   },
-  "ids": []
+  "ids": [
+    "636"
+  ]
 }
