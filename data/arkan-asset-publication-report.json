@@ -6,12 +6,12 @@
     "not_high_confidence": 100
   },
   "discoveryReasons": {
-    "review:title_unconfirmed": 10,
-    "not_found:no_title_match": 74,
+    "not_found:no_title_match": 75,
+    "review:title_unconfirmed": 12,
+    "review:conflicting_images": 4,
     "review:ocr_mismatch": 3,
-    "review:conflicting_images": 8,
-    "not_found:no_good_image": 4,
-    "review:single_source": 1
+    "review:single_source": 4,
+    "not_found:no_good_image": 2
   },
   "ids": []
 }
