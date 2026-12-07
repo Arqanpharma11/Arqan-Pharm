@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-07T20:07:24.941Z",
+  "runAt": "2026-12-07T21:06:23.436Z",
   "masterItems": 4489,
   "cloudItems": 0,
   "catalogItems": 4489,
@@ -31,8 +31,8 @@
   "providerHealth": {
     "commons.wikimedia.org": {
       "failures": 1,
-      "retryAt": "2026-12-07T20:27:24.540Z",
-      "lastSuccess": "2026-12-07T20:07:23.317Z",
+      "retryAt": "2026-12-07T21:26:23.035Z",
+      "lastSuccess": "2026-12-07T21:06:21.877Z",
       "lastError": "429"
     },
     "world.openfoodfacts.org": {
@@ -44,7 +44,7 @@
     "eg-drugs-api.mahmoudfalous.workers.dev": {
       "failures": 0,
       "retryAt": null,
-      "lastSuccess": "2026-12-07T20:07:24.490Z"
+      "lastSuccess": "2026-12-07T21:06:23.029Z"
     },
     "world.openbeautyfacts.org": {
       "failures": 0,
