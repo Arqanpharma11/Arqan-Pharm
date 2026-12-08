@@ -22834,12 +22834,21 @@ ${url}`);
  const visible=e=>!!e&&e.getClientRects().length>0&&!e.closest('.hidden');
  const assist=make('div');assist.className='arkan-search-assist';
  const status=make('strong'),tip=make('span','يمكنك البحث بالعربي أو الإنجليزي');
+ status.id='arqan-pharm-search-status';
+ status.setAttribute('role','status');
+ status.setAttribute('aria-atomic','true');
+ const category=document.getElementById('pharm-cat-filter'), use=document.getElementById('pharm-use-filter'), shortages=document.getElementById('pharm-shortage-btn');
  const key=make('span');key.className='arkan-desktop-hint';key.append(make('kbd','Alt + /'),document.createTextNode(' للبحث السريع'));
  assist.append(tip,status,key);
  // Insert below the search control wrapper without changing its input, value or handlers.
  if(ps.parentElement&&ps.parentElement.parentElement)ps.parentElement.parentElement.after(assist);
- function updateStatus(){const q=ps.value.trim();status.textContent=q&&count?'النتائج: '+count.textContent.trim():'';}
- ps.addEventListener('input',updateStatus,{passive:true});
+ function updateStatus(){
+   const filtered=Boolean(ps.value.trim() || (category && category.value!=='ALL') ||
+     (use && use.value!=='ALL') || shortages?.getAttribute('aria-pressed')==='true');
+   const n=count?.textContent.trim();
+   const text=filtered && n ? (n==='0'?'مفيش أصناف مطابقة.':'عدد الأصناف المطابقة: '+n) : '';
+   if(status.textContent!==text)status.textContent=text;
+ }
  if(count)new MutationObserver(updateStatus).observe(count,{childList:true,characterData:true,subtree:true});
  updateStatus();
  document.addEventListener('keydown',e=>{
