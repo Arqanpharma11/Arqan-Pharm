@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "scope": "Four previously unmapped catalog products. Visual matches; leave administrator-provided photos untouched.",
+  "photoRights": "Manufacturer/retailer attribution recorded; reuse permission has not been independently verified.",
+  "items": [
+    {
+      "id": "95",
+      "catalogName": "اتﻼكيدز نقط15 مل",
+      "product": "Atla-Kids Oral Drops 15 mL",
+      "source": "Abdin Pharmacies; corroborated by Atlas Pharma",
+      "assetPath": "assets/product-images/95.webp",
+      "sourcePage": "https://abdinpharmacies.com/en/shop/117337-atla-kids-oral-drops-15-ml-1-box-46766",
+      "sourceImage": "https://abdinpharmacies.com/web/image/product.template/46766/image_1024?unique=165538e",
+      "sourceImageSha256": "e767a1dab5f7e4ca624f01bc5e7dd6d5c41e493d412880f13bf4c5af5e05e87f",
+      "sha256": "d3ca89e55cfdc63f7da7d27fe67d21cf76507c9ec7a63a3c74cc61182eba7249",
+      "bytes": 21414,
+      "proof": "Box shows أتلا-كيدز, oral drops and 15 mL; manufacturer confirms the same form and volume.",
+      "corroboration": "https://atlaspharma.org/product/atlakids/"
+    },
+    {
+      "id": "3043",
+      "catalogName": "كابكسى زيت شعر",
+      "product": "Capixy Hair Oil Elixir 30 mL",
+      "source": "Majestic",
+      "assetPath": "assets/product-images/3043.webp",
+      "sourcePage": "https://e-majestic.com/ar/products/capixy-oil-ar",
+      "sourceImage": "https://e-majestic.com/cdn/shop/files/oil_1.png?v=1787495488",
+      "sourceImageSha256": "e6b1bc392d835c7fb46b3fd63ab2875bda9921cac6be6c5426501165c4f01005",
+      "sha256": "82075084fa745d7a50d06530adf53b866ea4b400ac4e5f34cca3b2292b98a1a7",
+      "bytes": 10020,
+      "proof": "Genuine brand image shows Capixy Hair Oil Elixir on the amber dropper bottle; exact oil row distinct from its neighboring serum/spray SKUs.",
+      "corroboration": ""
+    },
+    {
+      "id": "3046",
+      "catalogName": "كابكسى شامبو للقشره",
+      "product": "Capixy Anti-Dandruff Hair Shampoo 250 mL",
+      "source": "Majestic",
+      "assetPath": "assets/product-images/3046.webp",
+      "sourcePage": "https://e-majestic.com/collections/capixy/products/capixy-anti-dandruff-hair-shampoo-250ml",
+      "sourceImage": "https://e-majestic.com/cdn/shop/files/shampo_c0e7a03a-46ab-41a0-bf85-8674ba015ab3.png?v=1788355006",
+      "sourceImageSha256": "08b9d2afeec4d8477b012aeafac948471bf3febf1ba4884cc7c0a6efa4fb5ffb",
+      "sha256": "75cd3614fdc1cbb4ff64063fe8a40f9c39eb251ab4fac511bcc3094351c0b10a",
+      "bytes": 6942,
+      "proof": "Pack reads Capixy Anti-Dandruff Shampoo, matching the dandruff variant rather than standard Capixy Shampoo.",
+      "corroboration": ""
+    },
+    {
+      "id": "3396",
+      "catalogName": "كيراكيت شامبو س ج",
+      "product": "Keraket Hair Shampoo 250 mL",
+      "source": "Purete Pharma (Sector)",
+      "assetPath": "assets/product-images/3396.webp",
+      "sourcePage": "https://purete-eg.com/products/keraket-shampoo",
+      "sourceImage": "https://purete-eg.com/cdn/shop/files/Artboard-3-5.webp?v=1784753920",
+      "sourceImageSha256": "8206b5cf049651718199b20848dda808913368ac1684475c362d3bb2a8079005",
+      "sha256": "85f38e918aedce59d6d79b601d20e961f64f711d95f33524e477a8448a8d64d0",
+      "bytes": 6310,
+      "proof": "Official shop package shows Keraket Hair Shampoo; retailer corroborates 250 mL.",
+      "corroboration": "https://www.vezeeta.com/en-eg/pharmacy/keraket-hair-shampoo-250-ml"
+    }
+  ]
+}
