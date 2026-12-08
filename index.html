@@ -973,6 +973,7 @@ window.arkanFirebaseReady=(function(){
                             <span id="pharm-shortage-count" class="num-en bg-arkan-dark text-arkan-sand px-2 py-0.5 rounded-full text-[11px]">0</span>
                         </button>
                     </div>
+                    <button type="button" id="pharm-reset-search-and-filters" class="hidden" onclick="resetPharmFilters(true)">مسح البحث والفلاتر</button>
                     <p class="mt-1 px-1 text-[11px] leading-relaxed text-emerald-700">مصادر بيانات المواد الفعالة: <a href="https://github.com/karem505/egyptian-drug-database" target="_blank" rel="noopener" class="underline">Egyptian Drug Database (CC0)</a> و <a href="https://github.com/mahmoudfalous/eg-drugs" target="_blank" rel="noopener" class="underline">Egyptian Drug Database by Mahmoud Mohamed (CC BY 4.0)</a>.</p>
                 </section>
 
@@ -9879,7 +9880,7 @@ function isMinimumOrderExempt(user) {
             if (restoreFocus) field.focus({ preventScroll: true });
         }
 
-        function resetPharmFilters() {
+        function resetPharmFilters(restoreFocus = false) {
             clearPharmSearch();
             document.getElementById('pharm-cat-filter').value = 'ALL';
             const useFilter = document.getElementById('pharm-use-filter'); if (useFilter) useFilter.value = 'ALL';
@@ -9887,6 +9888,7 @@ function isMinimumOrderExempt(user) {
             pharmCurrentPage = 1;
             document.getElementById('pharm-shortage-btn').className = 'flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-emerald-400 bg-emerald-50 hover:bg-emerald-100 text-emerald-950 text-xs font-black transition-all cursor-pointer shrink-0';
             renderPharmacistCatalog();
+            if (restoreFocus) document.getElementById('pharm-search-input').focus({preventScroll:true});
         }
 
 
@@ -21513,6 +21515,8 @@ function isMinimumOrderExempt(user) {
                 useFilter.value = classes.includes(previousUse) ? previousUse : 'ALL';
             }
             const selectedUse = useFilter ? useFilter.value : 'ALL';
+            document.getElementById('pharm-reset-search-and-filters').classList.toggle('hidden',
+                catFilter === 'ALL' && selectedUse === 'ALL' && !pharmShortageOnly);
             const filtered = availableProducts.filter(item => {
                 if (pharmShortageOnly && !item.shortage) return false;
                 if (catFilter !== 'ALL' && item.cat !== catFilter) return false;
@@ -23403,6 +23407,18 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
     text-overflow: ellipsis;
   }
   #arqan-pharm-find #pharm-shortage-btn { min-block-size: 44px; }
+  #arqan-pharm-find #pharm-reset-search-and-filters {
+    min-block-size: 44px;
+    padding-inline: 12px;
+    border: 1px solid #9ebca9;
+    border-radius: 10px;
+    background: #f5faf6;
+    color: #244c39;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  #arqan-pharm-find #pharm-reset-search-and-filters:hover { background: #e5f1e8; }
   #arqan-pharm-find :is(select,button):focus-visible {
     outline: 2px solid #805914;
     outline-offset: 2px;
