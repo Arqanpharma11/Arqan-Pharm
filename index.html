@@ -320,7 +320,7 @@ window.arkanFirebaseReady=(function(){
                 </div>
 
                 <!-- Right Side: Share/QR + Active User / Portal Switcher -->
-                <div class="flex flex-wrap items-center gap-2"><button type="button" id="arqan-contact-open" class="arqan-nav-contact">تواصل معنا</button>
+                <div id="arqan-header-actions" class="flex flex-wrap items-center gap-2" role="group" aria-label="أدوات المنصة"><button type="button" id="arqan-contact-open" class="arqan-nav-contact">تواصل معنا</button>
                     <button type="button" onclick="openShareAndQRModal()"
                         class="bg-arkan-cream hover:bg-arkan-sand text-arkan-dark border border-arkan-sand px-3 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 transition-all cursor-pointer shadow-sm"
                         title="مشاركة رابط المنصة ورمز QR Code">
@@ -341,9 +341,9 @@ window.arkanFirebaseReady=(function(){
                         </div>
                     </div>
 
-                    <button type="button" id="mobile-cart-trigger" onclick="toggleMobileCart()"
+                    <button type="button" id="mobile-cart-trigger" aria-controls="pharm-cart-sidebar" onclick="toggleMobileCart()"
                         class="lg:hidden bg-arkan-primary hover:bg-arkan-dark text-white px-3.5 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 shadow cursor-pointer">
-                        <span>الطلبية</span>
+                        <span>سلة الطلبية</span>
                         <span id="mobile-cart-count" class="num-en bg-arkan-sand text-arkan-dark px-2 py-0.5 rounded-full text-[11px]">0</span>
                     </button>
 
@@ -901,18 +901,18 @@ window.arkanFirebaseReady=(function(){
 
         <!-- Delivery & Policy Notice Strip + Tabs Switcher -->
         <div class="bg-white border border-arkan-sand rounded-2xl p-3.5 mb-5 shadow-sm flex flex-wrap items-center justify-between gap-3 no-print">
-            <div class="flex flex-wrap items-center gap-2">
-                <button type="button" id="pharm-view-tab-catalog" onclick="switchPharmPortalTab('catalog')"
+            <nav id="arqan-pharm-navigation" aria-label="التنقل داخل بوابة الصيدلي" class="flex flex-wrap items-center gap-2">
+                <button type="button" id="pharm-view-tab-catalog" aria-controls="pharm-tab-content-catalog" onclick="switchPharmPortalTab('catalog')"
                     class="bg-arkan-dark text-arkan-sand px-4 py-2 rounded-xl text-xs font-black shadow-sm transition-all cursor-pointer">
-                    💊 كتالوج الأصناف والطلب المباشر
+                    كتالوج الأصناف
                 </button>
-                <button type="button" id="arkan-notification-settings" class="bg-arkan-cream border border-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">🔔 الإشعارات</button>
-                <button type="button" id="pharm-view-tab-tracking" onclick="switchPharmPortalTab('tracking')"
+                <button type="button" id="pharm-view-tab-tracking" aria-controls="pharm-tab-content-tracking" onclick="switchPharmPortalTab('tracking')"
                     class="bg-arkan-cream hover:bg-arkan-sand text-arkan-dark border border-arkan-sand px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5">
-                    <span>📄 طلباتي وفواتيري</span>
+                    <span>طلباتي وفواتيري</span>
                     <span id="pharm-my-orders-badge" class="num-en bg-arkan-primary text-white px-2 py-0.5 rounded-full text-[11px]">0</span>
                 </button>
-            </div>
+                <button type="button" id="arkan-notification-settings" class="bg-arkan-cream border border-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">🔔 الإشعارات</button>
+            </nav>
             <div class="flex flex-wrap items-center gap-3 text-xs">
                 <span class="font-bold text-arkan-dark">التوصيل داخل القاهرة فقط • أول طلب مؤهل 5,000 ج.م بعد مراجعة الطلبات السابقة • الطلبات التالية 10,000 ج.م (إلا للحسابات المعفاة)</span>
                 <span class="text-arkan-sand">|</span>
@@ -1045,7 +1045,7 @@ window.arkanFirebaseReady=(function(){
                         </div>
                         <div class="flex items-center gap-2">
                             <span id="cart-badge-total" class="num-en bg-arkan-sand text-arkan-dark text-xs font-black px-2.5 py-0.5 rounded-full">0</span>
-                            <button onclick="toggleMobileCart()" class="lg:hidden text-arkan-cream hover:text-white font-bold px-1">✕</button>
+                            <button type="button" id="arqan-close-mobile-cart" aria-label="إغلاق سلة الطلبية" onclick="toggleMobileCart()" class="lg:hidden text-arkan-cream hover:text-white font-bold px-1">✕</button>
                         </div>
                     </div>
 
@@ -23038,6 +23038,27 @@ document.querySelectorAll('[data-arqan-auth]').forEach(function(btn){btn.addEven
 </script>
 <style id="arqan-premium-tools-v2">
 @media screen{
+/* Keep the public header tools reachable without changing signed-in controls. */
+body:has(#portal-gateway-view:not(.hidden)) #arqan-header-actions > button {
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  justify-content: center;
+  line-height: 1.35;
+}
+@media (max-width: 480px) {
+  body:has(#portal-gateway-view:not(.hidden)) #arqan-header-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 6px;
+    inline-size: 100%;
+  }
+  body:has(#portal-gateway-view:not(.hidden)) #arqan-header-actions > button {
+    padding: 5px 4px;
+    text-align: center;
+    text-wrap: balance;
+  }
+}
 #portal-gateway-view #arkan-comfort-bar{order:initial}
 #arkan-comfort-bar{display:grid;grid-template-columns:minmax(180px,1.2fr) repeat(3,minmax(135px,1fr));gap:14px;padding:16px;background:linear-gradient(145deg,#f9fcf9,#e3f1e7);border:1px solid #d6e6dc;border-radius:24px;box-shadow:0 10px 30px #23553f0b;font-family:Cairo,Tajawal,system-ui,sans-serif;align-items:stretch}
 #arkan-comfort-bar>strong{align-self:center;padding:8px 10px;font-size:16px;line-height:1.7;font-weight:800;color:#235640}
@@ -23341,6 +23362,76 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
     gap: 8px;
   }
   #arqan-pharm-find #pharm-shortage-btn { grid-column: 1 / -1; }
+}
+</style>
+<style id="arqan-pharmacist-order-navigation">
+@media screen and (min-width: 1024px) {
+  #pharm-tab-content-catalog:not(.hidden) #pharm-cart-sidebar { display: block !important; }
+}
+@media screen and (max-width: 1023px) {
+  #pharm-cart-sidebar { scroll-margin-block-start: 9rem; }
+}
+@media screen and (max-width: 640px) {
+  #arqan-pharm-navigation {
+    width: 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+  #arqan-pharm-navigation :is(#pharm-view-tab-catalog, #pharm-view-tab-tracking) {
+    min-width: 0;
+    min-height: 46px;
+    justify-content: center;
+    padding: 8px 5px;
+    color: #123b2d;
+    font-size: 13px;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+  #pharmacist-portal-view #arqan-pharm-navigation :is(#pharm-view-tab-catalog, #pharm-view-tab-tracking).bg-arkan-dark {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+    background: #124b37 !important;
+  }
+  #arqan-pharm-navigation #arkan-notification-settings {
+    grid-column: 1 / -1;
+    justify-self: start;
+    min-height: 44px;
+    padding: 7px 11px;
+    box-shadow: none;
+  }
+  #header-session-controls #mobile-cart-trigger {
+    min-height: 44px;
+    border: 1px solid #c8a65b;
+    padding-inline: 8px;
+    gap: 5px;
+    color: #123b2d;
+    background: #f2db99;
+  }
+  #header-session-controls #mobile-cart-count {
+    min-width: 23px;
+    padding-inline: 5px;
+    text-align: center;
+    color: #fff;
+    background: #124b37;
+  }
+  #arqan-pharm-navigation button:focus-visible,
+  #header-session-controls #mobile-cart-trigger:focus-visible,
+  #pharm-cart-sidebar #arqan-close-mobile-cart:focus-visible {
+    outline: 2px solid #805914;
+    outline-offset: 2px;
+  }
+  #pharm-cart-sidebar { scroll-margin-block-start: 12.5rem; }
+  #pharm-cart-sidebar #arqan-close-mobile-cart {
+    min-width: 44px;
+    min-height: 44px;
+    border: 1px solid #aaccb7;
+    border-radius: 10px;
+  }
+}
+@media screen and (max-width: 360px) {
+  #pharm-cart-sidebar { scroll-margin-block-start: 19.5rem; }
 }
 </style>
 </body>
