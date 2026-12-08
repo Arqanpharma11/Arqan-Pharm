@@ -1030,9 +1030,10 @@ window.arkanFirebaseReady=(function(){
                             <tbody id="pharm-catalog-tbody" role="rowgroup" class="divide-y divide-arkan-sand/50 text-xs sm:text-sm"></tbody>
                         </table>
                     </div>
-                    <div id="pharm-empty-state" class="hidden py-12 text-center">
-                        <p class="text-sm font-bold text-arkan-bronze">لا توجد أصناف مطابقة لبحثك الحالي.</p>
-                        <button onclick="resetPharmFilters()" class="mt-2 text-xs font-extrabold text-arkan-dark underline cursor-pointer">عرض الكتالوج بالكامل</button>
+                    <div id="pharm-empty-state" class="hidden arqan-catalog-no-results">
+                        <h3>مفيش أصناف مطابقة</h3>
+                        <p>جرّب اسم أقصر للصنف أو امسح البحث والفلاتر.</p>
+                        <button type="button" onclick="resetPharmFilters()">مسح الفلاتر وعرض كل الأصناف</button>
                     </div>
                     <div id="pharm-pagination-bar" class="bg-arkan-cream/60 border-t border-arkan-sand px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs no-print"></div>
                 </div>
@@ -23127,6 +23128,11 @@ body>header button:not(#mobile-cart-trigger){border-radius:14px;min-height:42px;
 #arkan-pharm-search-wrap{padding:3px 0}
 #pharm-search-input{border-radius:14px!important;border-color:#9bb6a2!important;box-shadow:0 3px 13px #27725115,inset 0 1px 3px #2c534207}
 #pharm-search-input:focus{outline:2px solid #bfa05a55!important;outline-offset:2px}
+#pharmacist-portal-view .arqan-catalog-no-results{padding:clamp(24px,6vw,48px) 14px;text-align:center;color:#123b2d}
+#pharmacist-portal-view .arqan-catalog-no-results h3{font-size:1.1rem;font-weight:900;line-height:1.5;margin:0}
+#pharmacist-portal-view .arqan-catalog-no-results p{font-size:.875rem;line-height:1.65;color:#365b4a;margin:6px 0 14px}
+#pharmacist-portal-view .arqan-catalog-no-results button{min-height:44px;max-width:100%;padding:7px 14px;border:1px solid #8db4a1;border-radius:12px;background:#eef7f1;color:#123b2d;font:inherit;font-size:.875rem;font-weight:800;cursor:pointer}
+#pharmacist-portal-view .arqan-catalog-no-results button:focus-visible{outline:2px solid #23583f;outline-offset:2px}
 #pharm-shortage-btn{border-radius:12px;min-height:43px}
 #pharmacist-portal-view a[href="./pack-guide.html"]{display:inline-flex;align-items:center;gap:10px;padding:11px 17px;background:linear-gradient(145deg,#f8fcf9,#dfefe4);color:#2a6149;border:1px solid #b0e1cc;border-radius:13px;text-decoration:none;box-shadow:0 3px 0 #b0e1cc,0 7px 15px #23574112}
 #pharmacist-portal-view a[href="./pack-guide.html"]::before{content:"▤";font-size:20px}
