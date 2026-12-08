@@ -23746,6 +23746,26 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   }
 }
 </style>
+<style id="arqan-demo-close-visible">
+@media screen {
+  #arqan-demo { scroll-padding-block-start: 88px; }
+  #arqan-demo .d-head {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+  }
+  #arqan-demo .d-head button[data-d="close"] {
+    flex: 0 0 44px;
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+  }
+  #arqan-demo .d-head button[data-d="close"]:focus-visible {
+    outline: 2px solid #f4d78d;
+    outline-offset: 3px;
+  }
+}
+</style>
 <style id="arqan-contact-readable">
 @media screen {
   #arqan-contact-dialog {
