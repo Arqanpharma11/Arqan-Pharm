@@ -661,19 +661,19 @@ window.arkanFirebaseReady=(function(){
         <!-- ADMIN SECTION 1: FULL PRODUCTS CRUD -->
         <div id="adm-sec-products" class="space-y-5">
             <!-- Add New Product Form -->
-            <div class="bg-white border border-arkan-sand rounded-2xl p-5 shadow-sm">
+            <div id="arqan-admin-add-product" class="bg-white border border-arkan-sand rounded-2xl p-5 shadow-sm">
                 <h3 class="text-sm font-black text-arkan-dark mb-3 flex items-center gap-2">
                     <span class="w-2.5 h-2.5 rounded-full bg-arkan-primary"></span>
                     <span>إضافة صنف جديد للكتالوج</span>
                 </h3>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
                     <div class="lg:col-span-4">
-                        <label class="block text-[11px] font-bold text-arkan-bronze mb-1">اسم الصنف التجاري بالكامل *</label>
+                        <label for="adm-new-name" class="block text-[11px] font-bold text-arkan-bronze mb-1">اسم الصنف التجاري بالكامل *</label>
                         <input type="text" id="adm-new-name" placeholder="مثال: اوجمنتين 1 جم 14 قرص"
                             class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3 py-2 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                     </div>
                     <div class="lg:col-span-2">
-                        <label class="block text-[11px] font-bold text-arkan-bronze mb-1">التصنيف</label>
+                        <label for="adm-new-cat" class="block text-[11px] font-bold text-arkan-bronze mb-1">التصنيف</label>
                         <select id="adm-new-cat"
                             class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3 py-2 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                             <option value="أدوية">أدوية</option>
@@ -683,17 +683,17 @@ window.arkanFirebaseReady=(function(){
                         </select>
                     </div>
                     <div class="lg:col-span-2">
-                        <label class="block text-[11px] font-bold text-arkan-bronze mb-1">سعر الجمهور (ج.م) *</label>
+                        <label for="adm-new-price" class="block text-[11px] font-bold text-arkan-bronze mb-1">سعر الجمهور (ج.م) *</label>
                         <input type="number" step="0.5" id="adm-new-price" placeholder="138"
                             class="num-en w-full bg-arkan-light border border-arkan-sand rounded-xl px-3 py-2 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                     </div>
                     <div class="lg:col-span-2">
-                        <label class="block text-[11px] font-bold text-arkan-bronze mb-1">خصم المخزن الأصلي % *</label>
+                        <label for="adm-new-disc" class="block text-[11px] font-bold text-arkan-bronze mb-1">خصم المخزن الأصلي % *</label>
                         <input type="number" step="0.5" id="adm-new-disc" placeholder="15"
                             class="num-en w-full bg-arkan-light border border-arkan-sand rounded-xl px-3 py-2 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                     </div>
                     <div class="lg:col-span-2 flex items-center gap-2">
-                        <label class="flex items-center gap-1.5 text-xs font-bold text-arkan-dark cursor-pointer shrink-0">
+                        <label class="arqan-admin-shortage-target flex items-center gap-1.5 text-xs font-bold text-arkan-dark cursor-pointer shrink-0">
                             <input type="checkbox" id="adm-new-shortage" class="w-4 h-4 accent-arkan-dark">
                             <span>ناقص</span>
                         </label>
@@ -23569,6 +23569,18 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
     #admin-portal-view #adm-pagination-bar { justify-content: center; text-align: center; }
     #admin-portal-view #adm-pagination-bar > div { width: 100%; }
   }
+</style>
+<style id="arqan-admin-add-product-controls">
+@media screen {
+  #arqan-admin-add-product label[for] { color: #244c39; font-size: 13px; }
+  #arqan-admin-add-product :is(input:not([type="checkbox"]), select, button),
+  #arqan-admin-add-product .arqan-admin-shortage-target { min-height: 44px; }
+  #arqan-admin-add-product .arqan-admin-shortage-target { min-width: 44px; padding-inline: 4px; }
+  #arqan-admin-add-product :is(input, select, button):focus-visible {
+    outline: 2px solid #805914;
+    outline-offset: 2px;
+  }
+}
 </style>
 <style id="arqan-admin-catalog-search">
 @media screen {
