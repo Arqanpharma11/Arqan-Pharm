@@ -400,11 +400,11 @@ window.arkanFirebaseReady=(function(){
                     <!-- Tabs: Register vs Login -->
                     <div class="px-6 pt-4">
                         <div class="grid grid-cols-2 gap-2 bg-arkan-cream p-1.5 rounded-2xl border border-arkan-sand">
-                            <button type="button" id="pharm-tab-register-btn" onclick="switchPharmAuthTab('register')"
+                            <button type="button" id="pharm-tab-register-btn" aria-pressed="true" aria-controls="pharm-register-form" onclick="switchPharmAuthTab('register')"
                                 class="py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-arkan-dark text-white shadow transition-all cursor-pointer">
                                 إنشاء حساب صيدلي جديد
                             </button>
-                            <button type="button" id="pharm-tab-login-btn" onclick="switchPharmAuthTab('login')"
+                            <button type="button" id="pharm-tab-login-btn" aria-pressed="false" aria-controls="pharm-login-form" onclick="switchPharmAuthTab('login')"
                                 class="py-2.5 rounded-xl text-xs sm:text-sm font-bold text-arkan-dark hover:bg-white/60 transition-all cursor-pointer">
                                 تسجيل دخول صيدلية مسجلة
                             </button>
@@ -8983,6 +8983,9 @@ function isMinimumOrderExempt(user) {
             const logForm = document.getElementById('pharm-login-form');
             const regBtn = document.getElementById('pharm-tab-register-btn');
             const logBtn = document.getElementById('pharm-tab-login-btn');
+
+            regBtn.setAttribute('aria-pressed', String(tab === 'register'));
+            logBtn.setAttribute('aria-pressed', String(tab !== 'register'));
 
             if (tab === 'register') {
                 regForm.classList.remove('hidden');
@@ -23051,7 +23054,14 @@ new MutationObserver(function(){if(gateway.classList.contains('hidden')){admin.h
 document.getElementById('arqan-contact-open').addEventListener('click',function(){if(!contact.open)contact.showModal();});
 document.getElementById('arqan-contact-close').addEventListener('click',function(){contact.close();});
 contact.addEventListener('click',function(e){if(e.target===contact)contact.close();});
-document.querySelectorAll('[data-arqan-auth]').forEach(function(btn){btn.addEventListener('click',function(){if(typeof window.switchPharmAuthTab==='function')window.switchPharmAuthTab(btn.dataset.arqanAuth);document.getElementById('arqan-public-auth').scrollIntoView({behavior:'smooth',block:'start'});});});
+document.querySelectorAll('[data-arqan-auth]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const tab = btn.dataset.arqanAuth;
+    if(typeof window.switchPharmAuthTab==='function') window.switchPharmAuthTab(tab);
+    document.getElementById(tab === 'register' ? 'pharm-tab-register-btn' : 'pharm-tab-login-btn').focus({preventScroll:true});
+    document.getElementById('arqan-public-auth').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
 })();
 </script>
 <style id="arqan-premium-tools-v2">
