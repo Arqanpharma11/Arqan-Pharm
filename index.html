@@ -9857,18 +9857,24 @@ function isMinimumOrderExempt(user) {
                     عرض <strong class="num-en text-arkan-dark">${filtered.length === 0 ? 0 : startIdx + 1}</strong> - <strong class="num-en text-arkan-dark">${Math.min(startIdx + ITEMS_PER_PAGE, filtered.length)}</strong> من إجمالي <strong class="num-en text-arkan-dark">${filtered.length}</strong> صنف
                 </span>
                 <div class="flex items-center gap-1.5">
-                    <button type="button" onclick="changeAdminPage(-1)" ${admCurrentPage <= 1 ? 'disabled' : ''}
+                    <button type="button" data-admin-page-step="-1" onclick="changeAdminPage(-1, this)" ${admCurrentPage <= 1 ? 'disabled' : ''}
                         class="px-3 py-1.5 rounded-lg font-extrabold bg-white border border-arkan-sand text-arkan-dark disabled:opacity-40 cursor-pointer">السابق</button>
                     <span class="px-3 py-1.5 font-black text-arkan-dark">صفحة <span class="num-en">${admCurrentPage}</span> من <span class="num-en">${totalPages}</span></span>
-                    <button type="button" onclick="changeAdminPage(1)" ${admCurrentPage >= totalPages ? 'disabled' : ''}
+                    <button type="button" data-admin-page-step="1" onclick="changeAdminPage(1, this)" ${admCurrentPage >= totalPages ? 'disabled' : ''}
                         class="px-3 py-1.5 rounded-lg font-extrabold bg-white border border-arkan-sand text-arkan-dark disabled:opacity-40 cursor-pointer">التالي</button>
                 </div>
             `;
         }
 
-        function changeAdminPage(delta) {
+        function changeAdminPage(delta, button) {
+            const restoreFocus = button && document.activeElement === button;
             admCurrentPage = Math.max(1, admCurrentPage + delta);
             renderAdminProductsTable();
+            if (restoreFocus) {
+                const pagination = document.getElementById('adm-pagination-bar');
+                const sameDirection = pagination.querySelector(`[data-admin-page-step="${delta}"]:enabled`);
+                (sameDirection || pagination.querySelector('button:enabled'))?.focus({preventScroll:true});
+            }
         }
 
         // =========================================================
