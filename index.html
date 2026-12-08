@@ -363,7 +363,7 @@ window.arkanFirebaseReady=(function(){
     <section id="portal-gateway-view" class="flex-1 flex items-center justify-center py-8 px-4 sm:px-6">
         <div class="max-w-5xl w-full space-y-6">
 
-            <div id="arqan-premium-hero"><div class="arqan-hero-copy"><span class="arqan-eyebrow">أركان فارم • القاهرة</span><h2>إدارة أذكى<br><em>لمشتريات صيدليتك</em></h2><p>اكتشف الأصناف والأسعار والخصومات، وجهّز طلبات صيدليتك وفواتيرها من مكان واحد.</p><div class="arqan-hero-actions"><button type="button" data-arqan-auth="register">ابدأ الآن</button><button type="button" data-arqan-auth="login">تسجيل الدخول</button></div></div><div class="arqan-hero-art" aria-hidden="true"><div class="arqan-art-ring"></div><div class="arqan-art-card"><img src="./marketing/arqan-logo-3d.png?v=smooth3" alt="" width="240" height="240"></div><div class="arqan-float arqan-float-one">✚</div><div class="arqan-float arqan-float-two">%</div></div></div>
+            <div id="arqan-premium-hero"><div class="arqan-hero-copy"><span class="arqan-eyebrow">أركان فارم • القاهرة</span><h2>إدارة أذكى<br><em>لمشتريات صيدليتك</em></h2><p>اكتشف الأصناف والأسعار والخصومات، وجهّز طلبات صيدليتك وفواتيرها من مكان واحد.</p><div class="arqan-hero-actions"><button type="button" data-arqan-auth="register">سجّل صيدليتك</button><button type="button" data-arqan-auth="login">دخول الصيدلية</button></div></div><div class="arqan-hero-art" aria-hidden="true"><div class="arqan-art-ring"></div><div class="arqan-art-card"><img src="./marketing/arqan-logo-3d.png?v=smooth3" alt="" width="240" height="240"></div><div class="arqan-float arqan-float-one">✚</div><div class="arqan-float arqan-float-two">%</div></div></div>
 <div id="arqan-benefits"><article><span>⌕</span><div><strong>بحث سريع عن الأصناف</strong><p>استعرض الكتالوج بسهولة</p></div></article><article><span>٪</span><div><strong>أسعار وخصومات واضحة</strong><p>راجع احتياجات صيدليتك</p></div></article><article><span>✓</span><div><strong>طلبات وفواتير إلكترونية</strong><p>التوزيع داخل القاهرة</p></div></article></div>
             <!-- Two Portals Selection Grid -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
@@ -22659,9 +22659,11 @@ ${url}`);
         const key=target===pharm?'pharm':target===admin?'admin':'gateway';
         greeting.textContent=key==='gateway'?'أهلاً بك في أركان فارم • يسعدنا وجودك':key==='pharm'?'كل احتياجات صيدليتك في مكان واحد':'أهلاً بك في لوحة الإدارة';
         help.replaceChildren(make('strong','خطوات سريعة'));const ul=make('ul');for(const t of tips[key])ul.append(make('li',t));help.append(ul);
-        // Gateway is a flex centering container: place the strip inside its existing wrapper.
+        // Keep the public pharmacist actions first; preserve the help strip in staff portals.
+        const publicHero=key==='gateway'?target.querySelector('#arqan-premium-hero'):null;
         const parent=key==='gateway'?target.firstElementChild:target;
-        if(parent){parent.prepend(help);parent.prepend(bar);}
+        if(publicHero){publicHero.after(bar,help);}
+        else if(parent){parent.prepend(help);parent.prepend(bar);}
       }
     }
     back.hidden=!current||window.scrollY<650||!!document.getElementById('arkan-launch-intro');
@@ -22935,7 +22937,7 @@ ${url}`);
 
 <script src="./assets/arkan-invoice-ui.js?v=1"></script>
 <script src="./assets/arkan-cart-invoice.js?v=2"></script>
-<script defer src="./assets/arkan-acquisition.js?v=4"></script>
+<script defer src="./assets/arkan-acquisition.js?v=5"></script>
 <style>
 #arqan-private-admin[hidden]{display:none!important}
 #portal-gateway-view>div{max-width:1240px;width:100%}
