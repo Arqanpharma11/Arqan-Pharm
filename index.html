@@ -725,6 +725,7 @@ window.arkanFirebaseReady=(function(){
                         </select>
                     </div>
                 </div>
+                <p id="adm-search-feedback" role="status" aria-atomic="true"></p>
                 <h3 class="arqan-admin-catalog-actions-title">أدوات إدارة الكتالوج</h3>
                 <div class="flex flex-wrap items-center gap-2">
                     <button type="button" onclick="openBulkSyncModal()"
@@ -9758,6 +9759,12 @@ function isMinimumOrderExempt(user) {
                 if (!query) return true;
                 return productMatches(p, query) || p.cat.toLowerCase().includes(query);
             });
+
+            const searchFeedback = document.getElementById('adm-search-feedback');
+            const feedbackText = !query ? '' : filtered.length
+                ? `عدد الأصناف المطابقة: ${filtered.length}`
+                : 'مفيش أصناف مطابقة. جرّب اسم صنف تاني أو ابحث بالتصنيف.';
+            if (searchFeedback.textContent !== feedbackText) searchFeedback.textContent = feedbackText;
 
             const totalPages = Math.max(1, Math.ceil(filtered.length / ITEMS_PER_PAGE));
             if (admCurrentPage > totalPages) admCurrentPage = 1;
@@ -21339,6 +21346,7 @@ function isMinimumOrderExempt(user) {
 ];
         // Visually matched static packs: available on new and returning devices without cloud writes.
         const ARKAN_MANUAL_VERIFIED_PACKS = {
+            "1704": {"name": "خميره مارفيل", "src": "assets/product-images/1704.webp", "source": "kiliweb / Open Food Facts contributors", "sourcePage": "https://world.openfoodfacts.org/product/6224000738402", "license": "CC BY-SA 3.0"},
             "3213": {"name": "كليكسان40 مل", "src": "assets/product-images/3213.webp", "source": "Open Food Facts contributors", "sourcePage": "https://world.openfoodfacts.org/product/3582910080367", "license": "CC BY-SA 3.0"},
             "484": { name: "امينوماش شرااب", src: "assets/product-images/484.webp", source: "Mash Premiere — Immuno-Mash Kids Multivitamin Syrup 100 mL" },
             "560": { name: "انفﻼمكسير نقط", src: "assets/product-images/560.webp", source: "Elixir Pharma George Group — InflamXir oral drops 30 mL" },
@@ -23566,6 +23574,16 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   #arqan-admin-catalog-tools :is(#adm-search-input, #adm-preview-mode):focus-visible {
     outline: 2px solid #805914;
     outline-offset: 2px;
+  }
+  #arqan-admin-catalog-tools #adm-search-feedback:not(:empty) {
+    margin-block-start: 8px;
+    padding: 7px 10px;
+    background: #eef5ee;
+    color: #244c39;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    font-weight: 700;
   }
   #arqan-admin-catalog-tools .arqan-admin-catalog-actions-title {
     margin-block: 12px 7px;

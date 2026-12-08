@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "1704",
+      "catalogName": "خميره مارفيل",
+      "product": "Marvel Yeast Tablets, 30 per bottle",
+      "barcode": "6224000738402",
+      "assetPath": "assets/product-images/1704.webp",
+      "bytes": 70782,
+      "sha256": "d40841355ab50093183a04af0e58645d7ebdbbcfe3a8bb9030b90afc4050392f",
+      "source": "kiliweb / Open Food Facts contributors",
+      "sourcePage": "https://world.openfoodfacts.org/product/6224000738402",
+      "sourceImage": "https://images.openfoodfacts.org/images/products/622/400/073/8402/front_fr.3.400.jpg",
+      "sourceImageSha256": "2171893320c400c97898e84b410675274a90e527e5f70c58fb8c80ac55e21e24",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Lossless WebP re-encoding; original geometry and image pixels preserved.",
+      "verification": "The physical pack front reads Yeast Tablets, Arabic خميرة, and 30. The Egyptian exact GTIN corroborates Marvel brand; domestic supplier and manufacturer corroborate the 30-tablet jar. The index record is tagged France, but the photographed packaging is Arabic and matches the Egyptian GTIN.",
+      "egyptianCorroboration": "https://dawaamasr.com/dawaa/8605.html/",
+      "manufacturerCorroboration": "https://marvel-eg.com/products/khamera"
+    }
+  ]
+}
