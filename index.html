@@ -967,9 +967,10 @@ window.arkanFirebaseReady=(function(){
                             <select id="pharm-use-filter" onchange="renderPharmacistCatalog()" class="bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-extrabold text-arkan-dark focus:outline-none"><option value="ALL">كل الاستخدامات</option></select>
                         </label>
 
-                        <button type="button" id="pharm-shortage-btn" onclick="togglePharmShortageFilter()"
+                        <button type="button" id="pharm-shortage-btn" aria-pressed="false" aria-labelledby="pharm-shortage-label" aria-describedby="pharm-shortage-count" onclick="togglePharmShortageFilter()"
                             class="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-emerald-400 bg-emerald-50 hover:bg-emerald-100 text-emerald-950 text-xs font-black transition-all cursor-pointer shrink-0">
-                            <span>🔥 نواقص متوفرة</span>
+                            <span id="pharm-shortage-label">🔥 نواقص متوفرة</span>
+                            <span class="arqan-shortage-active" aria-hidden="true">مفعّل</span>
                             <span id="pharm-shortage-count" class="num-en bg-arkan-dark text-arkan-sand px-2 py-0.5 rounded-full text-[11px]">0</span>
                         </button>
                     </div>
@@ -21515,6 +21516,7 @@ function isMinimumOrderExempt(user) {
                 useFilter.value = classes.includes(previousUse) ? previousUse : 'ALL';
             }
             const selectedUse = useFilter ? useFilter.value : 'ALL';
+            document.getElementById('pharm-shortage-btn').setAttribute('aria-pressed', String(pharmShortageOnly));
             document.getElementById('pharm-reset-search-and-filters').classList.toggle('hidden',
                 catFilter === 'ALL' && selectedUse === 'ALL' && !pharmShortageOnly);
             const filtered = availableProducts.filter(item => {
@@ -23408,6 +23410,14 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
     text-overflow: ellipsis;
   }
   #arqan-pharm-find #pharm-shortage-btn { min-block-size: 44px; }
+  #arqan-pharm-find .arqan-shortage-active { display: none; }
+  #arqan-pharm-find #pharm-shortage-btn[aria-pressed="true"] .arqan-shortage-active {
+    display: inline-block;
+    color: #123b2d;
+    background: #f4d78d;
+    border-radius: 6px;
+    padding-inline: 4px;
+  }
   #arqan-pharm-find #pharm-reset-search-and-filters {
     min-block-size: 44px;
     padding-inline: 12px;
