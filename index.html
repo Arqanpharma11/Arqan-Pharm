@@ -934,44 +934,6 @@ window.arkanFirebaseReady=(function(){
             <!-- Left Column (8 Cols): Payment Terms + Search + Catalog Table -->
             <div class="lg:col-span-8 space-y-4">
 
-                <!-- Payment Terms Selector Card (With Credit Lock Rule) -->
-                <div class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm space-y-2.5 no-print">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                        <div>
-                            <h2 class="text-sm font-black text-arkan-dark">اختر نظام السداد المطلوب للطلبية:</h2>
-                            <p class="text-[11px] text-arkan-bronze font-semibold">يتم تحديث نسب الخصم وأسعار الصيدلية تلقائياً بناءً على نظام السداد المختار</p>
-                        </div>
-                        <div class="grid grid-cols-2 sm:flex items-center gap-1.5 bg-arkan-cream p-1.5 rounded-xl border border-arkan-sand">
-                            <button type="button" onclick="setPharmPaymentMode('cash')" data-pmode="cash"
-                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer">
-                                نقدي (كاش)
-                            </button>
-                            <button type="button" onclick="setPharmPaymentMode('week1')" data-pmode="week1"
-                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer flex items-center justify-center gap-1">
-                                <span>آجل (أسبوع)</span>
-                                <span class="credit-lock-icon text-[10px]">🔒</span>
-                            </button>
-                            <button type="button" onclick="setPharmPaymentMode('week2')" data-pmode="week2"
-                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer flex items-center justify-center gap-1">
-                                <span>آجل (أسبوعين)</span>
-                                <span class="credit-lock-icon text-[10px]">🔒</span>
-                            </button>
-                            <button type="button" onclick="setPharmPaymentMode('month1')" data-pmode="month1"
-                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer flex items-center justify-center gap-1">
-                                <span>آجل (شهر)</span>
-                                <span class="credit-lock-icon text-[10px]">🔒</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Credit Policy Status Banner -->
-                    <div id="pharm-credit-status-banner" class="bg-emerald-50 border border-emerald-200 rounded-xl px-3.5 py-2 text-[11px] font-bold text-emerald-950 flex flex-wrap items-center justify-between gap-2">
-                        <span>🔒 الدفع بالآجل مغلق حالياً — يُفتح تلقائياً بعد إتمام <strong>2 أوردر نقدي (كاش)</strong> أو بتفعيل من إدارة المخزن.</span>
-                        <span id="pharm-cash-progress-badge" class="bg-emerald-200/80 text-emerald-950 px-2.5 py-0.5 rounded-lg font-black">أوردرات الكاش: 0 / 2</span>
-                    </div>
-                </div>
-
-                <a href="./pack-guide.html" target="_blank" rel="noopener" class="text-sm font-bold text-emerald-800 underline">دليل صور الأصناف (58 صورة)</a>
                 <!-- Search, Category & Shortages Filter Card -->
                 <section id="arqan-pharm-find" aria-labelledby="arqan-pharm-find-label" class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm no-print">
                     <label id="arqan-pharm-find-label" for="pharm-search-input">ابحث في الكتالوج</label>
@@ -1013,6 +975,44 @@ window.arkanFirebaseReady=(function(){
                     <p class="mt-1 px-1 text-[11px] leading-relaxed text-emerald-700">مصادر بيانات المواد الفعالة: <a href="https://github.com/karem505/egyptian-drug-database" target="_blank" rel="noopener" class="underline">Egyptian Drug Database (CC0)</a> و <a href="https://github.com/mahmoudfalous/eg-drugs" target="_blank" rel="noopener" class="underline">Egyptian Drug Database by Mahmoud Mohamed (CC BY 4.0)</a>.</p>
                 </section>
 
+                <!-- Payment Terms Selector Card (With Credit Lock Rule) -->
+                <div class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm space-y-2.5 no-print">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div>
+                            <h2 class="text-sm font-black text-arkan-dark">اختر نظام السداد المطلوب للطلبية:</h2>
+                            <p class="text-[11px] text-arkan-bronze font-semibold">يتم تحديث نسب الخصم وأسعار الصيدلية تلقائياً بناءً على نظام السداد المختار</p>
+                        </div>
+                        <div class="grid grid-cols-2 sm:flex items-center gap-1.5 bg-arkan-cream p-1.5 rounded-xl border border-arkan-sand">
+                            <button type="button" onclick="setPharmPaymentMode('cash')" data-pmode="cash"
+                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer">
+                                نقدي (كاش)
+                            </button>
+                            <button type="button" onclick="setPharmPaymentMode('week1')" data-pmode="week1"
+                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer flex items-center justify-center gap-1">
+                                <span>آجل (أسبوع)</span>
+                                <span class="credit-lock-icon text-[10px]">🔒</span>
+                            </button>
+                            <button type="button" onclick="setPharmPaymentMode('week2')" data-pmode="week2"
+                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer flex items-center justify-center gap-1">
+                                <span>آجل (أسبوعين)</span>
+                                <span class="credit-lock-icon text-[10px]">🔒</span>
+                            </button>
+                            <button type="button" onclick="setPharmPaymentMode('month1')" data-pmode="month1"
+                                class="pmode-btn px-3 py-2 rounded-lg text-xs font-extrabold transition-all cursor-pointer flex items-center justify-center gap-1">
+                                <span>آجل (شهر)</span>
+                                <span class="credit-lock-icon text-[10px]">🔒</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Credit Policy Status Banner -->
+                    <div id="pharm-credit-status-banner" class="bg-emerald-50 border border-emerald-200 rounded-xl px-3.5 py-2 text-[11px] font-bold text-emerald-950 flex flex-wrap items-center justify-between gap-2">
+                        <span>🔒 الدفع بالآجل مغلق حالياً — يُفتح تلقائياً بعد إتمام <strong>2 أوردر نقدي (كاش)</strong> أو بتفعيل من إدارة المخزن.</span>
+                        <span id="pharm-cash-progress-badge" class="bg-emerald-200/80 text-emerald-950 px-2.5 py-0.5 rounded-lg font-black">أوردرات الكاش: 0 / 2</span>
+                    </div>
+                </div>
+
+                <a href="./pack-guide.html" target="_blank" rel="noopener" class="text-sm font-bold text-emerald-800 underline">دليل صور الأصناف (58 صورة)</a>
 
                 <!-- Pharmacist Catalog Table -->
                 <div class="bg-white border border-arkan-sand rounded-2xl shadow-sm overflow-hidden">
