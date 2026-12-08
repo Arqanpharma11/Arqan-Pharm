@@ -1286,10 +1286,10 @@ window.arkanFirebaseReady=(function(){
     <!-- =========================================================
          ADMIN EDIT PRODUCT MODAL
          ========================================================= -->
-    <div id="admin-edit-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 no-print">
-        <div class="arqan-admin-edit-sheet bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-arkan-sand space-y-4">
+    <div id="admin-edit-modal" onkeydown="handleAdminEditDialogKeys(event)" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+        <div role="dialog" aria-modal="true" aria-labelledby="arqan-admin-edit-title" class="arqan-admin-edit-sheet bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-arkan-sand space-y-4">
             <div class="arqan-admin-edit-head flex items-center justify-between pb-3 border-b border-arkan-sand">
-                <h3 class="text-base font-black text-arkan-dark">تعديل بيانات الصنف بالكامل</h3>
+                <h3 id="arqan-admin-edit-title" class="text-base font-black text-arkan-dark">تعديل بيانات الصنف بالكامل</h3>
                 <button type="button" aria-label="إغلاق تعديل الصنف" onclick="closeAdminEditModal()" class="text-arkan-bronze hover:text-arkan-dark text-lg font-bold cursor-pointer">✕</button>
             </div>
 
@@ -9279,7 +9279,9 @@ function isMinimumOrderExempt(user) {
             showToast(`تمت إضافة "${name}" للكتالوج بنجاح.`);
         }
 
-        function openAdminEditModal(id) {
+        let adminEditDialogOpener = null;
+
+        function openAdminEditModal(id, opener = null) {
             const prod = products.find(p => p.id === id);
             if (!prod) return;
 
@@ -9298,11 +9300,39 @@ function isMinimumOrderExempt(user) {
             document.getElementById('edit-prod-img-url').value = /^https?:/.test(PROD_IMAGES[prod.id] || '') ? PROD_IMAGES[prod.id] : '';
             showEditImagePreview(PROD_IMAGES[prod.id] || '');
 
-            document.getElementById('admin-edit-modal').classList.remove('hidden');
+            const modal = document.getElementById('admin-edit-modal');
+            adminEditDialogOpener = opener;
+            modal.classList.remove('hidden');
+            modal.querySelector('.arqan-admin-edit-head button').focus({preventScroll:true});
         }
 
         function closeAdminEditModal() {
             document.getElementById('admin-edit-modal').classList.add('hidden');
+            const opener = adminEditDialogOpener;
+            adminEditDialogOpener = null;
+            if (!opener) return;
+            queueMicrotask(() => {
+                const target = opener.isConnected ? opener
+                    : document.querySelector(`[data-admin-edit-product="${opener.dataset.adminEditProduct}"]`);
+                target?.focus({preventScroll:true});
+            });
+        }
+
+        function handleAdminEditDialogKeys(event) {
+            if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopPropagation();
+                closeAdminEditModal();
+                return;
+            }
+            if (event.key !== 'Tab') return;
+            const items = [...event.currentTarget.querySelectorAll('button, input, select, textarea, a[href]')]
+                .filter(el => !el.disabled && el.tabIndex >= 0 && el.getClientRects().length > 0);
+            const first = items[0], last = items[items.length - 1];
+            const boundary = event.shiftKey ? first : last;
+            if (!boundary || document.activeElement !== boundary) return;
+            event.preventDefault();
+            (event.shiftKey ? last : first).focus();
         }
 
         function saveAdminProductEdit() {
@@ -9808,7 +9838,7 @@ function isMinimumOrderExempt(user) {
                         </td>
                         <td class="py-3 px-4 text-center">
                             <div class="inline-flex items-center gap-1.5">
-                                <button onclick="openAdminEditModal(${item.id})"
+                                <button type="button" data-admin-edit-product="${item.id}" onclick="openAdminEditModal(${item.id}, this)"
                                     class="bg-arkan-dark hover:bg-arkan-primary text-white px-2.5 py-1 rounded-lg text-[11px] font-bold cursor-pointer">
                                     تعديل
                                 </button>
