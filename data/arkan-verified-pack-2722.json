@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "2722",
+      "catalogName": "فاستر جييل كبير",
+      "product": "Faster Gel, 80 g",
+      "barcode": "6223004160134",
+      "assetPath": "assets/product-images/2722.webp",
+      "bytes": 33728,
+      "sha256": "9eefc6aa3de71b8657239038a34372a774002a60797726ca4d36e8349c0f6b4b",
+      "source": "smoothie-app / Open Beauty Facts contributors",
+      "sourcePage": "https://world.openbeautyfacts.org/product/6223004160134",
+      "sourceImage": "https://images.openbeautyfacts.org/images/products/622/300/416/0134/nutrition_ar.7.full.jpg",
+      "sourceImageSha256": "959ce12c9b4b26f7574566c051c39400e3f07409269ad8e3fe122d14423ae101",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Resized proportionally to 1200-pixel height and re-encoded as WebP. Content and package colors left unchanged.",
+      "verification": "Photo shows complete front of green and orange Faster Gel carton with 80 g printed in Arabic. Same source record rear shows 6223004160134 and Egyptian pharmacists list the exact 80 g carton for that code. The front view was cataloged as nutrition on the photo source, not the default front selector.",
+      "egyptianCorroboration": "https://www.almasrypharmacy.com/arabic/faster-gel-80gm.html",
+      "additionalCorroboration": "https://www.mohieldeenpharmacy.com/shop/faster-gel-80-gm-13198?category=186&order=name+asc"
+    }
+  ]
+}
