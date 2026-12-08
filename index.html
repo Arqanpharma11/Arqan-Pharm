@@ -21655,9 +21655,9 @@ function isMinimumOrderExempt(user) {
                         </td>
                         <td role="cell" headers="arqan-prod-col-5" class="py-3 px-4 text-center no-print">
                             ${qty === 0 ? `
-                                <div class="flex flex-col sm:flex-row items-center justify-center gap-1.5"><input id="pharm-add-qty-${item.id}" type="number" min="1" max="9999" step="1" value="1" inputmode="numeric" aria-label="كمية ${item.name}" class="num-en w-16 text-center bg-white border border-arkan-sand rounded-lg px-2 py-2 text-xs font-black text-arkan-dark focus:outline-none focus:border-arkan-primary"><button type="button" onclick="addPharmCartFromInput(${item.id})" class="bg-arkan-dark hover:bg-arkan-primary text-white text-xs font-extrabold px-3 py-2 rounded-xl shadow-sm cursor-pointer whitespace-nowrap">+ إضافة</button></div>
+                                <div class="flex flex-col sm:flex-row items-center justify-center gap-1.5"><input id="pharm-add-qty-${item.id}" type="number" min="1" max="9999" step="1" value="1" inputmode="numeric" aria-label="كمية ${item.name}" class="num-en w-16 text-center bg-white border border-arkan-sand rounded-lg px-2 py-2 text-xs font-black text-arkan-dark focus:outline-none focus:border-arkan-primary"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="add" onclick="addPharmCartFromInput(${item.id}, this)" class="bg-arkan-dark hover:bg-arkan-primary text-white text-xs font-extrabold px-3 py-2 rounded-xl shadow-sm cursor-pointer whitespace-nowrap">+ إضافة</button></div>
                             ` : `
-                                <div class="inline-flex items-center bg-white border border-arkan-dark rounded-xl overflow-hidden shadow-sm"><button type="button" onclick="changePharmCartQty(${item.id}, -1)" class="w-7 h-8 flex items-center justify-center bg-arkan-cream hover:bg-arkan-sand text-arkan-dark font-black cursor-pointer">-</button><input type="number" min="0" max="9999" step="1" value="${qty}" onchange="setPharmCartQty(${item.id}, this.value)" class="num-en w-12 text-center text-xs font-black text-arkan-dark focus:outline-none"><button type="button" onclick="changePharmCartQty(${item.id}, 1)" class="w-7 h-8 flex items-center justify-center bg-arkan-dark hover:bg-arkan-primary text-white font-black cursor-pointer">+</button></div>
+                                <div class="inline-flex items-center bg-white border border-arkan-dark rounded-xl overflow-hidden shadow-sm"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="-1" onclick="changePharmCartQty(${item.id}, -1, this)" aria-label="تقليل كمية الصنف" class="w-7 h-8 flex items-center justify-center bg-arkan-cream hover:bg-arkan-sand text-arkan-dark font-black cursor-pointer">-</button><input type="number" min="0" max="9999" step="1" value="${qty}" onchange="setPharmCartQty(${item.id}, this.value)" class="num-en w-12 text-center text-xs font-black text-arkan-dark focus:outline-none"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="1" onclick="changePharmCartQty(${item.id}, 1, this)" aria-label="زيادة كمية الصنف" class="w-7 h-8 flex items-center justify-center bg-arkan-dark hover:bg-arkan-primary text-white font-black cursor-pointer">+</button></div>
                             `}
                         </td>
                     </tr>
@@ -21711,15 +21711,23 @@ function isMinimumOrderExempt(user) {
             }
         }
 
+        function focusCatalogCartControl(id, step) {
+            const grid = document.getElementById('pharm-catalog-tbody');
+            grid.querySelector(`[data-catalog-cart-id="${id}"][data-catalog-cart-step="${step}"]`)?.focus({preventScroll:true});
+        }
+
         function changePharmCartQty(id, delta, cartControl = null) {
             const restoreFocus = cartControl && document.activeElement === cartControl;
+            const fromCatalog = restoreFocus && cartControl.hasAttribute('data-catalog-cart-id');
             const next = Math.min(9999, Math.max(0, (cart[id] || 0) + delta));
             if (next === 0) delete cart[id];
             else cart[id] = next;
             persistState(KEYS.CART, cart);
             renderPharmacistCatalog();
             renderPharmacistCart();
-            if (restoreFocus) {
+            if (fromCatalog) {
+                focusCatalogCartControl(id, next === 0 ? 'add' : delta);
+            } else if (restoreFocus) {
                 const panel = document.getElementById('pharm-cart-items');
                 const sameControl = panel.querySelector(`[data-cart-qty-id="${id}"][data-cart-qty-step="${delta}"]`);
                 (sameControl || panel).focus({preventScroll:true});
@@ -21735,7 +21743,8 @@ function isMinimumOrderExempt(user) {
             renderPharmacistCart();
         }
 
-        function addPharmCartFromInput(id) {
+        function addPharmCartFromInput(id, button = null) {
+            const restoreFocus = button && document.activeElement === button;
             const input = document.getElementById('pharm-add-qty-' + id);
             const qty = Number(input && input.value);
             if (!Number.isInteger(qty) || qty < 1 || qty > 9999) { showToast('اكتب كمية صحيحة من 1 إلى 9999 قبل الإضافة.', 'error'); if (input) input.focus(); return; }
@@ -21744,6 +21753,7 @@ function isMinimumOrderExempt(user) {
             persistState(KEYS.CART, cart);
             renderPharmacistCatalog();
             renderPharmacistCart();
+            if (restoreFocus) focusCatalogCartControl(id, 1);
             showToast('تمت إضافة ' + qty + ' وحدة إلى الطلب.');
         }
 
