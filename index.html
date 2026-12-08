@@ -974,7 +974,7 @@ window.arkanFirebaseReady=(function(){
                             <span id="pharm-shortage-count" class="num-en bg-arkan-dark text-arkan-sand px-2 py-0.5 rounded-full text-[11px]">0</span>
                         </button>
                     </div>
-                    <button type="button" id="pharm-reset-search-and-filters" class="hidden" onclick="resetPharmFilters(true)">مسح البحث والفلاتر</button>
+                    <button type="button" id="pharm-reset-search-and-filters" class="hidden" onclick="resetPharmFilters('keep-position')">مسح البحث والفلاتر</button>
                     <p class="mt-1 px-1 text-[11px] leading-relaxed text-emerald-700">مصادر بيانات المواد الفعالة: <a href="https://github.com/karem505/egyptian-drug-database" target="_blank" rel="noopener" class="underline">Egyptian Drug Database (CC0)</a> و <a href="https://github.com/mahmoudfalous/eg-drugs" target="_blank" rel="noopener" class="underline">Egyptian Drug Database by Mahmoud Mohamed (CC BY 4.0)</a>.</p>
                 </section>
 
@@ -1036,7 +1036,7 @@ window.arkanFirebaseReady=(function(){
                     <div id="pharm-empty-state" class="hidden arqan-catalog-no-results">
                         <h3>مفيش أصناف مطابقة</h3>
                         <p>جرّب اسم أقصر للصنف أو امسح البحث والفلاتر.</p>
-                        <button type="button" onclick="resetPharmFilters()">مسح الفلاتر وعرض كل الأصناف</button>
+                        <button type="button" onclick="resetPharmFilters('reveal')">مسح الفلاتر وعرض كل الأصناف</button>
                     </div>
                     <div id="pharm-pagination-bar" role="group" aria-label="التنقل بين صفحات نتائج الأصناف" class="bg-arkan-cream/60 border-t border-arkan-sand px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs no-print"></div>
                 </div>
@@ -9911,7 +9911,7 @@ function isMinimumOrderExempt(user) {
             if (restoreFocus) field.focus({ preventScroll: true });
         }
 
-        function resetPharmFilters(restoreFocus = false) {
+        function resetPharmFilters(searchFocus = '') {
             clearPharmSearch();
             document.getElementById('pharm-cat-filter').value = 'ALL';
             const useFilter = document.getElementById('pharm-use-filter'); if (useFilter) useFilter.value = 'ALL';
@@ -9919,7 +9919,11 @@ function isMinimumOrderExempt(user) {
             pharmCurrentPage = 1;
             document.getElementById('pharm-shortage-btn').className = 'flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-emerald-400 bg-emerald-50 hover:bg-emerald-100 text-emerald-950 text-xs font-black transition-all cursor-pointer shrink-0';
             renderPharmacistCatalog();
-            if (restoreFocus) document.getElementById('pharm-search-input').focus({preventScroll:true});
+            if (searchFocus) {
+                const search = document.getElementById('pharm-search-input');
+                if (searchFocus === 'reveal') search.scrollIntoView({block:'center'});
+                search.focus({preventScroll:true});
+            }
         }
 
 
