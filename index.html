@@ -347,9 +347,10 @@ window.arkanFirebaseReady=(function(){
                         <span id="mobile-cart-count" class="num-en bg-arkan-sand text-arkan-dark px-2 py-0.5 rounded-full text-[11px]">0</span>
                     </button>
 
-                    <button type="button" onclick="switchPortalLogout()"
+                    <button type="button" onclick="switchPortalLogout()" title="تبديل البوابة أو تسجيل الخروج"
                         class="bg-arkan-light hover:bg-arkan-sand/60 text-arkan-dark border border-arkan-sand px-3.5 py-2 rounded-xl text-xs font-extrabold transition-all cursor-pointer">
-                        تبديل البوابة / خروج
+                        <span class="arqan-session-exit-full">تبديل البوابة / خروج</span>
+                        <span id="arqan-compact-session-exit">خروج</span>
                     </button>
                 </div>
                 </div>
@@ -23432,6 +23433,74 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
 }
 @media screen and (max-width: 360px) {
   #pharm-cart-sidebar { scroll-margin-block-start: 19.5rem; }
+}
+</style>
+<style id="arqan-pharmacist-compact-header">
+#arqan-compact-session-exit { display: none; }
+@media screen and (max-width: 640px) {
+  body:has(#pharmacist-portal-view:not(.hidden)) > header > div {
+    padding-block: 5px 7px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) > header > div > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-brand-trigger { gap: 7px; }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-brand-trigger > div:first-child {
+    width: 31px;
+    height: 31px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-brand-trigger h1 {
+    font-size: 16px;
+    line-height: 1.2;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-brand-trigger p { display: none; }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-header-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-header-actions > button {
+    min-width: 0;
+    min-height: 44px;
+    padding: 5px 4px !important;
+    box-shadow: none !important;
+    font-size: 11px;
+    text-wrap: balance;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #header-session-controls {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content max-content;
+    gap: 6px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #header-session-controls > div:first-child {
+    min-width: 0;
+    padding: 4px 7px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #header-session-controls > div:first-child > div {
+    flex: 1;
+    min-width: 0;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #session-user-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #header-session-controls button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #header-session-controls .arqan-session-exit-full { display: none; }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-compact-session-exit { display: inline; }
+  body:has(#pharmacist-portal-view:not(.hidden)) #arqan-header-actions button:focus-visible {
+    outline: 2px solid #805914;
+    outline-offset: 2px;
+  }
+  body:has(#pharmacist-portal-view:not(.hidden)) #pharm-cart-sidebar {
+    scroll-margin-block-start: 10rem;
+  }
 }
 </style>
 </body>
