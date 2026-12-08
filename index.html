@@ -400,11 +400,11 @@ window.arkanFirebaseReady=(function(){
                     <!-- Tabs: Register vs Login -->
                     <div class="px-6 pt-4">
                         <div class="grid grid-cols-2 gap-2 bg-arkan-cream p-1.5 rounded-2xl border border-arkan-sand">
-                            <button type="button" id="pharm-tab-register-btn" onclick="switchPharmAuthTab('register')"
+                            <button type="button" id="pharm-tab-register-btn" aria-pressed="true" aria-controls="pharm-register-form" onclick="switchPharmAuthTab('register')"
                                 class="py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-arkan-dark text-white shadow transition-all cursor-pointer">
                                 إنشاء حساب صيدلي جديد
                             </button>
-                            <button type="button" id="pharm-tab-login-btn" onclick="switchPharmAuthTab('login')"
+                            <button type="button" id="pharm-tab-login-btn" aria-pressed="false" aria-controls="pharm-login-form" onclick="switchPharmAuthTab('login')"
                                 class="py-2.5 rounded-xl text-xs sm:text-sm font-bold text-arkan-dark hover:bg-white/60 transition-all cursor-pointer">
                                 تسجيل دخول صيدلية مسجلة
                             </button>
@@ -1036,7 +1036,7 @@ window.arkanFirebaseReady=(function(){
                         <p>جرّب اسم أقصر للصنف أو امسح البحث والفلاتر.</p>
                         <button type="button" onclick="resetPharmFilters()">مسح الفلاتر وعرض كل الأصناف</button>
                     </div>
-                    <div id="pharm-pagination-bar" class="bg-arkan-cream/60 border-t border-arkan-sand px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs no-print"></div>
+                    <div id="pharm-pagination-bar" role="group" aria-label="التنقل بين صفحات نتائج الأصناف" class="bg-arkan-cream/60 border-t border-arkan-sand px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs no-print"></div>
                 </div>
             </div>
 
@@ -8983,6 +8983,9 @@ function isMinimumOrderExempt(user) {
             const logForm = document.getElementById('pharm-login-form');
             const regBtn = document.getElementById('pharm-tab-register-btn');
             const logBtn = document.getElementById('pharm-tab-login-btn');
+
+            regBtn.setAttribute('aria-pressed', String(tab === 'register'));
+            logBtn.setAttribute('aria-pressed', String(tab !== 'register'));
 
             if (tab === 'register') {
                 regForm.classList.remove('hidden');
@@ -21642,18 +21645,24 @@ function isMinimumOrderExempt(user) {
                     عرض <strong class="num-en text-arkan-dark">${startIdx + 1}</strong> - <strong class="num-en text-arkan-dark">${Math.min(startIdx + ITEMS_PER_PAGE, filtered.length)}</strong> من <strong class="num-en text-arkan-dark">${filtered.length}</strong> صنف
                 </span>
                 <div class="flex items-center gap-1.5">
-                    <button type="button" onclick="changePharmPage(-1)" ${pharmCurrentPage <= 1 ? 'disabled' : ''}
+                    <button type="button" data-pharm-page-step="-1" onclick="changePharmPage(-1, this)" ${pharmCurrentPage <= 1 ? 'disabled' : ''}
                         class="px-3 py-1.5 rounded-lg font-extrabold bg-white border border-arkan-sand text-arkan-dark disabled:opacity-40 cursor-pointer">السابق</button>
                     <span class="px-3 py-1.5 font-black text-arkan-dark">صفحة <span class="num-en">${pharmCurrentPage}</span> من <span class="num-en">${totalPages}</span></span>
-                    <button type="button" onclick="changePharmPage(1)" ${pharmCurrentPage >= totalPages ? 'disabled' : ''}
+                    <button type="button" data-pharm-page-step="1" onclick="changePharmPage(1, this)" ${pharmCurrentPage >= totalPages ? 'disabled' : ''}
                         class="px-3 py-1.5 rounded-lg font-extrabold bg-white border border-arkan-sand text-arkan-dark disabled:opacity-40 cursor-pointer">التالي</button>
                 </div>
             `;
         }
 
-        function changePharmPage(delta) {
+        function changePharmPage(delta, button) {
+            const restoreFocus = button && document.activeElement === button;
             pharmCurrentPage = Math.max(1, pharmCurrentPage + delta);
             renderPharmacistCatalog();
+            if (restoreFocus) {
+                const paginationBar = document.getElementById('pharm-pagination-bar');
+                const sameDirection = paginationBar.querySelector(`[data-pharm-page-step="${delta}"]:enabled`);
+                (sameDirection || paginationBar.querySelector('button:enabled'))?.focus({preventScroll:true});
+            }
         }
 
         function changePharmCartQty(id, delta) {
@@ -23051,7 +23060,14 @@ new MutationObserver(function(){if(gateway.classList.contains('hidden')){admin.h
 document.getElementById('arqan-contact-open').addEventListener('click',function(){if(!contact.open)contact.showModal();});
 document.getElementById('arqan-contact-close').addEventListener('click',function(){contact.close();});
 contact.addEventListener('click',function(e){if(e.target===contact)contact.close();});
-document.querySelectorAll('[data-arqan-auth]').forEach(function(btn){btn.addEventListener('click',function(){if(typeof window.switchPharmAuthTab==='function')window.switchPharmAuthTab(btn.dataset.arqanAuth);document.getElementById('arqan-public-auth').scrollIntoView({behavior:'smooth',block:'start'});});});
+document.querySelectorAll('[data-arqan-auth]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const tab = btn.dataset.arqanAuth;
+    if(typeof window.switchPharmAuthTab==='function') window.switchPharmAuthTab(tab);
+    document.getElementById(tab === 'register' ? 'pharm-tab-register-btn' : 'pharm-tab-login-btn').focus({preventScroll:true});
+    document.getElementById('arqan-public-auth').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
 })();
 </script>
 <style id="arqan-premium-tools-v2">
@@ -23160,7 +23176,8 @@ body>header button:not(#mobile-cart-trigger){border-radius:14px;min-height:42px;
 #pharm-catalog-tbody td:nth-child(4) .num-en{color:#245842;font-size:14px;font-weight:900}
 #pharm-catalog-tbody td:nth-child(3) .num-en{background:#e1f0e6;border-color:#afe4cd;color:#24674a}
 #pharm-pagination-bar{background:#ebf5ee;border-color:var(--ap-line);padding:12px 16px}
-#pharm-pagination-bar button{border-radius:10px;min-height:36px}
+#pharm-pagination-bar button{border-radius:10px;min-height:44px}
+#pharm-pagination-bar button:disabled{cursor:default}
 #pharm-cart-sidebar>.bg-white{box-shadow:0 15px 40px #1950381a}
 #pharm-cart-sidebar>.bg-white>div:first-child{background:var(--ap-deep);padding:17px 19px}
 #pharm-cart-sidebar>.bg-white>div:nth-child(2){background:#ebf5ee}
