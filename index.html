@@ -1093,7 +1093,7 @@ window.arkanFirebaseReady=(function(){
                     </div>
 
                     <!-- Cart Items -->
-                    <div id="pharm-cart-items" class="p-4 max-h-[320px] overflow-y-auto divide-y divide-arkan-sand/40">
+                    <div id="pharm-cart-items" tabindex="-1" role="group" aria-label="أصناف سلة الطلبية" class="p-4 max-h-[320px] overflow-y-auto divide-y divide-arkan-sand/40">
                         <div class="py-8 text-center text-xs text-arkan-bronze font-semibold">
                             السلة فارغة حالياً. اختر الأصناف من القائمة لإضافتها للأوردر.
                         </div>
@@ -21711,13 +21711,19 @@ function isMinimumOrderExempt(user) {
             }
         }
 
-        function changePharmCartQty(id, delta) {
+        function changePharmCartQty(id, delta, cartControl = null) {
+            const restoreFocus = cartControl && document.activeElement === cartControl;
             const next = Math.min(9999, Math.max(0, (cart[id] || 0) + delta));
             if (next === 0) delete cart[id];
             else cart[id] = next;
             persistState(KEYS.CART, cart);
             renderPharmacistCatalog();
             renderPharmacistCart();
+            if (restoreFocus) {
+                const panel = document.getElementById('pharm-cart-items');
+                const sameControl = panel.querySelector(`[data-cart-qty-id="${id}"][data-cart-qty-step="${delta}"]`);
+                (sameControl || panel).focus({preventScroll:true});
+            }
         }
 
         function setPharmCartQty(id, val) {
@@ -21819,9 +21825,9 @@ function isMinimumOrderExempt(user) {
                     '<p class="mt-1 text-[10px] leading-relaxed text-slate-600"><strong>الاستخدام:</strong> ' + getProductUseInfo(prod) + '</p>' +
                     '<p class="mt-1 text-[11px] text-arkan-bronze">' + qty + ' × ' + fmtMoney(pharmPrice) + ' <span class="text-arkan-primary font-extrabold">(خصم ' + fmtPercent(clientDisc) + ')</span></p></div>' +
                     '<div class="arqan-cart-row-controls flex flex-wrap items-center justify-between gap-2"><div class="arqan-cart-quantity inline-flex items-center bg-white border border-arkan-sand rounded-xl overflow-hidden">' +
-                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -1)" aria-label="تقليل كمية الصنف" class="w-8 h-8 bg-arkan-cream text-arkan-dark font-black">−</button>' +
+                    '<button type="button" data-cart-qty-id="' + prod.id + '" data-cart-qty-step="-1" onclick="changePharmCartQty(' + prod.id + ', -1, this)" aria-label="تقليل كمية الصنف" class="w-8 h-8 bg-arkan-cream text-arkan-dark font-black">−</button>' +
                     '<input type="number" min="0" max="9999" step="1" value="' + qty + '" onchange="setPharmCartQty(' + prod.id + ', this.value)" aria-label="كمية الصنف" class="num-en w-14 h-8 text-center font-black text-arkan-dark focus:outline-none">' +
-                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', 1)" aria-label="زيادة كمية الصنف" class="w-8 h-8 bg-arkan-dark text-white font-black">+</button></div>' +
+                    '<button type="button" data-cart-qty-id="' + prod.id + '" data-cart-qty-step="1" onclick="changePharmCartQty(' + prod.id + ', 1, this)" aria-label="زيادة كمية الصنف" class="w-8 h-8 bg-arkan-dark text-white font-black">+</button></div>' +
                     '<div class="flex items-center gap-2"><span class="num-en font-black text-arkan-dark">' + fmtMoney(lineTotal) + '</span>' +
                     '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -' + qty + ')" aria-label="حذف الصنف من السلة" class="arqan-cart-remove text-emerald-700 hover:bg-emerald-50 px-1.5 py-0.5 rounded font-black cursor-pointer" title="حذف الصنف">✕</button></div></div></div>';
             }).join('');
