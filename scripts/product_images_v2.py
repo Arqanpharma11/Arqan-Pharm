@@ -507,20 +507,28 @@ def encode_webp(img):
     return data
 
 
-def ocr_check(img, names, strict=False):
-    """True = الاسم ظاهر على العلبة، False = في نص بس الاسم مش موجود، None = مش متأكد."""
+def read_pack_text(img):
+    """Read one package once, with the same bilingual OCR fallback."""
     if pytesseract is None:
         return None
+    for lang in ("ara+eng", "eng"):
+        try:
+            return pytesseract.image_to_string(to_rgb(img), lang=lang)
+        except Exception:
+            continue
+    return None
+
+
+_OCR_NOT_READ = object()
+
+
+def ocr_check(img, names, strict=False, *, text=_OCR_NOT_READ):
+    """True = الاسم ظاهر على العلبة، False = في نص بس الاسم مش موجود، None = مش متأكد."""
     anchors = [t[0] for t in (ordered_tokens(n) for n in names) if t]
     if not anchors:
         return None
-    text = None
-    for lang in ("ara+eng", "eng"):
-        try:
-            text = pytesseract.image_to_string(to_rgb(img), lang=lang)
-            break
-        except Exception:
-            continue
+    if text is _OCR_NOT_READ:
+        text = read_pack_text(img)
     if text is None:
         return None
     words = [w for w in re.findall(r"[^\W\d_]+", norm(text)) if len(w) >= 3]
@@ -703,7 +711,10 @@ def _process_row(row, a, rl, use_ocr):
     ok, support = cscore(best)[0], cscore(best)[1]
     others = [c for c in clusters if c is not best and cscore(c)[0]]
     conflict = bool(others) and max(cscore(c)[1] for c in others) >= support
-    ocr = ocr_check(rep["img"], names) if use_ocr else None
+    # The permissive and strict decisions read the same representative image.
+    # Reuse the transcription; a failed OCR read can still be retried below.
+    text = read_pack_text(rep["img"]) if use_ocr else None
+    ocr = ocr_check(rep["img"], names, text=text) if use_ocr else None
 
     if not ok:
         status, reason = "review", "title_unconfirmed"
@@ -715,7 +726,8 @@ def _process_row(row, a, rl, use_ocr):
         status, reason = "auto", "barcode"
     elif support >= MIN_SUPPORT:
         status, reason = "auto", f"multi_source_{support}"
-    elif use_ocr and ocr_check(rep["img"], names, strict=True) is True:
+    elif use_ocr and ocr_check(rep["img"], names, strict=True,
+                               text=text if text is not None else _OCR_NOT_READ) is True:
         status, reason = "auto", "ocr"
     elif any(m["trusted"] for m in best):
         status, reason = "review", "trusted_domain_needs_visual_support"
