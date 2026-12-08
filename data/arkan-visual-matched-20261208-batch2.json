@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "scope": "Visually matched photo for a previously unmapped active catalog product. Existing images untouched.",
+  "photoRights": "Manufacturer/retailer attribution recorded; reuse permission has not been independently verified.",
+  "items": [
+    {
+      "id": "95",
+      "catalogName": "اتﻼكيدز نقط15 مل",
+      "product": "Atla-Kids Oral Drops 15 mL",
+      "source": "Abdin Pharmacies; corroborated by Atlas Pharma",
+      "assetPath": "assets/product-images/95.webp",
+      "sourcePage": "https://abdinpharmacies.com/en/shop/117337-atla-kids-oral-drops-15-ml-1-box-46766",
+      "sourceImage": "https://abdinpharmacies.com/web/image/product.template/46766/image_1024?unique=165538e",
+      "sourceImageSha256": "e767a1dab5f7e4ca624f01bc5e7dd6d5c41e493d412880f13bf4c5af5e05e87f",
+      "sha256": "d3ca89e55cfdc63f7da7d27fe67d21cf76507c9ec7a63a3c74cc61182eba7249",
+      "bytes": 21414,
+      "proof": "Box shows أتلا-كيدز, oral drops and 15 mL; manufacturer confirms the same form and volume.",
+      "corroboration": "https://atlaspharma.org/product/atlakids/"
+    }
+  ]
+}
