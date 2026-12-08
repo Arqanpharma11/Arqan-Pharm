@@ -74,3 +74,28 @@ with patch.object(m, "download", return_value=object()) as download, \
     assert m.indexed_pack({"name":name,"candidates":[merchant]},name,names,"") is None
 assert m.forms_of("بانادول 500مجم 20قرص") == {"tablet"}
 print("PASS: merchant count handling, conflicting quantities and attached dosage form")
+
+# A single-source package must still pass strict OCR, but we shouldn't run
+# Tesseract twice on the same representative package to get that decision.
+from types import SimpleNamespace
+from PIL import Image
+
+sku = "بانادول 500مجم 20قرص"
+sample = {"code": "test", "name": sku, "name_en": "Panadol 500mg 20 tablets"}
+config = SimpleNamespace(code_col="code", name_col="name", en_col="name_en",
+                         barcode_col="", brand_col="", image_url_col="", dict_idx=None)
+listing = {"image": candidate["imageUrl"], "url": candidate["productPage"],
+           "title": "Panadol 500mg 20 tablets", "width": 400, "height": 400}
+pack = Image.new("RGB", (400, 400), "white")
+for text, expected in [
+    ("Panadol 500 mg 20 tablets", ("auto", "ocr")),
+    ("Panadol 500 mg 10 tablets", ("review", "single_source")),
+]:
+    with patch.object(m, "search", return_value=[listing]), \
+         patch.object(m, "download", return_value=pack), \
+         patch.object(m, "quality_ok", return_value=True), \
+         patch.object(m, "read_pack_text", return_value=text) as ocr:
+        result = m.process_row(sample, config, None, True)
+        assert (result["status"], result["reason"]) == expected, result["reason"]
+        assert ocr.call_count == 1
+print("PASS: one transcription per representative, with strict counts unchanged")
