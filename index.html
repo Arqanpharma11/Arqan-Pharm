@@ -793,7 +793,7 @@ window.arkanFirebaseReady=(function(){
                         <tbody id="adm-products-tbody" class="divide-y divide-arkan-sand/50 text-xs"></tbody>
                     </table>
                 </div>
-                <div id="adm-pagination-bar" class="bg-arkan-cream/60 border-t border-arkan-sand px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs"></div>
+                <div id="adm-pagination-bar" role="group" aria-label="التنقل بين صفحات الكتالوج" class="bg-arkan-cream/60 border-t border-arkan-sand px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs"></div>
             </div>
         </div>
 
@@ -23511,6 +23511,22 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
     scroll-margin-block-start: 10rem;
   }
 }
+</style>
+<style id="arqan-admin-catalog-pagination">
+  #admin-portal-view #adm-pagination-bar > div {
+    flex-wrap: wrap; justify-content: center; max-width: 100%; gap: 6px;
+  }
+  #admin-portal-view #adm-pagination-bar button {
+    min-height: 44px; min-width: 56px; font-size: 13px;
+  }
+  #admin-portal-view #adm-pagination-bar button:focus-visible {
+    outline: 2px solid #23583f; outline-offset: 2px;
+  }
+  #admin-portal-view #adm-pagination-bar button:disabled { cursor: default; }
+  @media(max-width: 520px) {
+    #admin-portal-view #adm-pagination-bar { justify-content: center; text-align: center; }
+    #admin-portal-view #adm-pagination-bar > div { width: 100%; }
+  }
 </style>
 <style id="arqan-admin-catalog-search">
 @media screen {
