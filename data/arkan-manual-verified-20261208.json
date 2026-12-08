@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "scope": "New visually checked photos for previously unlinked active catalog items",
+  "photoRights": "Source attribution retained; reuse permission has not been independently verified.",
+  "items": [
+    {
+      "id": "374",
+      "product": "Alfaclindamycin 300 mg/2 ml; 5 ampoules",
+      "sourcePage": "https://www.dawaagate.com/medicine/alfaclindamycin-300mg2ml-5-amp-ivim-inj",
+      "catalogName": "الفاكليندامايسين300مج امبول س ج",
+      "sourceImage": "https://cdn.dawaagate.com/thumbs/320/images/medicines/alfaclindamycin-300mg2ml-5-amp-ivim-inj-16585-ae03db.webp",
+      "assetPath": "assets/product-images/374.webp",
+      "sha256": "c5f45c81764102fb598c6a4cae0006054884ba9aeb8d5c5f47c3514d9da79654"
+    },
+    {
+      "id": "451",
+      "product": "Empacyrl Trio 25/5/1000 mg; 30 extended-release tablets",
+      "sourcePage": "https://www.dawaagate.com/medicine/empacyrl-trio-2551000mg-30-extend-release-tabs",
+      "catalogName": "امباكريل تريو25\\5\\1000 م 30 قرص",
+      "sourceImage": "https://cdn.dawaagate.com/thumbs/320/images/medicines/empacyrl-trio-2551000mg-30-extend-release-tabs-27018-b447de.webp",
+      "assetPath": "assets/product-images/451.webp",
+      "sha256": "e7be29ed919ae0b589fa32e665435a023a51e2ae477d8a529768d8ab9f1e27ec"
+    }
+  ]
+}

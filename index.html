@@ -20991,10 +20991,11 @@ function isMinimumOrderExempt(user) {
             const p = products.find(x => x.id === id);
             if (!p) return;
             const official = PROD_IMG_VERIFIED[id] === true && !!PROD_IMAGES[id];
-            const auto = !official ? ARKAN_AUTO_PUBLISHED_PACKS[String(id)] : null;
-            const candidate = !official && !auto ? ARKAN_QUICK_PACKS[String(id)] : null;
+            const manualPack = !official ? getArkanManualVerifiedPack(p) : null;
+            const auto = !official && !manualPack ? ARKAN_AUTO_PUBLISHED_PACKS[String(id)] : null;
+            const candidate = !official && !manualPack && !auto ? ARKAN_QUICK_PACKS[String(id)] : null;
             const guide = ARKAN_OWNER_GUIDE_IMAGES[id];
-            const src = guide || (official ? PROD_IMAGES[id] : (auto ? auto.url : (candidate ? candidate[0] : null)));
+            const src = guide || (official ? PROD_IMAGES[id] : (manualPack?.src || (auto ? auto.url : (candidate ? candidate[0] : null))));
             _liveCurrent = { id, shown: official ? src : null };
             document.getElementById('pimg-name-ar').textContent = p.name;
             document.getElementById('pimg-name-en').textContent = getEn(p);
@@ -21014,6 +21015,7 @@ function isMinimumOrderExempt(user) {
                 showMainImage(src, null);
                 st.textContent = guide ? "صورة من دليل إدارة المخزن" : official
                     ? 'صورة عبوة مسجلة' + (PROD_IMG_SRC[id] ? ' — ' + PROD_IMG_SRC[id] : '')
+                    : manualPack ? 'صورة عبوة مطابقة بصريًا — ' + manualPack.source
                     : auto ? 'صورة مرشحة معروضة من ' + (auto.source || 'مصدر خارجي') + ' — مطابقة بيانات أولية، وليست توثيقًا بصريًا للعبوة'
                     : 'صورة مرشحة غير معتمدة من ' + (candidate?.[2] || 'مصدر خارجي') + ' — راجع الاسم والتركيز والعبوة';
                 if (!guide && auto && /^https:\/\//.test(auto.sourcePage || '')) {
@@ -21291,9 +21293,20 @@ function isMinimumOrderExempt(user) {
         "cat": "أدوية"
     }
 ];
+        // Visually matched static packs: available on new and returning devices without cloud writes.
+        const ARKAN_MANUAL_VERIFIED_PACKS = {
+            '374': { name: 'الفاكليندامايسين300مج امبول س ج', src: 'assets/product-images/374.webp', source: 'Dawaagate — Alfaclindamycin 300 mg/2 ml; 5 ampoules' },
+            '451': { name: 'امباكريل تريو25\\5\\1000 م 30 قرص', src: 'assets/product-images/451.webp', source: 'Dawaagate — Empacyrl Trio 25/5/1000 mg; 30 extended-release tablets' }
+        };
+        function getArkanManualVerifiedPack(item) {
+            const pack = ARKAN_MANUAL_VERIFIED_PACKS[String(item.id)];
+            return pack?.name === item.name ? pack : null;
+        }
         function getArkanCatalogImage(item) {
             if (ARKAN_OWNER_GUIDE_IMAGES[item.id]) return ARKAN_OWNER_GUIDE_IMAGES[item.id];
             if (PROD_IMG_VERIFIED[item.id] === true && PROD_IMAGES[item.id]) return PROD_IMAGES[item.id];
+            const manualPack = getArkanManualVerifiedPack(item);
+            if (manualPack) return manualPack.src;
             const url = ARKAN_AUTO_PUBLISHED_PACKS[String(item.id)]?.url ||
                 ARKAN_QUICK_PACKS[String(item.id)]?.[0] || ARKAN_MISSING_PHOTO;
             const prefix = 'https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/';
@@ -21314,6 +21327,7 @@ function isMinimumOrderExempt(user) {
         function arkanImageStatus(item) {
             if (ARKAN_OWNER_GUIDE_IMAGES[item.id]) return "صورة من دليل إدارة المخزن";
             if (PROD_IMG_VERIFIED[item.id] === true && PROD_IMAGES[item.id]) return 'صورة عبوة مسجلة';
+            if (getArkanManualVerifiedPack(item)) return 'صورة عبوة مطابقة بصريًا';
             if (ARKAN_AUTO_PUBLISHED_PACKS[String(item.id)]) return 'صورة مرشحة غير معتمدة — تحتاج تحققًا بصريًا';
             if (ARKAN_QUICK_PACKS[String(item.id)]) return 'صورة مرشحة غير معتمدة — اضغط لمراجعتها';
             return 'لا توجد صورة حقيقية — اضغط للبحث';
