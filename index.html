@@ -641,21 +641,21 @@ window.arkanFirebaseReady=(function(){
                 </div>
                 <p class="text-xs text-arkan-cream/80 mt-0.5">تعديل كامل للأصناف، نسب الخصم الصامتة، سجل الصيادلة، وتقارير الأرباح (مربوط سحابياً لحظياً)</p>
             </div>
-            <div class="flex flex-wrap items-center gap-2">
-                <button onclick="switchAdminSection('products')" id="adm-nav-products"
+            <nav id="arqan-admin-sections" class="flex flex-wrap items-center gap-2" aria-label="التنقل داخل لوحة الإدارة">
+                <button type="button" onclick="switchAdminSection('products')" id="adm-nav-products" aria-controls="adm-sec-products"
                     class="adm-nav-btn bg-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-black cursor-pointer">
                     إدارة الأصناف والأسعار (<span id="adm-total-items-badge" class="num-en">0</span>)
                 </button>
-                <button onclick="switchAdminSection('margins')" id="adm-nav-margins"
+                <button type="button" onclick="switchAdminSection('margins')" id="adm-nav-margins" aria-controls="adm-sec-margins"
                     class="adm-nav-btn bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">
                     إعدادات الخصم الصامت والأمان
                 </button>
                 <a href="./notifications/admin.html" target="_blank" rel="noopener" class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-xl text-xs font-bold">🔔 إدارة الإشعارات</a>
-                <button onclick="switchAdminSection('crm')" id="adm-nav-crm"
+                <button type="button" onclick="switchAdminSection('crm')" id="adm-nav-crm" aria-controls="adm-sec-crm"
                     class="adm-nav-btn bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">
                     الصيادلة والأوردرات (<span id="adm-orders-badge" class="num-en">0</span>)
                 </button>
-            </div>
+            </nav>
         </div>
 
         <!-- ADMIN SECTION 1: FULL PRODUCTS CRUD -->
@@ -21059,15 +21059,16 @@ function isMinimumOrderExempt(user) {
                     : manualPack ? 'صورة عبوة مطابقة بصريًا — ' + manualPack.source
                     : auto ? 'صورة مرشحة معروضة من ' + (auto.source || 'مصدر خارجي') + ' — مطابقة بيانات أولية، وليست توثيقًا بصريًا للعبوة'
                     : 'صورة مرشحة غير معتمدة من ' + (candidate?.[2] || 'مصدر خارجي') + ' — راجع الاسم والتركيز والعبوة';
-                if (!guide && auto && /^https:\/\//.test(auto.sourcePage || '')) {
+                const attributedPack = manualPack?.license ? manualPack : auto;
+                if (!guide && attributedPack && /^https:\/\//.test(attributedPack.sourcePage || '')) {
                     const sourceLink = document.createElement('a');
-                    sourceLink.href = auto.sourcePage;
+                    sourceLink.href = attributedPack.sourcePage;
                     sourceLink.target = '_blank';
                     sourceLink.rel = 'noopener noreferrer';
                     sourceLink.className = 'inline-block underline ms-2';
-                    sourceLink.textContent = 'مصدر الصورة: ' + (auto.source || 'صفحة المنتج');
+                    sourceLink.textContent = 'مصدر الصورة: ' + (attributedPack.source || 'صفحة المنتج');
                     st.appendChild(sourceLink);
-                    if (String(auto.license || '').includes('CC BY-SA 3.0')) {
+                    if (String(attributedPack.license || '').includes('CC BY-SA 3.0')) {
                         const licenseLink = document.createElement('a');
                         licenseLink.href = 'https://creativecommons.org/licenses/by-sa/3.0/';
                         licenseLink.target = '_blank';
@@ -21336,6 +21337,7 @@ function isMinimumOrderExempt(user) {
 ];
         // Visually matched static packs: available on new and returning devices without cloud writes.
         const ARKAN_MANUAL_VERIFIED_PACKS = {
+            "3213": {"name": "كليكسان40 مل", "src": "assets/product-images/3213.webp", "source": "Open Food Facts contributors", "sourcePage": "https://world.openfoodfacts.org/product/3582910080367", "license": "CC BY-SA 3.0"},
             "484": { name: "امينوماش شرااب", src: "assets/product-images/484.webp", source: "Mash Premiere — Immuno-Mash Kids Multivitamin Syrup 100 mL" },
             "560": { name: "انفﻼمكسير نقط", src: "assets/product-images/560.webp", source: "Elixir Pharma George Group — InflamXir oral drops 30 mL" },
             "95": { name: "اتﻼكيدز نقط15 مل", src: "assets/product-images/95.webp", source: "Abdin Pharmacies; corroborated by Atlas Pharma — Atla-Kids Oral Drops 15 mL", sourcePage: "https://abdinpharmacies.com/en/shop/117337-atla-kids-oral-drops-15-ml-1-box-46766" },
@@ -23576,6 +23578,51 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   #arqan-admin-catalog-tools .arqan-admin-catalog-find {
     grid-template-columns: minmax(0, 1fr);
     gap: 8px;
+  }
+}
+</style>
+<style id="arqan-admin-navigation-layout">
+@media screen {
+  #admin-portal-view #arqan-admin-sections > :is(button, a) {
+    min-height: 44px;
+    padding: 7px 11px;
+    border: 1px solid #7fae98;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: center;
+    text-wrap: balance;
+  }
+  #admin-portal-view #arqan-admin-sections > a {
+    display: grid;
+    place-items: center;
+  }
+  #admin-portal-view #arqan-admin-sections > :is(.adm-nav-btn:not(.bg-arkan-sand), a) {
+    color: #fff;
+    background: #285642;
+  }
+  #admin-portal-view #arqan-admin-sections > .adm-nav-btn.bg-arkan-sand {
+    color: #123b2d;
+    background: #f1d88f;
+    border-color: #f1d88f;
+  }
+  #admin-portal-view #arqan-admin-sections > :is(button, a):focus-visible {
+    outline: 2px solid #ffe7a9;
+    outline-offset: 2px;
+  }
+}
+@media screen and (max-width: 640px) {
+  #admin-portal-view #arqan-admin-sections {
+    display: grid;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  #admin-portal-view #arqan-admin-sections > :is(button, a) {
+    min-width: 0;
+    padding-inline: 6px;
   }
 }
 </style>

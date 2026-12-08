@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "3213",
+      "catalogName": "كليكسان40 مل",
+      "product": "Clexane 4000 IU (40 mg)/0.4 mL, 2 prefilled syringes",
+      "barcode": "3582910080367",
+      "assetPath": "assets/product-images/3213.webp",
+      "bytes": 82078,
+      "sha256": "867a220f7b50ce54dba823f880b81c8858311999a0ba1887b950b9e04ec1d970",
+      "source": "Open Food Facts contributors",
+      "sourcePage": "https://world.openfoodfacts.org/product/3582910080367",
+      "sourceImage": "https://images.openfoodfacts.org/images/products/358/291/008/0367/front_en.3.400.jpg",
+      "sourceImageSha256": "60487741b5c2532e3585d10d0b0d0aacdb0cbe5373e01ecdb044476b1983cd52",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "Lossless encoding to WebP; original image geometry and pixels preserved.",
+      "verification": "Name, strength and two prefilled syringes readable on multilingual Sanofi pack. Product record tagged Iraq; Egyptian pharmacy independently lists the same package barcode.",
+      "egyptianCorroboration": "https://dawaeg.com/store/products/barcode-3582910080367"
+    }
+  ]
+}
