@@ -992,17 +992,17 @@ window.arkanFirebaseReady=(function(){
                 <!-- Pharmacist Catalog Table -->
                 <div class="bg-white border border-arkan-sand rounded-2xl shadow-sm overflow-hidden">
                     <div class="overflow-x-auto">
-                        <table class="w-full text-right border-collapse">
-                            <thead>
-                                <tr class="bg-arkan-dark text-arkan-cream text-xs font-extrabold">
-                                    <th class="py-3.5 px-4">اسم الصنف</th>
-                                    <th class="py-3.5 px-3 text-center">سعر الجمهور</th>
-                                    <th class="py-3.5 px-3 text-center">خصم الصيدلية</th>
-                                    <th class="py-3.5 px-3 text-center">سعر الصيدلي</th>
-                                    <th class="py-3.5 px-4 text-center no-print">الكمية</th>
+                        <table id="arqan-pharm-products" role="table" aria-label="كتالوج الصيدلية" class="w-full text-right border-collapse">
+                            <thead role="rowgroup">
+                                <tr role="row" class="bg-arkan-dark text-arkan-cream text-xs font-extrabold">
+                                    <th id="arqan-prod-col-1" scope="col" role="columnheader" class="py-3.5 px-4">اسم الصنف</th>
+                                    <th id="arqan-prod-col-2" scope="col" role="columnheader" class="py-3.5 px-3 text-center">سعر الجمهور</th>
+                                    <th id="arqan-prod-col-3" scope="col" role="columnheader" class="py-3.5 px-3 text-center">خصم الصيدلية</th>
+                                    <th id="arqan-prod-col-4" scope="col" role="columnheader" class="py-3.5 px-3 text-center">سعر الصيدلي</th>
+                                    <th id="arqan-prod-col-5" scope="col" role="columnheader" class="py-3.5 px-4 text-center no-print">الكمية</th>
                                 </tr>
                             </thead>
-                            <tbody id="pharm-catalog-tbody" class="divide-y divide-arkan-sand/50 text-xs sm:text-sm"></tbody>
+                            <tbody id="pharm-catalog-tbody" role="rowgroup" class="divide-y divide-arkan-sand/50 text-xs sm:text-sm"></tbody>
                         </table>
                     </div>
                     <div id="pharm-empty-state" class="hidden py-12 text-center">
@@ -21310,6 +21310,8 @@ function isMinimumOrderExempt(user) {
 ];
         // Visually matched static packs: available on new and returning devices without cloud writes.
         const ARKAN_MANUAL_VERIFIED_PACKS = {
+            "484": { name: "امينوماش شرااب", src: "assets/product-images/484.webp", source: "Mash Premiere — Immuno-Mash Kids Multivitamin Syrup 100 mL" },
+            "560": { name: "انفﻼمكسير نقط", src: "assets/product-images/560.webp", source: "Elixir Pharma George Group — InflamXir oral drops 30 mL" },
             "95": { name: "اتﻼكيدز نقط15 مل", src: "assets/product-images/95.webp", source: "Abdin Pharmacies; corroborated by Atlas Pharma — Atla-Kids Oral Drops 15 mL", sourcePage: "https://abdinpharmacies.com/en/shop/117337-atla-kids-oral-drops-15-ml-1-box-46766" },
             '374': { name: 'الفاكليندامايسين300مج امبول س ج', src: 'assets/product-images/374.webp', source: 'Dawaagate — Alfaclindamycin 300 mg/2 ml; 5 ampoules' },
             '451': { name: 'امباكريل تريو25\\5\\1000 م 30 قرص', src: 'assets/product-images/451.webp', source: 'Dawaagate — Empacyrl Trio 25/5/1000 mg; 30 extended-release tablets' }
@@ -21502,7 +21504,7 @@ function isMinimumOrderExempt(user) {
             const nextCatalogMarkup = pageItems.map((item, imageIndex) => {
                 if (item.row && ARKAN_GUIDE_ONLY.includes(item)) {
                     const url = 'assets/pack-guide/' + String(item.row).padStart(2, '0') + '.webp';
-                    return `<tr><td colspan="6" class="py-3 px-4"><a href="${url}" target="_blank" rel="noopener" class="flex items-center gap-3"><img src="${url}" alt="${_escapeDrugCatalogText(item.name)}" loading="lazy" class="w-14 h-14 object-contain"><span><strong>${_escapeDrugCatalogText(item.name)}</strong> <bdi>${_escapeDrugCatalogText(item.en)}</bdi><small class="block">من دليل المخزن · للعرض فقط</small></span></a></td></tr>`;
+                    return `<tr role="row"><td role="cell" colspan="5" class="py-3 px-4"><a href="${url}" target="_blank" rel="noopener" class="flex items-center gap-3"><img src="${url}" alt="${_escapeDrugCatalogText(item.name)}" loading="lazy" class="w-14 h-14 object-contain"><span><strong>${_escapeDrugCatalogText(item.name)}</strong> <bdi>${_escapeDrugCatalogText(item.en)}</bdi><small class="block">من دليل المخزن · للعرض فقط</small></span></a></td></tr>`;
                 }
 
                 const netClientDisc = calcClientDiscount(item.disc, pharmPaymentMode);
@@ -21524,8 +21526,8 @@ function isMinimumOrderExempt(user) {
                     : '';
 
                 return `
-                    <tr class="hover:bg-arkan-light transition-colors ${qty > 0 ? 'bg-arkan-cream/70' : ''}">
-                        <td class="py-3 px-4">
+                    <tr role="row" class="arqan-catalog-item hover:bg-arkan-light transition-colors ${qty > 0 ? 'bg-arkan-cream/70' : ''}">
+                        <td role="cell" headers="arqan-prod-col-1" class="py-3 px-4">
                             <div class="flex items-start gap-2.5">
                                 <button type="button" onclick="openProductImage(${item.id})"
                                     class="relative shrink-0 w-14 h-14 rounded-xl border border-arkan-sand bg-white overflow-hidden flex items-center justify-center hover:border-emerald-600 hover:shadow-sm transition"
@@ -21549,18 +21551,21 @@ function isMinimumOrderExempt(user) {
                                 </div>
                             </div>
                         </td>
-                        <td class="py-3 px-3 text-center">
+                        <td role="cell" headers="arqan-prod-col-2" class="py-3 px-3 text-center">
+                            <span class="arqan-catalog-mobile-label" aria-hidden="true">سعر الجمهور</span>
                             <span class="num-en font-bold text-arkan-bronze">${fmtMoney(item.price)}</span>
                         </td>
-                        <td class="py-3 px-3 text-center">
+                        <td role="cell" headers="arqan-prod-col-3" class="py-3 px-3 text-center">
+                            <span class="arqan-catalog-mobile-label" aria-hidden="true">خصم الصيدلية</span>
                             <span class="num-en inline-block bg-arkan-cream text-arkan-dark border border-arkan-sand font-black text-xs px-2.5 py-0.5 rounded-lg">
                                 ${fmtPercent(netClientDisc)}
                             </span>
                         </td>
-                        <td class="py-3 px-3 text-center">
+                        <td role="cell" headers="arqan-prod-col-4" class="py-3 px-3 text-center">
+                            <span class="arqan-catalog-mobile-label" aria-hidden="true">سعر الصيدلي</span>
                             <span class="num-en font-black text-arkan-primary">${fmtMoney(pharmUnitPrice)}</span>
                         </td>
-                        <td class="py-3 px-4 text-center no-print">
+                        <td role="cell" headers="arqan-prod-col-5" class="py-3 px-4 text-center no-print">
                             ${qty === 0 ? `
                                 <div class="flex flex-col sm:flex-row items-center justify-center gap-1.5"><input id="pharm-add-qty-${item.id}" type="number" min="1" max="9999" step="1" value="1" inputmode="numeric" aria-label="كمية ${item.name}" class="num-en w-16 text-center bg-white border border-arkan-sand rounded-lg px-2 py-2 text-xs font-black text-arkan-dark focus:outline-none focus:border-arkan-primary"><button type="button" onclick="addPharmCartFromInput(${item.id})" class="bg-arkan-dark hover:bg-arkan-primary text-white text-xs font-extrabold px-3 py-2 rounded-xl shadow-sm cursor-pointer whitespace-nowrap">+ إضافة</button></div>
                             ` : `
@@ -23191,6 +23196,77 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   }
   #portal-gateway-view #arqan-public-auth :is(#pharm-tab-register-btn, #pharm-tab-login-btn):focus-visible {
     outline: 2px solid #704c13;
+    outline-offset: 2px;
+  }
+}
+</style>
+<style id="arqan-mobile-pharmacy-catalog">
+#arqan-pharm-products .arqan-catalog-mobile-label { display: none; }
+@media screen and (max-width: 640px) {
+  #arqan-pharm-products, #arqan-pharm-products > tbody { display: block; }
+  #arqan-pharm-products > thead {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  #arqan-pharm-products > tbody > tr {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 10px 10px 12px;
+    column-gap: 5px;
+    row-gap: 7px;
+  }
+  #arqan-pharm-products > tbody > tr > td:first-child,
+  #arqan-pharm-products > tbody > tr.arqan-catalog-item > td:last-child {
+    grid-column: 1 / -1;
+    padding: 6px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  #arqan-pharm-products > tbody > tr.arqan-catalog-item > td:first-child a {
+    font-size: 14px;
+  }
+  #arqan-pharm-products > tbody > tr.arqan-catalog-item > td:nth-child(n+2):nth-child(-n+4) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-width: 0;
+    padding: 5px 2px;
+    border: 1px solid #cadecf;
+    border-radius: 10px;
+    background: #f1f8f3;
+  }
+  #arqan-pharm-products .arqan-catalog-mobile-label {
+    display: block;
+    color: #385b4b;
+    font-size: 10px;
+    font-weight: 800;
+  }
+  #arqan-pharm-products > tbody > tr.arqan-catalog-item > td:nth-child(4) {
+    border-color: #c6a86a;
+    background: #fff9e9;
+  }
+  #arqan-pharm-products td[headers="arqan-prod-col-5"] > div {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #arqan-pharm-products td[headers="arqan-prod-col-5"] :is(input, button) {
+    min-block-size: 44px;
+    min-inline-size: 44px;
+  }
+  #pharmacist-portal-view #arqan-pharm-products td[headers="arqan-prod-col-5"] button[onclick^="addPharmCartFromInput"] {
+    flex: 1;
+    font-size: 14px;
+    min-block-size: 44px;
+  }
+  #arqan-pharm-products :is(a,button,input):focus-visible {
+    outline: 2px solid #815c20;
     outline-offset: 2px;
   }
 }

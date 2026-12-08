@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "scope": "Two visually matched photos for previously unmapped active catalog products. Existing images untouched.",
+  "photoRights": "Manufacturer/retailer provenance recorded; reuse permission has not been independently verified.",
+  "items": [
+    {
+      "id": "484",
+      "catalogName": "امينوماش شرااب",
+      "product": "Immuno-Mash Kids Multivitamin Syrup 100 mL",
+      "source": "Mash Premiere",
+      "assetPath": "assets/product-images/484.webp",
+      "sourcePage": "https://e-mashshop.com/collections/immuno-mash/products/immuno-mash-kids-100-ml",
+      "sourceImage": "https://e-mashshop.com/cdn/shop/files/ImmunomashKIdsSyrup.png?v=1772154684",
+      "sourceImageSha256": "b3122787c0baaf4fd22abd4f49e18633f33b94ceb778cfb40d1133230c670ef0",
+      "sha256": "b20e97aaea16891116125d6e0c8c3cc4e5007473adbdda13bacfb9e88cfdae74",
+      "bytes": 31116,
+      "proof": "Official Mash Premiere pack shows exact brand, Kids, Syrup and 100 mL. The Arqan master uses the same Arabic «امينوماش» spelling on a verified separate Immuno-Mash tablet SKU, while its syrup form, brand and list price all align with the Dawaagate record.",
+      "corroboration": "https://www.dawaagate.com/medicine/immuno-mash-kids-syrup-100-ml"
+    },
+    {
+      "id": "560",
+      "catalogName": "انفﻼمكسير نقط",
+      "product": "InflamXir oral drops 30 mL",
+      "source": "Elixir Pharma George Group",
+      "assetPath": "assets/product-images/560.webp",
+      "sourcePage": "https://georgegroup-eg.com/product/inflamxir/",
+      "sourceImage": "https://georgegroup-eg.com/wp-content/uploads/2024/10/inflam.png",
+      "sourceImageSha256": "186f396b1d0672d8b9d60f368c51492b0ff4cca516cec25e8d53a221f768f7e7",
+      "sha256": "0cece7ba19314a95d0c6f77469c8a8d654d4dc7b0c6f1d7b23fbf5af7dfd6198",
+      "bytes": 19672,
+      "proof": "Manufacturer front box reference reads INFLAMXIR and 30 mL; separate manufacturer facts graphic specifies drops, and Egyptian pharmacy confirms oral drops and 30 mL.",
+      "corroboration": "https://agpharmacies.com/product/inflamxir-drops-30-ml--2d498958-91a5-4913-82dd-42466d728fcc"
+    }
+  ]
+}
