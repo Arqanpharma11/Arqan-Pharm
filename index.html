@@ -20851,11 +20851,26 @@ function isMinimumOrderExempt(user) {
         }
         function showMainImage(src, fb) {
             const box = document.getElementById('pimg-box');
-            box.innerHTML = '<img id="pimg-el" alt="" class="max-h-full max-w-full object-contain">';
-            const el = document.getElementById('pimg-el');
+            const pending = document.createElement('span');
+            pending.className = 'absolute inset-0 grid place-items-center text-xs font-bold text-arkan-dark';
+            pending.setAttribute('role', 'status');
+            pending.textContent = 'جارٍ تحميل صورة العبوة…';
+            const el = document.createElement('img');
+            el.id = 'pimg-el';
+            el.alt = document.getElementById('pimg-name-ar').textContent;
+            el.className = 'max-h-full max-w-full object-contain';
+            el.decoding = 'async';
+            el.style.visibility = 'hidden';
+            box.replaceChildren(pending, el);
+            el.onload = () => {
+                if (!box.contains(el)) return;
+                pending.remove();
+                el.style.visibility = 'visible';
+            };
             el.onerror = () => {
+                if (!box.contains(el)) return;
                 if (_liveCurrent) _liveCurrent.shown = null;
-                if (fb && el.src !== fb) { el.src = fb; return; }
+                if (fb && el.getAttribute('src') !== fb) { el.src = fb; return; }
                 const pid = _liveCurrent && _liveCurrent.id;
                 const product = pid != null ? products.find(p => String(p.id) === String(pid)) : null;
                 const safeName = product ? String(product.name || '').replace(/[<>&"]/g, '') : '';
@@ -22493,16 +22508,20 @@ ${url}`);
         </div>
     </div>
     <div id="product-image-modal" class="hidden fixed inset-0 z-[60] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 no-print" onclick="if(event.target===this)closeProductImage()">
-        <div class="bg-white rounded-3xl max-w-sm w-full p-5 shadow-2xl border border-arkan-sand space-y-3">
+        <div class="bg-white rounded-3xl w-full p-5 shadow-2xl border border-arkan-sand space-y-3"
+            style="max-width:32rem;max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow-y:auto;overscroll-behavior:contain">
             <div class="flex items-start justify-between gap-3">
                 <div class="min-w-0">
                     <div id="pimg-name-ar" class="text-sm font-black text-arkan-dark leading-snug"></div>
                     <div id="pimg-name-en" dir="ltr" class="text-xs font-bold text-arkan-bronze text-right"></div>
                     <div id="pimg-cat" class="text-[10px] font-bold text-arkan-gold mt-0.5"></div>
                 </div>
-                <button onclick="closeProductImage()" class="text-arkan-bronze hover:text-arkan-dark text-lg font-bold cursor-pointer">✕</button>
+                <button type="button" onclick="closeProductImage()" aria-label="إغلاق صورة العبوة"
+                    class="shrink-0 text-arkan-bronze hover:text-arkan-dark text-lg font-bold cursor-pointer"
+                    style="min-width:44px;min-height:44px">✕</button>
             </div>
-            <div id="pimg-box" class="h-64 bg-arkan-light border border-arkan-sand rounded-2xl flex items-center justify-center overflow-hidden"></div>
+            <div id="pimg-box" class="relative h-64 bg-arkan-light border border-arkan-sand rounded-2xl flex items-center justify-center overflow-hidden"
+                style="height:clamp(160px, 42dvh, 420px)"></div>
             <div id="pimg-live-status" class="text-[11px] font-bold text-arkan-bronze text-center"></div>
             <a id="pimg-web-search" href="https://www.google.com/imghp" target="_blank" rel="noopener noreferrer"
                 class="block w-full text-center rounded-xl bg-emerald-700 py-2 text-xs font-black text-white">🔎 عرض صور الصنف على الويب</a>
@@ -23140,6 +23159,39 @@ body>header{background:#f6faf7;border-bottom-color:#d6e6dc}
 img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transparent!important;box-shadow:none!important;object-fit:contain}
 @media(max-width:720px){.arqan-art-card{width:min(70%,220px);border-radius:22px}.arqan-hero-art{min-height:225px}}
 @media(prefers-reduced-motion:reduce){#arqan-brand-trigger img{transition:none;transform:none!important}}
+}
+</style>
+<style id="arqan-mobile-auth-entry">
+@media screen and (max-width: 600px) {
+  #portal-gateway-view #arqan-public-auth > div:nth-child(2) {
+    padding-inline: 16px;
+  }
+  #portal-gateway-view #arqan-public-auth :is(#pharm-tab-register-btn, #pharm-tab-login-btn) {
+    min-width: 0;
+    min-height: 54px;
+    padding: 8px 9px;
+    border: 2px solid #b9d1c1 !important;
+    background: #f8fcf9 !important;
+    color: #123b2d !important;
+    -webkit-text-fill-color: #123b2d !important;
+    box-shadow: none !important;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+  #portal-gateway-view #arqan-public-auth :is(#pharm-tab-register-btn, #pharm-tab-login-btn).bg-arkan-dark {
+    border-color: #c8a65b !important;
+    background: linear-gradient(155deg, #176144, #0a3c29) !important;
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+    box-shadow: 0 2px 5px #163c2c38 !important;
+    outline: none;
+  }
+  #portal-gateway-view #arqan-public-auth :is(#pharm-tab-register-btn, #pharm-tab-login-btn):focus-visible {
+    outline: 2px solid #704c13;
+    outline-offset: 2px;
+  }
 }
 </style>
 </body>
