@@ -97,10 +97,25 @@ const money=n=>Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximum
 const quantity=p=>quantities[p.id]||0;
 function totals(){return samples.reduce((a,p)=>({count:a.count+quantity(p),list:a.list+p.list*quantity(p),net:a.net+p.price*quantity(p)}),{count:0,list:0,net:0});}
 function step(n){demo.querySelectorAll('[data-step]').forEach(x=>{if(Number(x.dataset.step)===n)x.setAttribute('aria-current','step');else x.removeAttribute('aria-current');});}
-function show(v){view=v;demo.querySelectorAll('[data-view]').forEach(x=>x.hidden=x.dataset.view!==v);step(v==='success'?4:v==='invoice'?3:totals().count?2:1);}
+function show(v,focusHeading=false){
+ view=v;
+ demo.querySelectorAll('[data-view]').forEach(x=>x.hidden=x.dataset.view!==v);
+ step(v==='success'?4:v==='invoice'?3:totals().count?2:1);
+ if(focusHeading){
+  const heading=demo.querySelector('[data-view="'+v+'"] h3');
+  if(heading){
+   heading.tabIndex=-1;
+   heading.focus({preventScroll:true});
+   heading.scrollIntoView({block:'nearest'});
+   const headerBottom=demo.querySelector('.d-head').getBoundingClientRect().bottom;
+   const overlap=headerBottom+8-heading.getBoundingClientRect().top;
+   if(overlap>0)demo.scrollTop-=overlap;
+  }
+ }
+}
 function products(){const q=demo.querySelector('#arqan-demo-search').value.trim().toLowerCase();host('products').innerHTML=samples.filter(p=>p.name.toLowerCase().includes(q)).map(p=>'<article class="d-product"><div class="d-pack" aria-hidden="true"><span>DEMO '+p.id+'</span></div><strong>'+p.name+'</strong><span class="d-old">'+money(p.list)+'</span><span class="d-price">'+money(p.price)+'</span><button type="button" data-d="add" data-id="'+p.id+'">+ إضافة للسلة</button></article>').join('')||'<p>لا توجد عينات مطابقة.</p>';}
 function basket(){const t=totals();host('cart').innerHTML=samples.filter(p=>quantity(p)).map(p=>'<div class="d-cartline"><div><strong>'+p.name+'</strong><div class="d-qty"><button type="button" class="d-light" data-d="minus" data-id="'+p.id+'" aria-label="تقليل الكمية">−</button><bdi>'+quantity(p)+'</bdi><button type="button" class="d-light" data-d="add" data-id="'+p.id+'" aria-label="زيادة الكمية">+</button><button type="button" class="d-light" data-d="remove" data-id="'+p.id+'">حذف</button></div></div><strong>'+money(p.price*quantity(p))+'</strong></div>').join('')||'<p style="font-size:13px">السلة فارغة. أضف عينات من الكتالوج.</p>';host('totals').innerHTML='<div><span>إجمالي القطع</span><strong>'+t.count+'</strong></div><div><span>الإجمالي قبل الخصم</span><strong>'+money(t.list)+'</strong></div><div><span>التوفير التجريبي</span><strong>'+money(t.list-t.net)+'</strong></div><div><span>صافي الفاتورة</span><strong>'+money(t.net)+'</strong></div>';host('cartnote').textContent=t.net>=5000?'بلغت الحد الأدنى التجريبي لأول طلب.':'الحد الأدنى الحقيقي لأول طلب مؤهل 5,000 ج.م. التجربة متاحة بأي مبلغ.';demo.querySelector('[data-d="invoice"]').disabled=!t.count;if(view==='shop')step(t.count?2:1);}
-function invoice(){const t=totals();host('invoice').innerHTML='<p style="font-weight:900;color:#175a3d">أركان فارم — فاتورة محاكاة DEMO-0001</p><p style="font-size:12px">صيدلية تجريبية • ليست فاتورة بيع</p><table><thead><tr><th>الصنف</th><th>الكمية</th><th>سعر الوحدة</th><th>الإجمالي</th></tr></thead><tbody>'+samples.filter(p=>quantity(p)).map(p=>'<tr><td>'+p.name+'</td><td>'+quantity(p)+'</td><td>'+money(p.price)+'</td><td>'+money(p.price*quantity(p))+'</td></tr>').join('')+'</tbody></table><p style="font-weight:900;margin-top:10px">الصافي: '+money(t.net)+'</p>';host('wa').hidden=true;show('invoice');}
+function invoice(){const t=totals();host('invoice').innerHTML='<p style="font-weight:900;color:#175a3d">أركان فارم — فاتورة محاكاة DEMO-0001</p><p style="font-size:12px">صيدلية تجريبية • ليست فاتورة بيع</p><table><thead><tr><th>الصنف</th><th>الكمية</th><th>سعر الوحدة</th><th>الإجمالي</th></tr></thead><tbody>'+samples.filter(p=>quantity(p)).map(p=>'<tr><td>'+p.name+'</td><td>'+quantity(p)+'</td><td>'+money(p.price)+'</td><td>'+money(p.price*quantity(p))+'</td></tr>').join('')+'</tbody></table><p style="font-weight:900;margin-top:10px">الصافي: '+money(t.net)+'</p>';host('wa').hidden=true;show('invoice',true);}
 function message(){return ['أركان فارم — فاتورة تجريبية فقط DEMO-0001',...samples.filter(p=>quantity(p)).map(p=>p.name+' × '+quantity(p)+' = '+money(p.price*quantity(p))),'الإجمالي: '+money(totals().net),'عنوان افتراضي: '+demo.querySelector('#arqan-demo-address').value,'موعد التوصيل: '+demo.querySelector('#arqan-demo-time').value,'الدفع: '+demo.querySelector('#arqan-demo-payment').value,'محاكاة — لا ترسل للمخزن'].join('\n');}
 function reset(){quantities={};demo.querySelector('#arqan-demo-search').value='';products();basket();show('shop');}
 demo.querySelector('#arqan-demo-search').addEventListener('input',products);
@@ -114,7 +129,7 @@ demo.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(
  case 'remove':delete quantities[id];basket();break;
  case 'fill':quantities=Object.fromEntries(samples.map(p=>[p.id,10]));basket();break;
  case 'invoice':if(totals().count)invoice();break;
- case 'back':show('shop');break;
+ case 'back':show('shop',true);break;
  case 'simulate-wa':host('wa').textContent='معاينة رسالة فقط — لن يتم فتح واتساب أو إرسالها:\n\n'+message();host('wa').hidden=false;break;
  case 'download':{const blob=new Blob(['\uFEFF'+message()],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=make('a');a.href=url;a.download='ARQAN-DEMO-INVOICE.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);break;}
  case 'send':if(totals().count){host('delivery').textContent=demo.querySelector('#arqan-demo-time').value;show('success');}break;
