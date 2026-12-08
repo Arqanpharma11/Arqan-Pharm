@@ -118,10 +118,27 @@ try {
       assert.ok(layout.offerTop !== null && layout.bottom <= layout.offerTop, name + ': demo CTA must precede the first-order offer');
       assert.equal(layout.overflow, false, name + ': gateway must not scroll horizontally');
 
+      const loginTab = page.getByRole('button', { name: 'تسجيل دخول صيدلية مسجلة', exact: true });
+      await loginTab.click();
+      const login = page.locator('#pharm-login-form');
+      await login.getByLabel('رقم الموبايل المسجل *', { exact: true }).waitFor({ state: 'visible' });
+      await login.getByLabel('كلمة المرور *', { exact: true }).waitFor({ state: 'visible' });
+      await login.getByRole('button', { name: 'تسجيل الدخول لبوابة الصيدلي', exact: true }).waitFor({ state: 'visible' });
+      await page.getByRole('button', { name: 'إنشاء حساب صيدلي جديد', exact: true }).click();
+      await login.waitFor({ state: 'hidden' });
+
       await cta.click();
       const demo = page.getByRole('dialog', { name: 'بوابة الصيدلي | تجربة تفاعلية', exact: true });
       await demo.waitFor({ state: 'visible' });
       assert.match(await demo.innerText(), /لا تتصل بالمخزن ولا تنشئ أوردرًا أو رسالة حقيقية/u);
+      const search = demo.getByRole('textbox', { name: 'بحث في الكتالوج التجريبي', exact: true });
+      const cards = demo.locator('[data-host="products"]').getByRole('article');
+      assert.equal(await cards.count(), 4, name + ': all sample products visible initially');
+      await search.fill('بالبشرة');
+      assert.equal(await cards.count(), 1, name + ': search narrows the catalog');
+      assert.match(await cards.first().innerText(), /عينة عناية بالبشرة B/u);
+      await search.clear();
+      assert.equal(await cards.count(), 4, name + ': clearing search restores the catalog');
       await demo.getByRole('button', { name: 'تعبئة سلة كمثال', exact: true }).click();
       await demo.getByRole('button', { name: 'تحويل السلة إلى فاتورة', exact: true }).click();
       await demo.getByRole('heading', { name: 'مراجعة الفاتورة التجريبية', exact: true }).waitFor();
