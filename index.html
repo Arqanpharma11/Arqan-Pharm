@@ -706,24 +706,27 @@ window.arkanFirebaseReady=(function(){
             </div>
 
             <!-- Admin Search & Preview Payment Mode Bar -->
-            <div class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
-                <div class="flex flex-1 min-w-[280px] items-center gap-2"><div class="relative flex-1 min-w-0">
-                    <input type="text" id="adm-search-input" oninput="renderAdminProductsTable()"
-                        placeholder="ابحث لتعديل أي صنف (الاسم، السعر، الخصم، التوفر)..."
-                        class="w-full bg-arkan-light border border-arkan-sand rounded-xl pr-4 pl-10 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
+            <section id="arqan-admin-catalog-tools" aria-label="البحث وأدوات إدارة الأصناف" class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm">
+                <div class="arqan-admin-catalog-find">
+                    <div>
+                        <label for="adm-search-input">ابحث في الأصناف</label>
+                        <input type="text" id="adm-search-input" oninput="renderAdminProductsTable()"
+                            placeholder="اسم الصنف أو التصنيف" dir="auto"
+                            class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3 py-2.5 font-bold">
+                    </div>
+                    <div>
+                        <label for="adm-preview-mode">معاينة هامش الربح حسب نظام السداد</label>
+                        <select id="adm-preview-mode" onchange="renderAdminProductsTable()"
+                            class="bg-arkan-cream border border-arkan-sand rounded-xl px-3 py-2 text-xs font-extrabold text-arkan-dark">
+                            <option value="cash">نقدي (كاش) -1%</option>
+                            <option value="week1">آجل (أسبوع) -2%</option>
+                            <option value="week2">آجل (أسبوعين) -2.5%</option>
+                            <option value="month1">آجل (شهر) -3%</option>
+                        </select>
+                    </div>
                 </div>
-                </div>
-
+                <h3 class="arqan-admin-catalog-actions-title">أدوات إدارة الكتالوج</h3>
                 <div class="flex flex-wrap items-center gap-2">
-                    <span class="text-xs font-bold text-arkan-bronze">معاينة هامش الربح لنظام:</span>
-                    <select id="adm-preview-mode" onchange="renderAdminProductsTable()"
-                        class="bg-arkan-cream border border-arkan-sand rounded-xl px-3 py-2 text-xs font-extrabold text-arkan-dark focus:outline-none">
-                        <option value="cash">نقدي (كاش) -1%</option>
-                        <option value="week1">آجل (أسبوع) -2%</option>
-                        <option value="week2">آجل (أسبوعين) -2.5%</option>
-                        <option value="month1">آجل (شهر) -3%</option>
-                    </select>
-
                     <button type="button" onclick="openBulkSyncModal()"
                         class="bg-emerald-700 hover:bg-emerald-800 text-white px-3.5 py-2 rounded-xl text-xs font-black shadow-sm transition-all cursor-pointer flex items-center gap-1.5">
                         <span>⚡ تحديث / إضافة ليستة مجمعة</span>
@@ -756,7 +759,7 @@ window.arkanFirebaseReady=(function(){
                         استعادة الليسته الماستر
                     </button>
                 </div>
-            </div>
+            </section>
 
             <!-- English names review tools -->
             <div class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm flex flex-wrap items-center gap-2 text-xs">
@@ -23500,6 +23503,53 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   }
   body:has(#pharmacist-portal-view:not(.hidden)) #pharm-cart-sidebar {
     scroll-margin-block-start: 10rem;
+  }
+}
+</style>
+<style id="arqan-admin-catalog-search">
+@media screen {
+  #arqan-admin-catalog-tools .arqan-admin-catalog-find {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 12px;
+  }
+  #arqan-admin-catalog-tools .arqan-admin-catalog-find > div { min-width: 0; }
+  #arqan-admin-catalog-tools .arqan-admin-catalog-find label {
+    display: block;
+    margin-block-end: 4px;
+    color: #244c39;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  #arqan-admin-catalog-tools :is(#adm-search-input, #adm-preview-mode) {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    border-color: #8dad98;
+  }
+  #arqan-admin-catalog-tools #adm-preview-mode {
+    background: #f3f8f4;
+    color: #123b2d;
+    font-size: 14px;
+  }
+  #arqan-admin-catalog-tools :is(#adm-search-input, #adm-preview-mode):focus-visible {
+    outline: 2px solid #805914;
+    outline-offset: 2px;
+  }
+  #arqan-admin-catalog-tools .arqan-admin-catalog-actions-title {
+    margin-block: 12px 7px;
+    padding-block-start: 9px;
+    border-block-start: 1px solid #dce8df;
+    color: #315442;
+    font-size: 13px;
+    font-weight: 800;
+  }
+}
+@media screen and (max-width: 640px) {
+  #arqan-admin-catalog-tools .arqan-admin-catalog-find {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
   }
 }
 </style>
