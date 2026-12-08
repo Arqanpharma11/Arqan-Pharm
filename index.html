@@ -21346,6 +21346,7 @@ function isMinimumOrderExempt(user) {
 ];
         // Visually matched static packs: available on new and returning devices without cloud writes.
         const ARKAN_MANUAL_VERIFIED_PACKS = {
+            "2722": {"name": "فاستر جييل كبير", "src": "assets/product-images/2722.webp", "source": "smoothie-app / Open Beauty Facts contributors", "sourcePage": "https://world.openbeautyfacts.org/product/6223004160134", "license": "CC BY-SA 3.0"},
             "1704": {"name": "خميره مارفيل", "src": "assets/product-images/1704.webp", "source": "kiliweb / Open Food Facts contributors", "sourcePage": "https://world.openfoodfacts.org/product/6224000738402", "license": "CC BY-SA 3.0"},
             "3213": {"name": "كليكسان40 مل", "src": "assets/product-images/3213.webp", "source": "Open Food Facts contributors", "sourcePage": "https://world.openfoodfacts.org/product/3582910080367", "license": "CC BY-SA 3.0"},
             "484": { name: "امينوماش شرااب", src: "assets/product-images/484.webp", source: "Mash Premiere — Immuno-Mash Kids Multivitamin Syrup 100 mL" },
@@ -21762,12 +21763,12 @@ function isMinimumOrderExempt(user) {
                     '<p dir="ltr" class="text-[10px] text-arkan-bronze text-right">' + getEn(prod) + '</p>' +
                     '<p class="mt-1 text-[10px] leading-relaxed text-slate-600"><strong>الاستخدام:</strong> ' + getProductUseInfo(prod) + '</p>' +
                     '<p class="mt-1 text-[11px] text-arkan-bronze">' + qty + ' × ' + fmtMoney(pharmPrice) + ' <span class="text-arkan-primary font-extrabold">(خصم ' + fmtPercent(clientDisc) + ')</span></p></div>' +
-                    '<div class="flex items-center justify-between gap-2"><div class="inline-flex items-center bg-white border border-arkan-sand rounded-xl overflow-hidden">' +
-                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -1)" class="w-8 h-8 bg-arkan-cream text-arkan-dark font-black">−</button>' +
+                    '<div class="arqan-cart-row-controls flex flex-wrap items-center justify-between gap-2"><div class="arqan-cart-quantity inline-flex items-center bg-white border border-arkan-sand rounded-xl overflow-hidden">' +
+                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -1)" aria-label="تقليل كمية الصنف" class="w-8 h-8 bg-arkan-cream text-arkan-dark font-black">−</button>' +
                     '<input type="number" min="0" max="9999" step="1" value="' + qty + '" onchange="setPharmCartQty(' + prod.id + ', this.value)" aria-label="كمية الصنف" class="num-en w-14 h-8 text-center font-black text-arkan-dark focus:outline-none">' +
-                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', 1)" class="w-8 h-8 bg-arkan-dark text-white font-black">+</button></div>' +
+                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', 1)" aria-label="زيادة كمية الصنف" class="w-8 h-8 bg-arkan-dark text-white font-black">+</button></div>' +
                     '<div class="flex items-center gap-2"><span class="num-en font-black text-arkan-dark">' + fmtMoney(lineTotal) + '</span>' +
-                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -' + qty + ')" class="text-emerald-700 hover:bg-emerald-50 px-1.5 py-0.5 rounded font-black cursor-pointer" title="حذف الصنف">✕</button></div></div></div>';
+                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -' + qty + ')" aria-label="حذف الصنف من السلة" class="arqan-cart-remove text-emerald-700 hover:bg-emerald-50 px-1.5 py-0.5 rounded font-black cursor-pointer" title="حذف الصنف">✕</button></div></div></div>';
             }).join('');
         }
         function toggleMobileCart() {
@@ -23167,6 +23168,18 @@ body>header button:not(#mobile-cart-trigger){border-radius:14px;min-height:42px;
 #cart-sum-net{font-size:22px;color:#20553e}
 #pharm-cart-sidebar button[onclick="completeOrderAndSendToAdmin()"]{background:var(--ap-deep);min-height:46px;box-shadow:0 4px 0 #1d3d2f}
 #pharm-cart-sidebar button[onclick="sendOrderDirectlyToWhatsApp()"]{min-height:45px;border-radius:13px}
+#pharm-cart-items .arqan-cart-quantity :is(button,input), #pharm-cart-items .arqan-cart-remove {
+  min-height: 44px;
+}
+#pharm-cart-items .arqan-cart-quantity button, #pharm-cart-items .arqan-cart-remove {
+  min-width: 44px;
+}
+#pharm-cart-items .arqan-cart-remove { background: #edf5ee; color: #245842; }
+#pharm-cart-items .arqan-cart-row-controls :is(button,input):focus-visible {
+  outline: 2px solid #805914;
+  outline-offset: -3px;
+}
+#pharm-cart-items .arqan-cart-quantity button.bg-arkan-dark:focus-visible { outline-color: #f8d681; }
 #pharm-tracking-orders-list>div{border-radius:19px;box-shadow:var(--ap-shadow);border-color:var(--ap-line)}
 #invoice-print-modal>div{border-radius:22px}
 #pharmacist-portal-view button:focus-visible,#portal-gateway-view button:focus-visible{outline:2px solid #ae8d46;outline-offset:3px}
