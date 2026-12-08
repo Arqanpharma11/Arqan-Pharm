@@ -23002,11 +23002,11 @@ ${url}`);
 .arqan-contact-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.arqan-contact-head h2{font-size:23px;font-weight:900}.arqan-contact-head button{border:1px solid #d6e6dc;background:#f7fbf8;color:#07543b;border-radius:50%;width:36px;height:36px;font-size:22px}
 @media(max-width:720px){#arqan-premium-hero{grid-template-columns:1fr;min-height:0}.arqan-hero-copy{padding:28px 24px}.arqan-hero-art{min-height:225px}.arqan-art-ring{width:200px;height:200px}.arqan-art-card{width:150px}.arqan-float{width:45px;height:45px;font-size:23px}#arqan-benefits{grid-template-columns:1fr}#arqan-benefits article{padding:11px 13px}}
 </style>
-<dialog id="arqan-contact-dialog" aria-labelledby="arqan-contact-title"><div class="arqan-contact-head"><h2 id="arqan-contact-title">تواصل معنا</h2><button type="button" id="arqan-contact-close" aria-label="إغلاق">×</button></div><div class="text-center space-y-1">
+<dialog id="arqan-contact-dialog" aria-labelledby="arqan-contact-title"><div class="arqan-contact-head"><h2 id="arqan-contact-title">تواصل معنا</h2><button type="button" id="arqan-contact-close" aria-label="إغلاق">×</button></div><div class="arqan-contact-intro text-center space-y-1">
                 <p class="font-black text-arkan-sand text-sm">يسعدنا تواصلكم مع فريق مخزن أركان</p>
                 <p class="text-arkan-cream/65">اختر جهة التواصل المناسبة وسيتم تحويلك مباشرة إلى واتساب</p>
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-3xl mx-auto">
+            <div class="arqan-contact-options grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-3xl mx-auto">
                 <a href="https://wa.me/201027291835" target="_blank" rel="noopener noreferrer"
                    class="group rounded-2xl border border-emerald-500/30 bg-emerald-900/25 hover:bg-emerald-900/45 px-4 py-4 flex items-center justify-between gap-3 transition-all">
                     <div class="text-right space-y-1">
@@ -23015,7 +23015,7 @@ ${url}`);
                         <p class="num-en text-white text-sm font-black tracking-wide">01027291835</p>
                         <p class="text-[10px] text-arkan-cream/60">للاستفسارات التجارية وتوافر الأصناف</p>
                     </div>
-                    <span class="w-10 h-10 rounded-xl bg-emerald-600/25 text-emerald-300 flex items-center justify-center text-xl shrink-0">☏</span>
+                    <span aria-hidden="true" class="w-10 h-10 rounded-xl bg-emerald-600/25 text-emerald-300 flex items-center justify-center text-xl shrink-0">☏</span>
                 </a>
                 <a href="https://wa.me/201027291835" target="_blank" rel="noopener noreferrer"
                    class="group rounded-2xl border border-arkan-bronze/50 bg-white/5 hover:bg-white/10 px-4 py-4 flex items-center justify-between gap-3 transition-all">
@@ -23025,7 +23025,7 @@ ${url}`);
                         <p class="num-en text-white text-sm font-black tracking-wide">01027291835</p>
                         <p class="text-[10px] text-arkan-cream/60">للدعم الفني ومتابعة الأوردرات</p>
                     </div>
-                    <span class="w-10 h-10 rounded-xl bg-arkan-bronze/25 text-amber-300 flex items-center justify-center text-xl shrink-0">⚙</span>
+                    <span aria-hidden="true" class="w-10 h-10 rounded-xl bg-arkan-bronze/25 text-amber-300 flex items-center justify-center text-xl shrink-0">⚙</span>
                 </a>
             </div>
             </dialog>
@@ -23623,6 +23623,56 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   #admin-portal-view #arqan-admin-sections > :is(button, a) {
     min-width: 0;
     padding-inline: 6px;
+  }
+}
+</style>
+<style id="arqan-contact-readable">
+@media screen {
+  #arqan-contact-dialog {
+    box-sizing: border-box;
+    max-height: 85vh;
+    max-height: 85dvh;
+    padding: clamp(14px, 4vw, 24px);
+    overscroll-behavior: contain;
+  }
+  #arqan-contact-dialog .arqan-contact-head {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    margin-block-end: 8px;
+    padding-block-end: 7px;
+    background: #07543b;
+  }
+  #arqan-contact-dialog #arqan-contact-close {
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    line-height: 1;
+  }
+  #arqan-contact-dialog .arqan-contact-intro {
+    margin-block-end: 12px;
+  }
+  #arqan-contact-dialog .arqan-contact-intro p {
+    color: #edf8f0;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  #arqan-contact-dialog .arqan-contact-options a {
+    min-width: 0;
+    min-height: 44px;
+  }
+  #arqan-contact-dialog .arqan-contact-options a > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  #arqan-contact-dialog .arqan-contact-options a p:last-child {
+    color: #e3f4e9;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+  #arqan-contact-dialog :is(a, button):focus-visible {
+    outline: 2px solid #ffe3a1;
+    outline-offset: 2px;
   }
 }
 </style>
