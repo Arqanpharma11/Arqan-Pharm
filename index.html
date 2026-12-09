@@ -21733,10 +21733,15 @@ function isMinimumOrderExempt(user) {
             if (useFilter) {
                 const previousUse = useFilter.value || 'ALL';
                 const classes = [...new Set(availableProducts.filter(p => p.cat === 'أدوية' && p.cls).map(p => String(p.cls).trim()).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'ar'));
-                useFilter.innerHTML = '';
-                const allOption = document.createElement('option'); allOption.value = 'ALL'; allOption.textContent = 'كل الاستخدامات'; useFilter.appendChild(allOption);
-                classes.forEach(cls => { const option = document.createElement('option'); option.value = cls; option.textContent = cls; useFilter.appendChild(option); });
-                useFilter.value = classes.includes(previousUse) ? previousUse : 'ALL';
+                const unchanged = useFilter.options.length === classes.length + 1
+                    && useFilter.options[0].value === 'ALL'
+                    && classes.every((cls, index) => useFilter.options[index + 1].value === cls);
+                if (!unchanged) {
+                    useFilter.innerHTML = '';
+                    const allOption = document.createElement('option'); allOption.value = 'ALL'; allOption.textContent = 'كل الاستخدامات'; useFilter.appendChild(allOption);
+                    classes.forEach(cls => { const option = document.createElement('option'); option.value = cls; option.textContent = cls; useFilter.appendChild(option); });
+                    useFilter.value = classes.includes(previousUse) ? previousUse : 'ALL';
+                }
             }
             const selectedUse = useFilter ? useFilter.value : 'ALL';
             document.getElementById('pharm-shortage-btn').setAttribute('aria-pressed', String(pharmShortageOnly));
