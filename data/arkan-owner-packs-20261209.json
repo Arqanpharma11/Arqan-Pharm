@@ -4099,6 +4099,48 @@
         682,
         682
       ]
+    },
+    {
+      "id": 894,
+      "name": "باراسيتاموول محلول المتحدون )بنتامول(",
+      "path": "assets/owner-packs-20261209/894.webp",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/24/2483a06221adca6a88fa8f4e787ceaaada7fbb193996bb85a0986d57bb071f03.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/pentamol-1gm-100ml-vial",
+      "rows": 31,
+      "photoHash": "2a892cef21d97d2350f7711a81033f174690dcf0",
+      "bookThumbSha256": "e539cdaee77f5d73f9c4b9b2d6ce9ce5c114e235ea393983d35fdb0ccb778978",
+      "match": {
+        "mode": "exact owner-workbook link to clear original; visually inspected: Exact Pentamol 1 g / 100 mL solution for IV infusion original; manufacturer confirms 50 and 100 mL and 100 mL local pack uniquely corroborates the 67 price; no unrelated brand",
+        "identityReferences": [
+          "https://www.pentapharma.com/pentamol",
+          "https://www.dawaagate.com/medicine/pentamol-1gm100ml-iv-inf-vial"
+        ]
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 1614,
+      "name": "جليماديل2 مجم",
+      "path": "assets/owner-packs-20261209/1614.webp",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/1b/1b6eaeacde24ff725bc1be3d313be26a209c53a8191000d670dc43af0392c4be.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/glimadel-2mg-30-tablet",
+      "rows": 96,
+      "photoHash": "b3643bc7ea98fdf43317dfebd4f2f9d000c53495",
+      "bookThumbSha256": "51f8123646e4a076ef50eba0e627659f84a052aaa4f143b6636a9137cb586b24",
+      "match": {
+        "mode": "exact owner-workbook link to clear original; visually inspected: Glimadel 2 mg and 30 tablets visually readable, exact local listing plus Delta Pharma registration schedule; no size or form contradiction on active catalog row",
+        "identityReferences": [
+          "https://www.nmpb.gov.sd/human/Sudan%20Index%20.pdf#page=233",
+          "https://www.rosheta.com/en/1025/glimadel"
+        ]
+      },
+      "resolution": [
+        900,
+        900
+      ]
     }
   ]
 }
