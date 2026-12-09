@@ -3790,6 +3790,27 @@
         800,
         800
       ]
+    },
+    {
+      "id": 1145,
+      "name": "بون كير25",
+      "path": "assets/owner-packs-20261209/1145.webp",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/21/219eba60f5108d2a6b994cb326e7b4d5358c89ffa0645b2e8cd649857aab917a.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/bonecare-0-25-30-capsule",
+      "rows": 49,
+      "photoHash": "4e331c74bb34ffedf5a1f826f576cfbf1586167d",
+      "bookThumbSha256": "fe27b8d9884d08e5294c7415bcd70a33496b14bcebb71cb94f0c642c8498686d",
+      "match": {
+        "mode": "same owner-workbook pack; approved official Egyptian strength/label list and manufacturer reference",
+        "identityReferences": [
+          "https://customs.gov.eg/Upload/ECAAdminace/ECAAdminace458142245.pdf#page=129",
+          "https://www.expoegypt.gov.eg/uploads/2025/01/6799ddfb13229.pdf"
+        ]
+      },
+      "resolution": [
+        880,
+        880
+      ]
     }
   ]
 }
