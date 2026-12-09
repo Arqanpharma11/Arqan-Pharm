@@ -904,37 +904,6 @@ window.arkanFirebaseReady=(function(){
          ========================================================= -->
     <section id="pharmacist-portal-view" class="hidden flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
 
-        <!-- Delivery & Policy Notice Strip + Tabs Switcher -->
-        <div class="bg-white border border-arkan-sand rounded-2xl p-3.5 mb-5 shadow-sm flex flex-wrap items-center justify-between gap-3 no-print">
-            <nav id="arqan-pharm-navigation" aria-label="التنقل داخل بوابة الصيدلي" class="flex flex-wrap items-center gap-2">
-                <button type="button" id="pharm-view-tab-catalog" aria-controls="pharm-tab-content-catalog" onclick="switchPharmPortalTab('catalog')"
-                    class="bg-arkan-dark text-arkan-sand px-4 py-2 rounded-xl text-xs font-black shadow-sm transition-all cursor-pointer">
-                    كتالوج الأصناف
-                </button>
-                <button type="button" id="pharm-view-tab-tracking" aria-controls="pharm-tab-content-tracking" onclick="switchPharmPortalTab('tracking')"
-                    class="bg-arkan-cream hover:bg-arkan-sand text-arkan-dark border border-arkan-sand px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5">
-                    <span>طلباتي وفواتيري</span>
-                    <span id="pharm-my-orders-badge" class="num-en bg-arkan-primary text-white px-2 py-0.5 rounded-full text-[11px]">0</span>
-                </button>
-                <button type="button" id="arkan-notification-settings" class="bg-arkan-cream border border-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">🔔 الإشعارات</button>
-            </nav>
-            <div class="flex flex-wrap items-center gap-3 text-xs">
-                <span class="font-bold text-arkan-dark">التوصيل داخل القاهرة فقط • أول طلب مؤهل 5,000 ج.م بعد مراجعة الطلبات السابقة • الطلبات التالية 10,000 ج.م (إلا للحسابات المعفاة)</span>
-                <span class="text-arkan-sand">|</span>
-                <span class="font-extrabold text-arkan-bronze">المتاح: <span id="pharm-visible-count" class="num-en text-arkan-dark">0</span> صنف</span>
-            </div>
-        </div>
-
-        <div class="no-print" style="margin:0 0 16px">
-            <button type="button" onclick="switchPharmPortalTab('tracking')" style="display:block;width:100%;min-height:48px;background:#087443;color:#fff;border:1px solid #065b35;border-radius:12px;font-weight:800;font-size:16px;padding:12px;cursor:pointer">📄 فواتيري وطلباتي السابقة — عرض وتحميل الفاتورة</button>
-        </div>
-        <!-- TAB A: CATALOG & CART -->
-        <div id="pharm-tab-content-catalog" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-            <div class="lg:col-span-12 no-print"><button type="button" onclick="ArqanPreviewCartInvoice()" style="display:block;width:100%;min-height:48px;background:#087443;color:#fff;border:1px solid #065b35;border-radius:12px;font-weight:800;font-size:16px;padding:12px;cursor:pointer">📋 تحويل السلة إلى فاتورة — معاينة وطباعة</button></div>
-
-            <!-- Left Column (8 Cols): Payment Terms + Search + Catalog Table -->
-            <div class="lg:col-span-8 space-y-4">
-
                 <!-- Search, Category & Shortages Filter Card -->
                 <section id="arqan-pharm-find" aria-labelledby="arqan-pharm-find-label" class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm no-print">
                     <label id="arqan-pharm-find-label" for="pharm-search-input">ابحث في الكتالوج</label>
@@ -942,12 +911,24 @@ window.arkanFirebaseReady=(function(){
                         <div id="arkan-pharm-search-wrap" style="display:flex;align-items:center;gap:8px;flex:0 0 100%;width:100%;min-width:0;max-width:100%;position:static;box-sizing:border-box">
                             <input type="text" id="pharm-search-input" aria-keyshortcuts="Alt+/" oninput="renderPharmacistCatalog()"
                                 placeholder="ابحث باسم الصنف بالعربي أو الإنجليزي"
-                                autocomplete="off" dir="auto"
+                                autocomplete="off" dir="auto" enterkeyhint="search"
                                 style="display:block!important;position:static!important;box-sizing:border-box!important;flex:1 1 0!important;width:0!important;min-width:0!important;max-width:100%!important;height:48px!important;padding:10px 14px!important;border:1px solid #597d67!important;border-radius:12px!important;background:#fff!important;color:#172b22!important;-webkit-text-fill-color:#172b22!important;caret-color:#172b22!important;font:700 16px/normal Arial,Tahoma,sans-serif!important;letter-spacing:normal!important;text-indent:0!important;text-shadow:none!important;opacity:1!important;visibility:visible!important;appearance:none!important;-webkit-appearance:none!important;filter:none!important;transform:none!important;clip-path:none!important"
                                 class="font-bold">
                             <button type="button" id="pharm-clear-search" onclick="clearPharmSearch(true)"
                                 aria-label="مسح البحث" class="hidden text-arkan-dark font-bold cursor-pointer"
                                 style="position:static;flex:0 0 44px;width:44px;height:44px;border:1px solid #b7dacb;border-radius:10px;background:#edf5ef;color:#123b2d">مسح</button>
+                        </div>
+                        <button type="button" class="arqan-store-cart-pill" aria-controls="pharm-cart-sidebar" onclick="openArqanCatalogCart()">
+                            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h2l3 12h11l3-8H5"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg>
+                            <span>السلة</span><strong dir="ltr" id="arqan-store-cart-total">0.00</strong><span>ج.م</span>
+                            <span id="arqan-store-cart-count" class="arqan-store-cart-count">0</span>
+                        </button>
+                        <div class="arqan-store-categories" role="group" aria-label="اختصارات التصنيفات">
+                            <button type="button" data-arqan-cat="ALL" aria-pressed="true" onclick="setArqanCatalogCategory(this.dataset.arqanCat)">الكل</button>
+                            <button type="button" data-arqan-cat="أدوية" aria-pressed="false" onclick="setArqanCatalogCategory(this.dataset.arqanCat)">أدوية</button>
+                            <button type="button" data-arqan-cat="مستحضرات تجميل" aria-pressed="false" onclick="setArqanCatalogCategory(this.dataset.arqanCat)">مستحضرات تجميل</button>
+                            <button type="button" data-arqan-cat="ألبان أطفال" aria-pressed="false" onclick="setArqanCatalogCategory(this.dataset.arqanCat)">ألبان أطفال</button>
+                            <button type="button" data-arqan-cat="مكملات وفيتامينات" aria-pressed="false" onclick="setArqanCatalogCategory(this.dataset.arqanCat)">مكملات</button>
                         </div>
 
                         <label class="arqan-pharm-filter">
@@ -978,6 +959,43 @@ window.arkanFirebaseReady=(function(){
                     <p class="mt-1 px-1 text-[11px] leading-relaxed text-emerald-700">مصادر بيانات المواد الفعالة: <a href="https://github.com/karem505/egyptian-drug-database" target="_blank" rel="noopener" class="underline">Egyptian Drug Database (CC0)</a> و <a href="https://github.com/mahmoudfalous/eg-drugs" target="_blank" rel="noopener" class="underline">Egyptian Drug Database by Mahmoud Mohamed (CC BY 4.0)</a>.</p>
                 </section>
 
+        <!-- Delivery & Policy Notice Strip + Tabs Switcher -->
+        <div class="bg-white border border-arkan-sand rounded-2xl p-3.5 mb-5 shadow-sm flex flex-wrap items-center justify-between gap-3 no-print">
+            <nav id="arqan-pharm-navigation" aria-label="التنقل داخل بوابة الصيدلي" class="flex flex-wrap items-center gap-2">
+                <button type="button" id="pharm-view-tab-catalog" aria-controls="pharm-tab-content-catalog" onclick="switchPharmPortalTab('catalog')"
+                    class="bg-arkan-dark text-arkan-sand px-4 py-2 rounded-xl text-xs font-black shadow-sm transition-all cursor-pointer">
+                    كتالوج الأصناف
+                </button>
+                <button type="button" id="pharm-view-tab-tracking" aria-controls="pharm-tab-content-tracking" onclick="switchPharmPortalTab('tracking')"
+                    class="bg-arkan-cream hover:bg-arkan-sand text-arkan-dark border border-arkan-sand px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer flex items-center gap-1.5">
+                    <span>طلباتي وفواتيري</span>
+                    <span id="pharm-my-orders-badge" class="num-en bg-arkan-primary text-white px-2 py-0.5 rounded-full text-[11px]">0</span>
+                </button>
+                <button type="button" id="arkan-notification-settings" class="bg-arkan-cream border border-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-bold cursor-pointer">🔔 الإشعارات</button>
+            </nav>
+            <div class="flex flex-wrap items-center gap-3 text-xs">
+                <span class="font-bold text-arkan-dark">التوصيل داخل القاهرة فقط • أول طلب مؤهل 5,000 ج.م بعد مراجعة الطلبات السابقة • الطلبات التالية 10,000 ج.م (إلا للحسابات المعفاة)</span>
+                <span class="text-arkan-sand">|</span>
+                <span class="font-extrabold text-arkan-bronze">المتاح: <span id="pharm-visible-count" class="num-en text-arkan-dark">0</span> صنف</span>
+            </div>
+        </div>
+
+        <details id="arqan-pharm-extra" class="no-print">
+            <summary>أدوات الصيدلي والفواتير السابقة</summary>
+            <div id="arqan-pharm-extra-body">
+        <div class="no-print" style="margin:0 0 16px">
+            <button type="button" onclick="switchPharmPortalTab('tracking')" style="display:block;width:100%;min-height:48px;background:#087443;color:#fff;border:1px solid #065b35;border-radius:12px;font-weight:800;font-size:16px;padding:12px;cursor:pointer">📄 فواتيري وطلباتي السابقة — عرض وتحميل الفاتورة</button>
+        </div>
+            </div>
+        </details>
+        <!-- TAB A: CATALOG & CART -->
+        <div id="pharm-tab-content-catalog" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+            <!-- Catalog search, controls and product grid -->
+            <div class="arqan-store-catalog-column lg:col-span-8 space-y-4">
+
+                <details class="arqan-store-payment no-print">
+                    <summary>نظام السداد <span id="arqan-store-payment-label">نقدي (كاش)</span></summary>
                 <!-- Payment Terms Selector Card (With Credit Lock Rule) -->
                 <div class="bg-white border border-arkan-sand rounded-2xl p-4 shadow-sm space-y-2.5 no-print">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -1015,11 +1033,15 @@ window.arkanFirebaseReady=(function(){
                     </div>
                 </div>
 
+                </details>
                 <a href="./pack-guide.html" target="_blank" rel="noopener" class="text-sm font-bold text-emerald-800 underline">دليل صور الأصناف (58 صورة)</a>
 
-                <!-- Pharmacist Catalog Table -->
-                <div class="bg-white border border-arkan-sand rounded-2xl shadow-sm overflow-hidden">
-                    <div class="overflow-x-auto">
+                <div class="arqan-catalog-invoice-action no-print"><button type="button" onclick="ArqanPreviewCartInvoice()" style="display:block;width:100%;min-height:48px;background:#087443;color:#fff;border:1px solid #065b35;border-radius:12px;font-weight:800;font-size:16px;padding:12px;cursor:pointer">📋 تحويل السلة إلى فاتورة — معاينة وطباعة</button></div>
+
+                <!-- One existing product table, presented as cards on screen -->
+                <div class="arqan-store-products bg-white border border-arkan-sand rounded-2xl shadow-sm overflow-hidden">
+                    <h2 class="arqan-store-title">تصفّح الأصناف</h2>
+                    <div class="arqan-store-grid-frame overflow-x-auto">
                         <table id="arqan-pharm-products" role="table" aria-label="كتالوج الصيدلية" class="w-full text-right border-collapse">
                             <thead role="rowgroup">
                                 <tr role="row" class="bg-arkan-dark text-arkan-cream text-xs font-extrabold">
@@ -21569,6 +21591,22 @@ function isMinimumOrderExempt(user) {
             } catch (e) { console.warn('Optional candidate images unavailable:', e); }
         }
 
+        function setArqanCatalogCategory(category) {
+            const select = document.getElementById('pharm-cat-filter');
+            if (!select || !Array.from(select.options).some(option => option.value === category)) return;
+            if (select.value !== category) pharmCurrentPage = 1;
+            select.value = category;
+            renderPharmacistCatalog();
+        }
+
+        function openArqanCatalogCart() {
+            const sidebar = document.getElementById('pharm-cart-sidebar');
+            if (!sidebar) return;
+            if (sidebar.classList.contains('hidden')) toggleMobileCart();
+            else sidebar.scrollIntoView({ block: 'start' });
+            document.getElementById('pharm-cart-items')?.focus({ preventScroll: true });
+        }
+
         function renderPharmacistCatalog() {
             const tbody = document.getElementById('pharm-catalog-tbody');
             const emptyState = document.getElementById('pharm-empty-state');
@@ -21576,6 +21614,9 @@ function isMinimumOrderExempt(user) {
             const searchInput = document.getElementById('pharm-search-input');
             const query = searchInput.value.trim().toLowerCase();
             const catFilter = document.getElementById('pharm-cat-filter').value;
+            document.querySelectorAll('#arqan-pharm-find [data-arqan-cat]').forEach(button => {
+                button.setAttribute('aria-pressed', String(button.dataset.arqanCat === catFilter));
+            });
 
             const clearBtn = document.getElementById('pharm-clear-search');
             if (query.length > 0) clearBtn.classList.remove('hidden');
@@ -21694,7 +21735,7 @@ function isMinimumOrderExempt(user) {
                             ${qty === 0 ? `
                                 <div class="flex flex-col sm:flex-row items-center justify-center gap-1.5"><input id="pharm-add-qty-${item.id}" type="number" min="1" max="9999" step="1" value="1" inputmode="numeric" aria-label="كمية ${item.name}" class="num-en w-16 text-center bg-white border border-arkan-sand rounded-lg px-2 py-2 text-xs font-black text-arkan-dark focus:outline-none focus:border-arkan-primary"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="add" onclick="addPharmCartFromInput(${item.id}, this)" class="bg-arkan-dark hover:bg-arkan-primary text-white text-xs font-extrabold px-3 py-2 rounded-xl shadow-sm cursor-pointer whitespace-nowrap">+ إضافة</button></div>
                             ` : `
-                                <div class="inline-flex items-center bg-white border border-arkan-dark rounded-xl overflow-hidden shadow-sm"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="-1" onclick="changePharmCartQty(${item.id}, -1, this)" aria-label="تقليل كمية الصنف" class="w-7 h-8 flex items-center justify-center bg-arkan-cream hover:bg-arkan-sand text-arkan-dark font-black cursor-pointer">-</button><input type="number" min="0" max="9999" step="1" value="${qty}" onchange="setPharmCartQty(${item.id}, this.value)" class="num-en w-12 text-center text-xs font-black text-arkan-dark focus:outline-none"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="1" onclick="changePharmCartQty(${item.id}, 1, this)" aria-label="زيادة كمية الصنف" class="w-7 h-8 flex items-center justify-center bg-arkan-dark hover:bg-arkan-primary text-white font-black cursor-pointer">+</button></div>
+                                <div class="inline-flex items-center bg-white border border-arkan-dark rounded-xl overflow-hidden shadow-sm"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="-1" onclick="changePharmCartQty(${item.id}, -1, this)" aria-label="تقليل كمية الصنف" class="w-7 h-8 flex items-center justify-center bg-arkan-cream hover:bg-arkan-sand text-arkan-dark font-black cursor-pointer">-</button><input type="number" min="0" max="9999" step="1" value="${qty}" onchange="setPharmCartQty(${item.id}, this.value)" aria-label="الكمية في السلة: ${_escapeDrugCatalogText(item.name)}" class="num-en w-12 text-center text-xs font-black text-arkan-dark focus:outline-none"><button type="button" data-catalog-cart-id="${item.id}" data-catalog-cart-step="1" onclick="changePharmCartQty(${item.id}, 1, this)" aria-label="زيادة كمية الصنف" class="w-7 h-8 flex items-center justify-center bg-arkan-dark hover:bg-arkan-primary text-white font-black cursor-pointer">+</button></div>
                             `}
                         </td>
                     </tr>
@@ -21855,6 +21896,9 @@ function isMinimumOrderExempt(user) {
             const summary = calculateOrderSummary();
             document.getElementById('cart-badge-total').textContent = summary.itemsCount;
             document.getElementById('mobile-cart-count').textContent = summary.itemsCount;
+            document.getElementById('arqan-store-cart-count').textContent = summary.itemsCount;
+            document.getElementById('arqan-store-cart-total').textContent = fmtMoney(summary.totalClient);
+            document.getElementById('arqan-store-payment-label').textContent = PAYMENT_LABELS[pharmPaymentMode];
             document.getElementById('cart-sum-public').textContent = fmtMoney(summary.totalPublic) + ' EGP';
             document.getElementById('cart-sum-profit').textContent = fmtMoney(summary.pharmProfit) + ' EGP';
             document.getElementById('cart-sum-net').textContent = fmtMoney(summary.totalClient) + ' EGP';
@@ -22809,7 +22853,9 @@ ${url}`);
         // Keep the public pharmacist actions first; preserve the help strip in staff portals.
         const publicHero=key==='gateway'?target.querySelector('#arqan-premium-hero'):null;
         const parent=key==='gateway'?target.firstElementChild:target;
+        const pharmTools=key==='pharm'?target.querySelector('#arqan-pharm-extra-body'):null;
         if(publicHero){publicHero.after(bar,help);}
+        else if(pharmTools){pharmTools.prepend(bar,help);}
         else if(parent){parent.prepend(help);parent.prepend(bar);}
       }
     }
@@ -23008,7 +23054,8 @@ ${url}`);
  function sync(){if(details.hidden||lounge.hidden)return;for(const [source,value] of mirrors)value.textContent=source.textContent.trim()||'—';}
  for(const [source] of mirrors)new MutationObserver(sync).observe(source,{childList:true,characterData:true,subtree:true});
  function refresh(){lounge.hidden=portal.classList.contains('hidden')||catalog.classList.contains('hidden');if(lounge.hidden){details.hidden=true;summaryBtn.setAttribute('aria-expanded','false');summaryBtn.textContent='ملخص السلة';}}
- catalog.before(lounge);
+ const extras=document.getElementById('arqan-pharm-extra-body');
+ if(extras) extras.append(lounge); else catalog.before(lounge);
  for(const n of [portal,catalog])new MutationObserver(refresh).observe(n,{attributes:true,attributeFilter:['class']});
  searchBtn.addEventListener('click',()=>{if(!lounge.hidden)search.focus();});
  readBtn.addEventListener('click',()=>{const enabled=portal.classList.toggle('arkan-comfort-reading');readBtn.setAttribute('aria-pressed',String(enabled));readBtn.textContent=enabled?'الخط العادي':'خط أوضح';});
@@ -23918,5 +23965,168 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   }
 }
 </style>
+<style id="arqan-pharmacist-storefront">
+@media screen {
+  #pharmacist-portal-view:has(> #pharm-tab-content-catalog.hidden) > #arqan-pharm-find { display: none; }
+  #pharmacist-portal-view > #arqan-pharm-find { margin-bottom: 10px; }
+  #pharmacist-portal-view > #arqan-pharm-extra { margin-block: 0 12px; }
+  #pharmacist-portal-view :is(#arqan-pharm-extra,.arqan-store-payment) > summary {
+    min-height: 44px; padding: 10px 13px; color: #254f3b; background: #fff;
+    border: 1px solid #c8dccf; border-radius: 14px; font-weight: 850; font-size: 13px; cursor: pointer;
+  }
+  #pharmacist-portal-view :is(#arqan-pharm-extra,.arqan-store-payment) > summary:focus-visible {
+    outline: 2px solid #805a1f; outline-offset: 2px;
+  }
+  #pharmacist-portal-view #arqan-pharm-extra-body { padding-block-start: 8px; }
+  #pharmacist-portal-view #arqan-store-payment-label {
+    display: inline-block; margin-inline-start: 8px; font-size: 12px; color: #4c6657;
+  }
+  #pharm-tab-content-catalog:not(.hidden) .arqan-store-catalog-column > a[href="./pack-guide.html"] {
+    display: inline-flex; width: fit-content; padding: 7px 12px; min-height: 44px;
+  }
+  #pharm-tab-content-catalog .arqan-catalog-invoice-action { display: inline-flex; margin-inline-start: 8px; }
+
+  body:has(#pharmacist-portal-view:not(.hidden) #pharm-tab-content-catalog:not(.hidden)) {
+    background: #f2f7f3;
+  }
+  #pharm-tab-content-catalog:not(.hidden) { display:grid; grid-template-columns: minmax(0,1fr); gap: 14px; }
+  #pharm-tab-content-catalog > :is(.arqan-store-catalog-column,.arqan-catalog-invoice-action,#pharm-cart-sidebar) {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+  #pharm-tab-content-catalog .arqan-catalog-invoice-action button { width: auto !important; padding-inline: 16px !important; }
+  #pharm-tab-content-catalog > #pharm-cart-sidebar { order: 2; position: static; scroll-margin-block-start: 10rem; }
+  #pharm-tab-content-catalog:not(.hidden) > #pharm-cart-sidebar.hidden { display: none !important; }
+  #pharm-tab-content-catalog:not(.hidden) > #pharm-cart-sidebar:not(.hidden) { display: block !important; }
+  #pharm-tab-content-catalog #arqan-close-mobile-cart {
+    display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; justify-content: center;
+  }
+
+  #pharmacist-portal-view #arqan-pharm-find {
+    background: transparent; border: 0; padding: 0; box-shadow: none;
+  }
+  #pharmacist-portal-view #arqan-pharm-find .arqan-pharm-find-grid {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto;
+    align-items: end; gap: 9px 12px;
+  }
+  #pharmacist-portal-view #arqan-pharm-find-label { margin-inline-start: 10px; }
+  #pharmacist-portal-view #arqan-pharm-find #arkan-pharm-search-wrap { grid-column: 1 / 3; align-self: end; }
+  #pharmacist-portal-view #pharm-search-input {
+    border-radius: 999px !important; background-color: #fff !important; border-color: #bdcfc4 !important;
+    padding-inline: 17px !important; box-shadow: 0 5px 14px #1c4d3210 !important;
+  }
+  #pharmacist-portal-view #pharm-search-input:focus-visible { outline: 2px solid #3a765b !important; outline-offset: 2px; }
+  #pharmacist-portal-view .arqan-store-cart-pill {
+    display: inline-flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 7px;
+    border: 1px solid #133b2e; border-radius: 999px; min-height: 48px; padding: 5px 13px;
+    font-size: 13px; font-weight: 850; background: #123b2d; color: #fff;
+    white-space: nowrap; cursor: pointer; box-shadow: 0 6px 14px #14432d26;
+  }
+  #pharmacist-portal-view .arqan-store-cart-pill strong { font-variant-numeric: tabular-nums; }
+  #pharmacist-portal-view .arqan-store-cart-count {
+    display: inline-grid; min-width: 23px; height: 23px; padding-inline: 3px; place-items: center;
+    border-radius: 999px; color: #31220d; background: #e7c775; font-size: 11px;
+  }
+  #pharmacist-portal-view .arqan-store-categories { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 7px; }
+  #pharmacist-portal-view .arqan-store-categories button {
+    border: 1px solid #c3d6c9; border-radius: 999px; min-height: 44px; padding: 6px 14px;
+    background: #fff; color: #294b3b; font-size: 13px; font-weight: 850; cursor: pointer;
+  }
+  #pharmacist-portal-view .arqan-store-categories button[aria-pressed="true"] {
+    background: #123b2d; color: #fff; border-color: #123b2d;
+  }
+  #pharmacist-portal-view #arqan-pharm-find #pharm-shortage-btn { grid-column: auto; border-radius: 999px; }
+
+  #pharm-tab-content-catalog .arqan-store-products { border: 0; background: transparent; box-shadow: none; overflow: visible; }
+  #pharm-tab-content-catalog .arqan-store-title { color: #123b2d; margin: 0 0 12px; font-size: clamp(1.2rem,2vw,1.6rem); }
+  #pharm-tab-content-catalog .arqan-store-grid-frame { overflow: visible; min-width: 0; }
+  #pharm-tab-content-catalog #arqan-pharm-products { display: block; position: relative; }
+  #pharm-tab-content-catalog #arqan-pharm-products > thead {
+    position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody {
+    display: grid; min-width: 0;
+    grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(11px,1.5vw,22px);
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr {
+    display: block; grid-column: 1 / -1; margin: 0; border: 1px solid #d2e0d7; border-radius: 14px; background: #fff;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item {
+    display: grid; min-width: 0; grid-column: auto; position: relative;
+    grid-template-areas: "identity identity" "net controls" "public controls";
+    grid-template-columns: minmax(0,1fr) auto; grid-template-rows: 1fr auto auto; gap: 4px 8px;
+    padding: 12px; border: 1px solid #ceded3; border-radius: 20px;
+    box-shadow: 0 4px 12px #214d3410; overflow-wrap: anywhere;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item:hover { border-color: #a8c7b4; }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td {
+    display: block; min-width: 0; padding: 0; margin: 0; border: 0; border-radius: 0;
+    background: transparent; text-align: start; font-size: 13px;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(1) { grid-area: identity; }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(1) > div { display: grid; gap: 9px; }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(1) a { font-size: clamp(14px,1.25vw,17px); }
+  #pharm-tab-content-catalog #pharm-catalog-tbody button[data-product-image-opener] {
+    display: block; width: 100%; height: auto; min-height: 122px; aspect-ratio: 4 / 3;
+    background: #fff; border: 1px solid #e1eae3; border-radius: 13px; padding: 25px 8px 7px;
+    cursor: zoom-in;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody button[data-product-image-opener] img {
+    display: block; width: 100%; height: 100%; object-fit: contain; padding: 3px;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(2) { grid-area: public; }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(3) {
+    position: absolute; inset-block-start: 18px; inset-inline-start: 18px;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(3) > span.num-en {
+    border: 1px solid #d8c28b; border-radius: 999px; background: #faf3df; color: #6b4b19; font-size: 11px;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(4) { grid-area: net; }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(4) > span.num-en { color: #123b2d; font-size: 17px; }
+  #pharm-tab-content-catalog #pharm-catalog-tbody > tr.arqan-catalog-item > td:nth-child(5) { grid-area: controls; align-self: end; }
+  #pharm-tab-content-catalog #arqan-pharm-products .arqan-catalog-mobile-label {
+    display: block; color: #3b5a48; font-weight: 750; font-size: 11px;
+  }
+  #pharm-tab-content-catalog #arqan-pharm-products td:nth-child(3) .arqan-catalog-mobile-label { display: none; }
+  #pharm-tab-content-catalog #arqan-pharm-products td:nth-child(3) > .num-en::before { content: "خصم "; }
+  #pharm-tab-content-catalog #arqan-pharm-products td:nth-child(5) > div { flex-direction: row; flex-wrap: nowrap; gap: 3px; }
+  #pharm-tab-content-catalog #arqan-pharm-products td:nth-child(5) :is(button,input) {
+    min-width: 44px; min-height: 44px; width: 44px; padding-inline: 2px;
+  }
+  #pharm-tab-content-catalog #arqan-pharm-products td:nth-child(5) button[data-catalog-cart-step="add"] {
+    width: auto; min-width: 60px; padding-inline: 6px; background: #123b2d; color: #fff; font-size: 12px; border-radius: 12px;
+  }
+  #pharm-tab-content-catalog #arqan-pharm-products td:nth-child(5) input { appearance: textfield; }
+  #pharm-tab-content-catalog #arqan-pharm-products td:nth-child(5) input::-webkit-inner-spin-button { appearance: none; }
+  #pharm-tab-content-catalog #pharm-pagination-bar {
+    border: 1px solid #ceded3; border-radius: 16px; padding: 8px 12px; margin-block-start: 14px; background: #fff;
+  }
+  #pharm-tab-content-catalog #pharm-pagination-bar button { min-height: 44px; }
+  #pharm-tab-content-catalog :is(.arqan-store-cart-pill,.arqan-store-categories button,#arqan-pharm-products input,#arqan-pharm-products button,#arqan-pharm-products a):focus-visible {
+    outline: 2px solid #805a1f; outline-offset: 2px;
+  }
+}
+@media screen and (max-width: 1160px) {
+  #pharm-tab-content-catalog #pharm-catalog-tbody { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media screen and (max-width: 870px) {
+  #pharm-tab-content-catalog #pharm-catalog-tbody { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media screen and (max-width: 575px) {
+  #pharm-tab-content-catalog #pharm-catalog-tbody { grid-template-columns: minmax(0,1fr); }
+  #pharmacist-portal-view #arqan-pharm-find .arqan-pharm-find-grid {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 7px;
+  }
+  #pharmacist-portal-view #arqan-pharm-find #arkan-pharm-search-wrap { grid-column: 1 / -1; }
+  #pharmacist-portal-view .arqan-store-cart-pill { grid-column: 1 / -1; justify-self: end; max-width: 100%; }
+  #pharmacist-portal-view #arqan-pharm-find #pharm-shortage-btn { grid-column: 1 / -1; justify-self: start; }
+  #pharm-tab-content-catalog #pharm-catalog-tbody button[data-product-image-opener] { aspect-ratio: 16 / 10; }
+  #pharm-tab-content-catalog #pharm-pagination-bar > div { flex-wrap: wrap; min-width: 0; }
+}
+@media print {
+  #pharm-tab-content-catalog .arqan-store-title { display: none; }
+}
+</style>
+
 </body>
 </html>
