@@ -3811,6 +3811,27 @@
         880,
         880
       ]
+    },
+    {
+      "id": 1313,
+      "name": "تاروليماس0.3 مرهم",
+      "path": "assets/owner-packs-20261209/1313.webp",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/0a/0a4a62d368b502f7ed3e4bd604e62bcf9b09dd5dd018f2c11a3aa0c26702d059.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/tarolimus-ointment-15gm",
+      "rows": 76,
+      "photoHash": "c2d77ddd24bdaebf3f81b8dcecdcb412372f0aba",
+      "bookThumbSha256": "8e043727560f2e7a2aadb29d0b5f8db639ec5f52233973b233257d9d7b8aa58a",
+      "match": {
+        "mode": "same owner-workbook pack; independent same local 15 g reference for the 0.3 mg per gram naming and 0.03 percent label; no explicit conflict",
+        "identityReferences": [
+          "https://pharonline.com/dawa/tarolimus-6572",
+          "https://www.dawaagate.com/medicine/tarolimus-003-topical-oint-15-gm"
+        ]
+      },
+      "resolution": [
+        880,
+        880
+      ]
     }
   ]
 }
