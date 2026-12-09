@@ -3832,6 +3832,27 @@
         880,
         880
       ]
+    },
+    {
+      "id": 2177,
+      "name": "زيروفازيت10/20مجم",
+      "path": "assets/owner-packs-20261209/2177.webp",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/05/057ccad2ccc36562e9f0a9853ab915a2905509bceb112decf0ec0ca7186b9e4a.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/zyrovazet-10-20mg-30-film-coated-tablet",
+      "rows": 153,
+      "photoHash": "52c41f5146a70093368ee132f9fbd8167b6caf1d",
+      "bookThumbSha256": "7012b9be5ece694966b444f780515c5bde22ce6e34b99dbcb7dd46dfd4fe4022",
+      "match": {
+        "mode": "clear original from exact owner-workbook link; visually exact Zyrovazet 10 mg per 20 mg, 30 film coated tablets",
+        "identityReferences": [
+          "https://customs.gov.eg/Upload/ECAAdminace/ECAAdminace990000664.pdf#page=89",
+          "https://www.dawaagate.com/medicine/zyrovazet-1020mg-30-fc-tablets"
+        ]
+      },
+      "resolution": [
+        880,
+        880
+      ]
     }
   ]
 }
