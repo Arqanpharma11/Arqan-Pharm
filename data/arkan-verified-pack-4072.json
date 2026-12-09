@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "4072",
+      "catalogName": "هكسيتول غرغرة",
+      "product": "ADCO Hexitol 125 mg/100 mL Mouth Wash, 100 mL Egyptian carton",
+      "assetPath": "assets/product-images/4072.webp",
+      "bytes": 37038,
+      "sha256": "52492fd713d16675f9d78a6e71f2508ecb62d3bb3a63d52bd5b5c764a3de49ec",
+      "source": "Esraa Abdelmaksoud, Ahmed Gadallah, Ahmed Asad",
+      "sourcePage": "https://data.mendeley.com/datasets/bsmy5jjysy/3",
+      "archive": "https://data.mendeley.com/datasets/bsmy5jjysy/3",
+      "archiveDoi": "10.17632/bsmy5jjysy.3",
+      "originalArchiveMember": "bsmy5jjysy-3/IMG-20210905-WA0011.jpg",
+      "sourceImageSha256": "9b9ef357be90802d99f48f33568cde4e70d564ab85d5f85e79d47537b387940f",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Cropped only surrounding camera background, resized and encoded in WebP; all packaging left intact.",
+      "verification": "Original entire front clearly shows Hexitol, chlorhexidine HCl 125 mg / 100 mL and mouth wash in 100 mL. Trade name and dosage form match the sole active catalog listing. No stock or lot assertion.",
+      "manufacturerCorroboration": "https://www.adcopharma-eg.com/ProductDetails.aspx?MLID=2&id=92"
+    }
+  ]
+}
