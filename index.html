@@ -21083,6 +21083,9 @@ function isMinimumOrderExempt(user) {
             box.innerHTML = '<div class="p-2 text-center font-bold text-emerald-800">تم العثور على صورة مرتبطة بالباركود. راجع الاسم والتركيز والشركة والعبوة قبل الاعتماد.</div>';
         }
 
+        let productImageOpener = null;
+        let productImageOpenerId = null;
+
         function openProductImage(id) {
             const p = products.find(x => x.id === id);
             if (!p) return;
@@ -21106,7 +21109,14 @@ function isMinimumOrderExempt(user) {
             document.getElementById('pimg-eg-results').classList.add('hidden');
             document.getElementById('pimg-eg-results').innerHTML = '';
             const box = document.getElementById('pimg-box');
-            document.getElementById('product-image-modal').classList.remove('hidden');
+            const modal = document.getElementById('product-image-modal');
+            const opening = modal.classList.contains('hidden');
+            if (opening) {
+                productImageOpener = document.activeElement;
+                productImageOpenerId = productImageOpener?.getAttribute('data-product-image-opener');
+            }
+            modal.classList.remove('hidden');
+            if (opening) document.getElementById('pimg-close').focus({preventScroll:true});
             if (src) {
                 showMainImage(src, null);
                 st.textContent = guide ? "صورة من دليل إدارة المخزن" : official
@@ -21146,7 +21156,32 @@ function isMinimumOrderExempt(user) {
             showToast('تم اعتماد الصورة للصنف وستظهر لكل الصيادلة.');
             openProductImage(_liveCurrent.id);
         }
-        function closeProductImage() { document.getElementById('product-image-modal').classList.add('hidden'); }
+        function closeProductImage() {
+            document.getElementById('product-image-modal').classList.add('hidden');
+            const opener = productImageOpener?.isConnected ? productImageOpener : (
+                productImageOpenerId ? document.querySelector(`[data-product-image-opener="${productImageOpenerId}"]`) : null
+            );
+            productImageOpener = null;
+            productImageOpenerId = null;
+            opener?.focus({preventScroll:true});
+        }
+
+        function handleProductImageKeys(event) {
+            if (event.key === 'Escape') {
+                event.preventDefault();
+                event.stopPropagation();
+                closeProductImage();
+                return;
+            }
+            if (event.key !== 'Tab') return;
+            const controls = [...event.currentTarget.querySelectorAll('button, a[href], input, select, textarea')]
+                .filter(el => !el.disabled && el.tabIndex >= 0 && el.getClientRects().length > 0);
+            const first = controls[0], last = controls[controls.length - 1];
+            const boundary = event.shiftKey ? first : last;
+            if (!boundary || document.activeElement !== boundary) return;
+            event.preventDefault();
+            (event.shiftKey ? last : first).focus();
+        }
 
         // Open Google Images directly for the selected catalog product.
         // A native anchor is used below (rather than window.open) so browser popup blockers do not interfere.
@@ -21618,7 +21653,7 @@ function isMinimumOrderExempt(user) {
                     <tr role="row" class="arqan-catalog-item hover:bg-arkan-light transition-colors ${qty > 0 ? 'bg-arkan-cream/70' : ''}">
                         <td role="cell" headers="arqan-prod-col-1" class="py-3 px-4">
                             <div class="flex items-start gap-2.5">
-                                <button type="button" onclick="openProductImage(${item.id})"
+                                <button type="button" data-product-image-opener="${item.id}" onclick="openProductImage(${item.id})"
                                     class="relative shrink-0 w-14 h-14 rounded-xl border border-arkan-sand bg-white overflow-hidden flex items-center justify-center hover:border-emerald-600 hover:shadow-sm transition"
                                     title="اضغط لعرض صورة العبوة التجارية أو البحث عنها"
                                     aria-label="عرض صورة عبوة ${item.name}">
@@ -22624,8 +22659,8 @@ ${url}`);
             <div class="p-4 bg-arkan-cream border-t border-arkan-sand space-y-3"><div class="flex items-center justify-between text-xs font-bold text-arkan-bronze"><span>إجمالي الوحدات: <strong id="order-review-count" class="num-en text-arkan-dark">0</strong></span><span>صافي الطلب: <strong id="order-review-total" class="num-en text-arkan-primary text-base">0.00 EGP</strong></span></div><div class="grid grid-cols-2 gap-2"><button type="button" onclick="closeOrderReview()" class="bg-white border border-arkan-sand text-arkan-dark rounded-xl py-3 text-xs font-black">رجوع للتعديل</button><button type="button" id="order-review-confirm-btn" onclick="confirmReviewedOrder()" class="bg-arkan-dark text-white rounded-xl py-3 text-xs font-black">تأكيد الطلب</button></div></div>
         </div>
     </div>
-    <div id="product-image-modal" class="hidden fixed inset-0 z-[60] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 no-print" onclick="if(event.target===this)closeProductImage()">
-        <div class="bg-white rounded-3xl w-full p-5 shadow-2xl border border-arkan-sand space-y-3"
+    <div id="product-image-modal" onkeydown="handleProductImageKeys(event)" class="hidden fixed inset-0 z-[60] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 no-print" onclick="if(event.target===this)closeProductImage()">
+        <div role="dialog" aria-modal="true" aria-labelledby="pimg-name-ar" class="bg-white rounded-3xl w-full p-5 shadow-2xl border border-arkan-sand space-y-3"
             style="max-width:32rem;max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow-y:auto;overscroll-behavior:contain">
             <div class="flex items-start justify-between gap-3">
                 <div class="min-w-0">
@@ -22633,7 +22668,7 @@ ${url}`);
                     <div id="pimg-name-en" dir="ltr" class="text-xs font-bold text-arkan-bronze text-right"></div>
                     <div id="pimg-cat" class="text-[10px] font-bold text-arkan-gold mt-0.5"></div>
                 </div>
-                <button type="button" onclick="closeProductImage()" aria-label="إغلاق صورة العبوة"
+                <button type="button" id="pimg-close" onclick="closeProductImage()" aria-label="إغلاق صورة العبوة"
                     class="shrink-0 text-arkan-bronze hover:text-arkan-dark text-lg font-bold cursor-pointer"
                     style="min-width:44px;min-height:44px">✕</button>
             </div>
