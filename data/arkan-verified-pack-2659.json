@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "2659",
+      "catalogName": "شاى ريجيم صغير",
+      "product": "Royal Regime Tea 25 bags / 50 g",
+      "barcode": "6040391213560",
+      "assetPath": "assets/product-images/2659.webp",
+      "bytes": 43526,
+      "sha256": "b76c6e3c4606f275a359c3e78fa78ac89375966070a9423035afdabb85ce4399",
+      "source": "kiliweb / Open Food Facts contributors",
+      "sourcePage": "https://world.openfoodfacts.org/product/6040391213560",
+      "sourceImage": "https://images.openfoodfacts.org/images/products/604/039/121/3560/2.jpg",
+      "sourceImageSha256": "3d8c975ef00a0b9b7a775c5d453573b000a2f3a1a2de01bf3bbde08d6a38af3f",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modifications": "WebP re-encoding for card performance, geometry retained.",
+      "verification": "Live catalog had no image. Owner workbook row 208 identifies Royal Regime 25 small. Egyptian store confirms GTIN; actual front reads Royal Regime, 25 tea bags and net 50 g. Reverse image independently confirms 25×2 g and country of origin. No stock, price, ingredient or therapeutic text change.",
+      "egyptianCorroboration": "https://www.afaq-stores.com/product-details/4677"
+    }
+  ]
+}
