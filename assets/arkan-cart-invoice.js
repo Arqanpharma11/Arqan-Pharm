@@ -253,6 +253,14 @@ window.getArkanCatalogImage=function(item){
  const rec=(mirrors[String(item.id)]||[]).find(x=>x.url===url);
  return rec&&rec.url===url&&/^assets\/catalog-photo-cache\/\d+-[a-f0-9]{16}\.webp$/.test(rec.path)?rec.path:url;
 };
+// Keep fast previews in the catalog. Only the pharmacist's opened viewer may request
+// the exact original URL from which that particular SKU's local mirror was built.
+window.arkanGetExactPackOriginal=function(item,path){
+ const url=base(item);
+ if(!item||!/^https:\/\//i.test(url)||!/^assets\/catalog-photo-cache\/\d+-[a-f0-9]{16}\.webp$/.test(path))return '';
+ const pair=(mirrors[String(item.id)]||[]).find(x=>x.url===url&&x.path===path);
+ return pair ? url : '';
+};
 const oldError=window.arkanHandlePackError;
 window.arkanHandlePackError=function(img,id){
  const rec=(mirrors[String(id)]||[]).find(x=>x.path===img.getAttribute('src'));
