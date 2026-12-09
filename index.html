@@ -9786,7 +9786,7 @@ function isMinimumOrderExempt(user) {
             document.getElementById('adm-total-items-badge').textContent = products.length;
             const approvedImageCount = products.filter(p => PROD_IMG_VERIFIED[p.id] === true && /^https:\/\//i.test(PROD_IMAGES[p.id] || '')).length;
             const coverage = document.getElementById('product-image-coverage');
-            if (coverage) coverage.textContent = 'صور معتمدة: ' + approvedImageCount + ' / ' + products.length + ' — متبقي: ' + (products.length - approvedImageCount);
+            if (coverage) coverage.textContent = 'صور معتمدة بروابط خارجية: ' + approvedImageCount + ' / ' + products.length;
             updateEnglishStats();
             updateDrugUseStats();
 
@@ -21559,7 +21559,7 @@ function isMinimumOrderExempt(user) {
                     });
                 }
                 const coverage = document.getElementById('product-image-coverage');
-                if (coverage) coverage.textContent = 'صور مرشحة: ' +
+                if (coverage) coverage.textContent = 'صور مرشحة للمراجعة: ' +
                     ARKAN_IMAGE_AUDIT.accepted + ' / ' + ARKAN_IMAGE_AUDIT.total + ' (غير معتمدة)';
                 // Re-render only the current 50-item page; do not create 4218 image elements.
                 if (typeof currentSession !== 'undefined' && currentSession?.role === 'pharmacist' &&
