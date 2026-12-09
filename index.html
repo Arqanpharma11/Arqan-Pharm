@@ -1296,24 +1296,24 @@ window.arkanFirebaseReady=(function(){
             <input type="hidden" id="edit-prod-id">
             <div class="space-y-3">
                 <div>
-                    <label class="block text-xs font-extrabold text-arkan-dark mb-1">اسم الصنف التجاري بالكامل *</label>
+                    <label for="edit-prod-name" class="block text-xs font-extrabold text-arkan-dark mb-1">اسم الصنف التجاري بالكامل *</label>
                     <input type="text" id="edit-prod-name"
                         class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                 </div>
 
                 <div>
-                    <label class="block text-xs font-extrabold text-arkan-dark mb-1">الاسم التجاري بالإنجليزي (اتركه فارغاً للتوليد التلقائي)</label>
+                    <label for="edit-prod-en" class="block text-xs font-extrabold text-arkan-dark mb-1">الاسم التجاري بالإنجليزي (اتركه فارغاً للتوليد التلقائي)</label>
                     <input type="text" id="edit-prod-en" dir="ltr" placeholder="Augmentin 1 g Tablets"
                         class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                 </div>
 
                 <div class="bg-arkan-light border border-arkan-sand rounded-xl p-3 space-y-2">
-                    <label class="block text-xs font-extrabold text-arkan-dark">صورة المستحضر</label>
+                    <label for="edit-prod-img-file" class="block text-xs font-extrabold text-arkan-dark">صورة المستحضر</label>
                     <div class="flex items-center gap-3">
                         <img id="edit-prod-img-preview" class="hidden w-16 h-16 object-contain bg-white border border-arkan-sand rounded-lg" alt="">
                         <div class="flex-1 space-y-2">
-                            <input type="file" accept="image/*" onchange="onEditImageFile(this)" class="block w-full text-[11px] font-bold">
-                            <input type="text" id="edit-prod-img-url" dir="ltr" oninput="onEditImageUrl(this.value)" placeholder="أو الصق رابط الصورة https://..."
+                            <input type="file" id="edit-prod-img-file" accept="image/*" onchange="onEditImageFile(this)" class="block w-full text-[11px] font-bold">
+                            <input type="text" id="edit-prod-img-url" aria-label="رابط صورة المستحضر" dir="ltr" oninput="onEditImageUrl(this.value)" placeholder="أو الصق رابط الصورة https://..."
                                 class="w-full bg-white border border-arkan-sand rounded-lg px-2.5 py-1.5 text-[11px] font-bold focus:outline-none">
                         </div>
                         <button type="button" onclick="clearEditImage()" class="text-[11px] font-extrabold text-emerald-700 cursor-pointer">حذف</button>
@@ -1322,7 +1322,7 @@ window.arkanFirebaseReady=(function(){
 
                 <div class="grid grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-extrabold text-arkan-dark mb-1">التصنيف</label>
+                        <label for="edit-prod-cat" class="block text-xs font-extrabold text-arkan-dark mb-1">التصنيف</label>
                         <select id="edit-prod-cat"
                             class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                             <option value="أدوية">أدوية</option>
@@ -1332,7 +1332,7 @@ window.arkanFirebaseReady=(function(){
                         </select>
                     </div>
                     <div>
-                        <label class="block text-xs font-extrabold text-arkan-dark mb-1">حالة التوفر بالمخزن</label>
+                        <label for="edit-prod-avail" class="block text-xs font-extrabold text-arkan-dark mb-1">حالة التوفر بالمخزن</label>
                         <select id="edit-prod-avail"
                             class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                             <option value="true">متوفر بالمخزن</option>
@@ -1343,12 +1343,12 @@ window.arkanFirebaseReady=(function(){
 
                 <div class="grid grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-extrabold text-arkan-dark mb-1">سعر الجمهور (ج.م) *</label>
+                        <label for="edit-prod-price" class="block text-xs font-extrabold text-arkan-dark mb-1">سعر الجمهور (ج.م) *</label>
                         <input type="number" step="0.5" id="edit-prod-price"
                             class="num-en w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                     </div>
                     <div>
-                        <label class="block text-xs font-extrabold text-arkan-dark mb-1">خصم المخزن الأصلي (%) *</label>
+                        <label for="edit-prod-disc" class="block text-xs font-extrabold text-arkan-dark mb-1">خصم المخزن الأصلي (%) *</label>
                         <input type="number" step="0.5" id="edit-prod-disc"
                             class="num-en w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                     </div>
@@ -1356,12 +1356,12 @@ window.arkanFirebaseReady=(function(){
 
                 <div class="grid grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-extrabold text-arkan-dark mb-1">المادة الفعالة (للأدوية فقط)</label>
+                        <label for="edit-prod-act" class="block text-xs font-extrabold text-arkan-dark mb-1">المادة الفعالة (للأدوية فقط)</label>
                         <input type="text" id="edit-prod-act" placeholder="Metformin ميتفورمين"
                             class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                     </div>
                     <div>
-                        <label class="block text-xs font-extrabold text-arkan-dark mb-1">تصنيف الدواء (كلمة واحدة)</label>
+                        <label for="edit-prod-cls" class="block text-xs font-extrabold text-arkan-dark mb-1">تصنيف الدواء (كلمة واحدة)</label>
                         <input type="text" id="edit-prod-cls" placeholder="سكر / ضغط / حساسية"
                             class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3.5 py-2.5 text-xs font-bold focus:bg-white focus:border-arkan-primary focus:outline-none">
                     </div>
