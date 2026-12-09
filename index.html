@@ -962,7 +962,7 @@ window.arkanFirebaseReady=(function(){
         <!-- Delivery & Policy Notice Strip + Tabs Switcher -->
         <div class="bg-white border border-arkan-sand rounded-2xl p-3.5 mb-5 shadow-sm flex flex-wrap items-center justify-between gap-3 no-print">
             <nav id="arqan-pharm-navigation" aria-label="التنقل داخل بوابة الصيدلي" class="flex flex-wrap items-center gap-2">
-                <button type="button" id="pharm-view-tab-catalog" aria-controls="pharm-tab-content-catalog" onclick="switchPharmPortalTab('catalog')"
+                <button type="button" id="pharm-view-tab-catalog" aria-current="true" aria-controls="pharm-tab-content-catalog" onclick="switchPharmPortalTab('catalog')"
                     class="bg-arkan-dark text-arkan-sand px-4 py-2 rounded-xl text-xs font-black shadow-sm transition-all cursor-pointer">
                     كتالوج الأصناف
                 </button>
@@ -9127,12 +9127,16 @@ function isMinimumOrderExempt(user) {
             const trkBtn = document.getElementById('pharm-view-tab-tracking');
 
             if (tab === 'tracking') {
+                catBtn.removeAttribute('aria-current');
+                trkBtn.setAttribute('aria-current', 'true');
                 catContent.classList.add('hidden');
                 trkContent.classList.remove('hidden');
                 trkBtn.className = 'bg-arkan-dark text-arkan-sand px-4 py-2 rounded-xl text-xs font-black shadow-sm transition-all cursor-pointer flex items-center gap-1.5';
                 catBtn.className = 'bg-arkan-cream hover:bg-arkan-sand text-arkan-dark border border-arkan-sand px-4 py-2 rounded-xl text-xs font-black transition-all cursor-pointer';
                 renderPharmacistTrackingOrders();
             } else {
+                trkBtn.removeAttribute('aria-current');
+                catBtn.setAttribute('aria-current', 'true');
                 trkContent.classList.add('hidden');
                 catContent.classList.remove('hidden');
                 catBtn.className = 'bg-arkan-dark text-arkan-sand px-4 py-2 rounded-xl text-xs font-black shadow-sm transition-all cursor-pointer';
