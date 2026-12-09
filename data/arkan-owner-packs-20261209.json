@@ -4163,6 +4163,27 @@
         750,
         750
       ]
+    },
+    {
+      "id": 2189,
+      "name": "زيكليندو1جم بخاخ رغوى100جرام",
+      "path": "assets/owner-packs-20261209/2189.webp",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/8c/8c26618cb7b32cda9a39aa4a3de3da063b6d4a2280811699a23b105fb8463d62.jpg",
+      "sourcePage": "https://www.lotusonline.com/products/xyclindo-1-100gm-topical-foam",
+      "rows": 154,
+      "photoHash": "b7396f7bd7ac862465c22dd1eb584791db2e3c48",
+      "bookThumbSha256": "4b02103db47f2595c7e06d23b6ebfce4cf3d1f59d750b5c43b5f6b185e7c8566",
+      "match": {
+        "mode": "exact owner-workbook link to clear original; visually inspected: Identical packaging/photo as owner embedded workbook thumbnail; the linked Lotus page moved and its canonical product recovered its high-resolution original. Xyclindo 1% topical aerosol foam, 100 g; 1 g per 100 g matches the catalogue. Manufacturer confirms clindamycin 1% foam.",
+        "identityReferences": [
+          "https://www.lotusonline.com/products/xyclindo-1-100gm-topical-foam",
+          "https://www.minapharm.com/Products/Xyclindo"
+        ]
+      },
+      "resolution": [
+        750,
+        750
+      ]
     }
   ]
 }
