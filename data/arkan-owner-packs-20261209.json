@@ -4141,6 +4141,28 @@
         900,
         900
       ]
+    },
+    {
+      "id": 963,
+      "name": "برافوتين كبسوول",
+      "path": "assets/owner-packs-20261209/963.webp",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/96/96d8e20ac3895e3a46bcdaae31f4009aca7f767ed691ff7ee8a7b1d814b6a1bd.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/pravotin-plus-30-cap",
+      "rows": 35,
+      "photoHash": "218d84f2a504b4ff438394fd09ec0014df3df24c",
+      "bookThumbSha256": "4fccd69834388045e736c59c60257e8930e10a746ba0c7b22da0d131daf5ea76",
+      "match": {
+        "mode": "exact owner-workbook link to clear original; visually inspected: Pravotin Plus 30 capsules clear original owner-workbook pack; the only comparable capsule product; the other two Pravotin SKUs explicitly correspond to sachets; the workbook author already confirmed capsule identity",
+        "identityReferences": [
+          "https://www.lotusonline.com/ar/products/pravotin-plus-30-cap",
+          "https://drugs.doseshq.com/en/a-z/p/page/21",
+          "https://www.dawaagate.com/medicine/egy-tron-10-sachets"
+        ]
+      },
+      "resolution": [
+        750,
+        750
+      ]
     }
   ]
 }
