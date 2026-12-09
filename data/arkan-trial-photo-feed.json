@@ -4,9 +4,9 @@
   "approvedForProduction": false,
   "version": 2,
   "ambiguousLinksSkipped": 20,
-  "generatedAt": "2026-12-09T04:20:45.344Z",
+  "generatedAt": "2026-12-09T16:25:21.371Z",
   "catalogTotal": 4783,
-  "trialImages": 946,
+  "trialImages": 947,
   "notice": "UNVERIFIED IMAGES. Not for dispensing or identifying medicine. Never imported into approved pharmacy photo seeds.",
   "items": [
     {
@@ -9701,6 +9701,18 @@
       "source": "Azzam Pharmacy",
       "sourcePage": "https://azzampharmacy.com/products/lelipel-4-mg-14-sachets-8598",
       "title": "Lelipel  4 Mg  14 Sachets",
+      "status": "trial_unverified",
+      "catalogMatch": "not_visually_verified",
+      "rights": "source_rights_unconfirmed"
+    },
+    {
+      "id": "3596",
+      "name": "ليمتليس باور ماكس كبسول",
+      "category": "مكملات وفيتامينات",
+      "imageUrl": "https://images.openfoodfacts.org/images/products/622/301/248/0125/front_en.3.400.jpg",
+      "source": "world.openfoodfacts.org",
+      "sourcePage": "https://world.openfoodfacts.org/product/6223012480125",
+      "title": "Limitless Naturals Limitless Man Max",
       "status": "trial_unverified",
       "catalogMatch": "not_visually_verified",
       "rights": "source_rights_unconfirmed"
