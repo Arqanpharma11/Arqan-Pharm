@@ -2,18 +2,18 @@
  "format": "arkan-image-approval-worklist",
  "version": 1,
  "totalCatalogItems": 4218,
- "candidateItemsReviewed": 1332,
+ "candidateItemsReviewed": 1333,
  "metadataPassItemCount": 637,
  "status": "metadata_filtered_NOT_VISUALLY_APPROVED",
  "rejectionCounts": {
   "metadata_pass_needs_visual_review": 637,
   "modified_release_not_confirmed": 1,
-  "strength_or_stage_not_present_in_catalog": 965,
+  "strength_or_stage_not_present_in_catalog": 968,
   "strength_stage_or_pack_mismatch": 80,
   "previous_verified_listing_form_mismatch": 4,
   "dosage_form_mismatch": 12,
   "commercial_brand_mismatch": 117,
-  "english_trade_name_missing": 66,
+  "english_trade_name_missing": 64,
   "unconfirmed_trade_variant": 31
  },
  "instructions": "Open and inspect each surviving actual pack. Confirm trade name, strength, form, and pack count. Only then approve; the candidate title alone is not sufficient.",
@@ -2780,17 +2780,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Isis Pharma Teen Derm Hydra - 40ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Isis Pharma Teen Derm Gel - 150ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Isis Pharma Ruboril Expert SPF 50 + 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -2839,17 +2839,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Isis Pharma Teen Derm Hydra - 40ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Isis Pharma Teen Derm Gel - 150ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Isis Pharma Ruboril Expert SPF 50 + 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -3000,17 +3000,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Isis Pharma Teen Derm Hydra - 40ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Isis Pharma Teen Derm Gel - 150ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Isis Pharma Glyco A Post Peeling Cream - 40ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Isis Pharma Ruboril Expert SPF 50 + 40ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -7823,7 +7823,7 @@
      "reason": "english_trade_name_missing"
     },
     {
-     "title": "جهاز قياس ضغط الدم بيورير BM 28 مع محول كهرباء",
+     "title": "جهاز قياس ضغط الدم الرقمي بيورير BM 51",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     }
@@ -14433,6 +14433,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Sideral Active - 15 Sachets",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "SIDERAL ACTIVE 15 SACHETS",
      "source": "AlFouad Pharmacies",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -16139,17 +16144,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Vacation Niacinamide 10% Face Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16189,17 +16194,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Vacation Niacinamide 10% Face Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16214,17 +16219,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Vacation Niacinamide 10% Face Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16264,17 +16269,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Vacation Niacinamide 10% Face Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Vacation Aqua-Repair Micellar Water - 200ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -17603,6 +17608,21 @@
     {
      "title": "Ferrodep  Syrup  150 Ml",
      "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
+   "id": 2949,
+   "name": "فيروديب كبسول",
+   "englishName": "Ferrodep",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Ferrodep - 30 Capsules",
+     "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -21901,17 +21921,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Listerine Cool Mint Mouthwash - 100ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Listerine Fresh Burst Pocketmist Spray - 140 Mists Sprays",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Listerine Cool Mint Pocketmist - 2 Pack",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Listerine Fresh Burst Mouthwash - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -21926,17 +21946,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Listerine Cool Mint Mouthwash - 100ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Listerine Fresh Burst Pocketmist Spray - 140 Mists Sprays",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Listerine Cool Mint Pocketmist - 2 Pack",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Listerine Fresh Burst Mouthwash - 250ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -23292,11 +23312,6 @@
      "title": "موفليكس بلس جل – 100 جم",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
-    },
-    {
-     "title": "موفليكس جل دعم العناية اليومية – عرض",
-     "source": "AlFouad Pharmacies",
-     "reason": "english_trade_name_missing"
     }
    ]
   },
@@ -23310,11 +23325,6 @@
    "excluded": [
     {
      "title": "موفليكس بلس جل – 100 جم",
-     "source": "AlFouad Pharmacies",
-     "reason": "english_trade_name_missing"
-    },
-    {
-     "title": "موفليكس جل دعم العناية اليومية – عرض",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     }
@@ -25861,17 +25871,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Hepta Carbamide Twenty Cream 20% Urea - 50gm",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Hepta panthenol cream for face & body 50g",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -25901,6 +25911,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Hepta Carbamide Twenty Cream 20% Urea - 50gm",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Hepta Carbamide  50 Gm  Cream",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -25916,6 +25931,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Hepta Carbamide Twenty Cream 20% Urea - 50gm",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "HEPTA CARBAMIDE LOTION 120ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -25923,11 +25943,6 @@
     {
      "title": "HEPTA CARBAMIDE BODY WASH FOR DRY TO VERY DRY SKIN 300ML",
      "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Hepta Carbamide  50 Gm  Cream",
-     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
