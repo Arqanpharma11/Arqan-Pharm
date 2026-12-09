@@ -1,0 +1,2347 @@
+{
+  "sheet": "arqan-images-with-photos.xlsx",
+  "source": "Owner supplied file and corresponding image links",
+  "rule": "active missing ID, exact normalized catalog name and same photo as the supplied thumbnail, no known conflicting variant",
+  "publishedCandidates": [
+    {
+      "id": 94,
+      "name": "اتﻼثيون اقراص",
+      "path": "assets/owner-packs-20261209/94.svg",
+      "sourceUrl": "https://atlaspharma.org/wp-content/uploads/2026/11/Atlathione_3600-1024x1024.jpg",
+      "sourcePage": "https://atlaspharma.org/product/atlathione",
+      "rows": 2,
+      "photoHash": "51add5f7733cd1227ae95bb331785b2e385fa21c",
+      "bookThumbSha256": "6dec33a572bd7ba6bbc4908633012fbb05b00048defe4e62a0ba6b190e2d3e22",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.017
+      },
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": 144,
+      "name": "ار اكس جيل100 جرام س ق",
+      "path": "assets/owner-packs-20261209/144.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/54/54451de578c6921ee6821326bd70fe448850c4deea80b7b3cc7d07b388842fa0.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/rx-massage-100gm-gel",
+      "rows": 5,
+      "photoHash": "b06d832a353b3dbdf0b5b66db347fefe3ebe558e",
+      "bookThumbSha256": "750654f7761b83b88e16bc7ae6204ed5ef784b7284c9b883574edbed2479f713",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.02
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 148,
+      "name": "ار اكس- كريم",
+      "path": "assets/owner-packs-20261209/148.svg",
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0683/6971/1190/files/WhatsAppImage2026-02-23at9.43.43PM_8.jpg?v=1772584713",
+      "sourcePage": "https://kmtpharma.shop/products/rx-massage-cream",
+      "rows": 7,
+      "photoHash": "b5636970653ed8c239bdb26ec9b0e125b6aba4b2",
+      "bookThumbSha256": "6dfb385ee5ecb743474d1d2b31bd430c6383240c07de7d8221df8458cba78e60",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.006
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 197,
+      "name": "ازجو كﻼتنس قطره",
+      "path": "assets/owner-packs-20261209/197.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2024/09/azgoclatens-brimonidine-timolol-eye-drops-5ml.webp",
+      "sourcePage": "https://eldawaelmasry.com/product/azgoclatens-brimonidine-timolol-eye-drops-5ml-egypt-2026",
+      "rows": 8,
+      "photoHash": "37a02e70255dbb5d82b6db882c07204e333ab628",
+      "bookThumbSha256": "0a3d5fac6c76ed09042a85da2d4c6c2ce5b2544773c55c7bf1031ad43eda6392",
+      "match": {
+        "correlation": 0.996,
+        "error": 0.018
+      },
+      "resolution": [
+        642,
+        685
+      ]
+    },
+    {
+      "id": 236,
+      "name": "اسكو زنتال بديل ال سيفامول",
+      "path": "assets/owner-packs-20261209/236.svg",
+      "sourceUrl": "https://medizenegypt.net/wp-content/uploads/2023/02/ascozental.png",
+      "sourcePage": "https://medizenegypt.net/shop/ascozental/",
+      "rows": 10,
+      "photoHash": "742c59008c516189bc23f50ccaf662ccc282d72b",
+      "bookThumbSha256": "818c7be8d41bf43ad1ffc1bba764b69b1c7fd8fb659fad670782dd0be558451b",
+      "match": {
+        "correlation": 0.988,
+        "error": 0.034
+      },
+      "resolution": [
+        350,
+        489
+      ]
+    },
+    {
+      "id": 238,
+      "name": "اسكوسترين اقراص",
+      "path": "assets/owner-packs-20261209/238.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/e9/e969a4f0bedac888130cdba796c55211ecaad23cf83d198dacad853824d40db0.webp",
+      "sourcePage": "https://www.lotusonline.com/ar/products/ascocitrin-c-antioxidant-supplement",
+      "rows": 11,
+      "photoHash": "e12d07de0cc79842aa44f899ed5d06d25d805443",
+      "bookThumbSha256": "738fd51a2ee125ddd0bae41ee84edcff104d5f05276bcdfe1fd3272d04c8f4b2",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.023
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 455,
+      "name": "امبليكس سبراى مطهر",
+      "path": "assets/owner-packs-20261209/455.svg",
+      "sourceUrl": "https://cdn.dawaagate.com/images/medicines/umbilix-spray-70ml-4472-1b4ebb.webp",
+      "sourcePage": "https://www.dawaagate.com/medicine/umbilix-spray-70ml",
+      "rows": 19,
+      "photoHash": "1f2c238136bc0ab26b3c0a41aebca5f42c73cd7b",
+      "bookThumbSha256": "5b764c9238b897c520f78e85699aa215180cfabbe0ccab7c24750868b3f73a89",
+      "match": {
+        "correlation": 0.992,
+        "error": 0.028
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 537,
+      "name": "اندوفيت ايرون بلس ش س ق",
+      "path": "assets/owner-packs-20261209/537.svg",
+      "sourceUrl": "https://fra1.digitaloceanspaces.com/mokamelat/media/products/dbab881b-ee18-4fb4-a3a6-b54b8700b6ee.jpg",
+      "sourcePage": "https://drabuelnasr.com/en/products/5674-Andovit-Iron-Plus-100ml-Syrup",
+      "rows": 21,
+      "photoHash": "affd992ec1233290b09cb84c1ee80a56fe4b905e",
+      "bookThumbSha256": "3d6b27b0d5a562006ff5366b0a40c9bfc7f0a5293dd078f3d8b0212e40c7d8c7",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.005
+      },
+      "resolution": [
+        447,
+        447
+      ]
+    },
+    {
+      "id": 581,
+      "name": "او زد كريم",
+      "path": "assets/owner-packs-20261209/581.svg",
+      "sourceUrl": "https://prima-pharm.com/wp-content/uploads/2025/05/WhatsApp-Image-2026-07-01-at-3.40.01-PM.jpeg",
+      "sourcePage": "https://prima-pharm.com/product/%d9%83%d8%b1%d9%8a%d9%85-o-z-100-%d8%ac%d9%85",
+      "rows": 23,
+      "photoHash": "94f8329dba29b8618cc4a036233e34d6fee26943",
+      "bookThumbSha256": "244446996d0a438f9fe8a05f93c4d235c60c215fb0baa69766f9b53b0bee2351",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.007
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 583,
+      "name": "او زد لسيون س ج",
+      "path": "assets/owner-packs-20261209/583.svg",
+      "sourceUrl": "https://kholodelomda.com/wp-content/uploads/2024/04/o-z-topical-lotion-120ml-23922.jpg",
+      "sourcePage": "https://kholodelomda.com/product/o-z-topical-lotion-120ml",
+      "rows": 24,
+      "photoHash": "0d59f64ef894f78d6caa81ef50ff84b2aa23d503",
+      "bookThumbSha256": "07883a3cb0805b98870aac0ed1ba777b25247d661d59512d989017d1b19b1ee5",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.006
+      },
+      "resolution": [
+        474,
+        360
+      ]
+    },
+    {
+      "id": 848,
+      "name": "ايكﻼتريم كريم",
+      "path": "assets/owner-packs-20261209/848.svg",
+      "sourceUrl": "https://drahmedelezaby.com/wp-content/uploads/2025/04/Eclatrem-body-firming-cream.webp",
+      "sourcePage": "https://drahmedelezaby.com/product/eclatrem-body-firming-cream/",
+      "rows": 27,
+      "photoHash": "7b7354bc2d3fe343127ca376b01dd383d57373be",
+      "bookThumbSha256": "fa79db9f5ff6f828d6f83b22dcb00b2be31260646478af3579af95452a6c49ff",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.005
+      },
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": 883,
+      "name": "اينيرا اكياس س ج",
+      "path": "assets/owner-packs-20261209/883.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/72/72d32c3e7222761845e319728b6101872203e44a567e9bcd1dec07f5dac66e53.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/enera-8-36g-collagen-joint-support-supplement-sachets-orange-flavor-with-vitamin-c-e-calcium-special-offer",
+      "rows": 29,
+      "photoHash": "19cea80ca17bd1f78878c58471c740489be1f46e",
+      "bookThumbSha256": "58d34dcab1880573322a192d2638d89f88abbbf4b6787b95f360176c4b73e814",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.006
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 952,
+      "name": "باى كيتوجيسيك س ج81ج",
+      "path": "assets/owner-packs-20261209/952.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/f5/f582459a70806ff81cfa0c79afcebedfcacedda446570f6b74547e71149aa6f1.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/bi-ketogesic-150mg-30-tablet",
+      "rows": 33,
+      "photoHash": "8fb91a0371ead45ec2ccc1f500f289cd34c52678",
+      "bookThumbSha256": "4a63e1c30adeeb8982b185285d8c4fcc96a7d7b64245eac4f8fdde936209529d",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.006
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 956,
+      "name": "بايولجام60مجم 2 شريط",
+      "path": "assets/owner-packs-20261209/956.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/4e/4ef0f2d44c2997501ccee7ffa6614753dfdfd3c87e3df90f959fdb71ee29e2f8.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/biomed-biolegam-100mg-sildenafil-60mg-dapoxetine",
+      "rows": 34,
+      "photoHash": "ae119c6c3c812d4998d65af9567dee5cc842dc13",
+      "bookThumbSha256": "aa8ac4a78ab540d600b6a1a0172cf4a6841ccd045a125ec4660842ebbaf04ad1",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.003
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 1009,
+      "name": "بروفين فلو شراب25",
+      "path": "assets/owner-packs-20261209/1009.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/c9/c90fe3df1a42af8a7c4409bcef34abf600fa5ad3d7a34e261062e29a9d6d194a.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/brufen-flu-suspension-60ml",
+      "rows": 40,
+      "photoHash": "6109476b3e5c415cc92823c84c2e98bd8c7ea5ef",
+      "bookThumbSha256": "f085c5fa7c0766c651bb939dd42b8853f385ed2c1f90d970d696935401bc0a7c",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.009
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1149,
+      "name": "بونت ايف اقراص فيتامينات",
+      "path": "assets/owner-packs-20261209/1149.svg",
+      "sourceUrl": "https://drug-zoom.com/images/Zoom_Pics/64764.png",
+      "sourcePage": "https://drug-zoom.com/drug/62118/pont-eve-30-tablets",
+      "rows": 52,
+      "photoHash": "c52b760587fe457d89618f93675efece0e171d31",
+      "bookThumbSha256": "78a8b43beef5427366040b9b5c20b87cebeb9ef3cab66ac907b0b694872569a6",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.002
+      },
+      "resolution": [
+        554,
+        554
+      ]
+    },
+    {
+      "id": 1204,
+      "name": "بيجو نوز براند ايزوتونيك0.9",
+      "path": "assets/owner-packs-20261209/1204.svg",
+      "sourceUrl": "https://nourpharmacies.com/cdn/shop/files/product-image_7dc63fd3-7cea-4935-8ad6-815a8e7c8732.png?v=1796739709",
+      "sourcePage": "https://nourpharmacies.com/products/beegu-nose-brand-0-9-100ml-spray",
+      "rows": 59,
+      "photoHash": "3c4995ec6c63aab87e98f37f9529a23b1aca08c0",
+      "bookThumbSha256": "77f084aa5a7dcfe6819933d6e25399266ad3e45998d43ee74a59ef45f8534db8",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.006
+      },
+      "resolution": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "id": 1205,
+      "name": "بيجو نوز براند هايبر تونيك",
+      "path": "assets/owner-packs-20261209/1205.svg",
+      "sourceUrl": "https://nourpharmacies.com/cdn/shop/files/product-image_ef15949b-f3d5-4b95-88b8-ab8540cbb1f5.png?v=1796732255",
+      "sourcePage": "https://nourpharmacies.com/products/beegu-nose-hyper-tonic-2-3-spray-100ml",
+      "rows": 60,
+      "photoHash": "4799ba4ea40e28e3bcfabb1d12884a4e8d3358ff",
+      "bookThumbSha256": "fdc08ae5c35398e5847c9db53dd2c3630fdf522f06acdc015395f1d0b0dc9580",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.008
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1266,
+      "name": "بيميم120مل شراب",
+      "path": "assets/owner-packs-20261209/1266.svg",
+      "sourceUrl": "https://www.bwell-pharm.com/airo-assets/images/products/bemem",
+      "sourcePage": "https://bwell-pharm.com/api/brochures/bemem",
+      "rows": 66,
+      "photoHash": "590af7095329ece93b844f379c0371c6731f84bb",
+      "bookThumbSha256": "d571d95692464217acdc1345634e1d611e3b1e14f28eee9aa22c575fdbb5d10b",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.006
+      },
+      "resolution": [
+        900,
+        1200
+      ]
+    },
+    {
+      "id": 1276,
+      "name": "بيوتالاكس مساج جيل",
+      "path": "assets/owner-packs-20261209/1276.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1779437200.png",
+      "sourcePage": "https://dwaprices.com/med.php?id=31151",
+      "rows": 68,
+      "photoHash": "eb3d292eab9327449083fa97836275f5db15ca24",
+      "bookThumbSha256": "44413da595a2268521018ff77c201b22becbfcde681370e4d8409e2f729835c0",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.007
+      },
+      "resolution": [
+        341,
+        583
+      ]
+    },
+    {
+      "id": 1283,
+      "name": "بيودكس كريم",
+      "path": "assets/owner-packs-20261209/1283.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1777630749.png",
+      "sourcePage": "https://dwaprices.com/med.php?id=1536",
+      "rows": 69,
+      "photoHash": "aed669bb4871ed00212d300628e0097defa63f47",
+      "bookThumbSha256": "9f447cefb5ce5b69e002fa2fc3a82de65fcb7edc8a0944d7da6ebcac81b9fc4d",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.007
+      },
+      "resolution": [
+        249,
+        569
+      ]
+    },
+    {
+      "id": 1297,
+      "name": "تاداسيب20مج 4قرص",
+      "path": "assets/owner-packs-20261209/1297.svg",
+      "sourceUrl": "https://onemg.gumlet.io/l_watermark_346,w_480,h_480/a_ignore,w_480,h_480,c_fit,q_auto,f_auto/7b378ebd52354ae881a235b7cc805a1b.jpg",
+      "sourcePage": "https://www.1mg.com/drugs/tadacip-20-tablet-36043",
+      "rows": 72,
+      "photoHash": "cd8b3aa3eb20d71e092de514766fa62c893a57ae",
+      "bookThumbSha256": "7b330c3509a828db2810fcaaa57ccf6362e6f86adbb9e706edc9d2ebb1e9a128",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.01
+      },
+      "resolution": [
+        480,
+        299
+      ]
+    },
+    {
+      "id": 1298,
+      "name": "تادالاسيبى20 مج اقراص",
+      "path": "assets/owner-packs-20261209/1298.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/31/31842e1f21152522176a2ee6ff5b85533d1d3c2e52bad4de445dd984d82666a0.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/tadalasby-20mg-4-tab",
+      "rows": 73,
+      "photoHash": "63d2d094613e515633beabcc3195b046d06087f1",
+      "bookThumbSha256": "c6379dc56fc817658cd9c5df640bcf13202345db34d58bfbe25079d4ce0a7280",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.004
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 1303,
+      "name": "تادانيرف5 مجم",
+      "path": "assets/owner-packs-20261209/1303.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/32/329b242e9dabe1c5878f8d984b9fa025fb139527ea69defa19ce7ab84f4a4b4c.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/tadanerfi-5mg-tadalafil-oral-dissolvable-films-for-benign-prostatic-hyperplasia",
+      "rows": 75,
+      "photoHash": "48924d56730e47d541f74b4435b4eeca4b573e9d",
+      "bookThumbSha256": "ad7c0a691194ac6dc87be1073e170183f5d1b7e86574fe49f6b1ea098349f98d",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.003
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 1331,
+      "name": "تايكون كريم",
+      "path": "assets/owner-packs-20261209/1331.svg",
+      "sourceUrl": "https://www.rosheta.com/upload/ffc8ab8efd00807bd3037827cacb207943854ac76384b7fa23dfa5b5379e7f40.webp",
+      "sourcePage": "https://www.rosheta.com/en/4422/tiocon",
+      "rows": 77,
+      "photoHash": "0ef2e3455328b83338789e4d841fffb4da34dfbb",
+      "bookThumbSha256": "4e73f29f1d8ba4224ef19e616bfef50a7a571194f89567996783ee419e302400",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.007
+      },
+      "resolution": [
+        1011,
+        652
+      ]
+    },
+    {
+      "id": 1368,
+      "name": "تريباتنس40/10/12.5",
+      "path": "assets/owner-packs-20261209/1368.svg",
+      "sourceUrl": "https://nourpharmacies.com/cdn/shop/files/product-image_359a1e49-24f4-445b-83fd-150e717c58cb.png?v=1796736064",
+      "sourcePage": "https://nourpharmacies.com/products/tribatens-40-10-12-5mg-30tab",
+      "rows": 79,
+      "photoHash": "b16f51f81d2c6d485984cf6c6a99ebe54634fcc0",
+      "bookThumbSha256": "aa117e8e7167c882af1f9f7abd84f71cf1e06111e89c0d8a0629843bf231b856",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.006
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1378,
+      "name": "تريترون اقراص بديل فيروترون",
+      "path": "assets/owner-packs-20261209/1378.svg",
+      "sourceUrl": "https://souqaldawaa.com/wp-content/uploads/2020/11/1-5.jpg",
+      "sourcePage": "https://souqaldawaa.com/%D9%83%D8%A8%D8%B3%D9%88%D9%84%D8%A7%D8%AA-%D8%AA%D8%B1%D8%A7%D9%8A%D8%AA%D8%B1%D9%88%D9%86-tritron-%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A7%D9%84%D8%AD%D8%AF/",
+      "rows": 80,
+      "photoHash": "d0824d2877dc129219a51b9037eebb660568f5ce",
+      "bookThumbSha256": "51be31150d0d5489084590e71e1f3dc12c89f5b2df6952126ebd64b1f5a1d699",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.009
+      },
+      "resolution": [
+        1024,
+        794
+      ]
+    },
+    {
+      "id": 1411,
+      "name": "توب ريﻼكس كريم",
+      "path": "assets/owner-packs-20261209/1411.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1778096945.png",
+      "sourcePage": "https://dwaprices.com/med.php?id=31901",
+      "rows": 82,
+      "photoHash": "4e9413605cc74f97fbaf9e5290d1245b14c79089",
+      "bookThumbSha256": "20db25ac552966fdccbf343d2a3981301fbbae09b5ff1bf735a64c3b0b7289e7",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.008
+      },
+      "resolution": [
+        247,
+        872
+      ]
+    },
+    {
+      "id": 1414,
+      "name": "توب كلين اسبراى",
+      "path": "assets/owner-packs-20261209/1414.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1787838130.png",
+      "sourcePage": "https://dwaprices.com/med.php?id=28284",
+      "rows": 83,
+      "photoHash": "f6f6ce4c7470f5e9034c79f5b060157734df9b8d",
+      "bookThumbSha256": "122db2999fc195201f8a1111c358c9083d1e9cc4cf604144bf7966cedccba973",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.009
+      },
+      "resolution": [
+        175,
+        509
+      ]
+    },
+    {
+      "id": 1459,
+      "name": "توينزول يونى دوز",
+      "path": "assets/owner-packs-20261209/1459.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/cb/cb7c8f99b3e5a288a08969bec60330d55571d0a93bf1cf8f8aa063f832e11f4e.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/twinzol-unidose-eye-drop-30x0-2ml",
+      "rows": 87,
+      "photoHash": "be6db53eb872d010a6e6dda638c86627bfd87ff2",
+      "bookThumbSha256": "eac1e0048ddcbc3ac179f5294f33fd53150f19ae95e83cad6cd9d04d0918d85b",
+      "match": {
+        "correlation": 0.96,
+        "error": 0.059
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1626,
+      "name": "جلينوز جل",
+      "path": "assets/owner-packs-20261209/1626.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/46/469890d87f755ab4198a357fd6d401c21e57bd0efb3ec4dabd4e4fa40e4a705b.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/gelinose-nasal-gel-20gm",
+      "rows": 98,
+      "photoHash": "747bc4adeaa14ca5a3049a80a835d5395a858200",
+      "bookThumbSha256": "465ec8c7a86a782ddf6a0a8dca532836a861fe41beb374004880f1c6917a72ea",
+      "match": {
+        "correlation": 0.946,
+        "error": 0.09
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1682,
+      "name": "جينوترا600 لبوس",
+      "path": "assets/owner-packs-20261209/1682.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/24/243f71e8b5b5f4c18ace7bd8c23b6a6c8f8ad766a96137c742498f5e5462e24b.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/gynotra-600mg-3-vaginal-suppository",
+      "rows": 104,
+      "photoHash": "2e554c609ad75dd091b1d313bf0f7fd6088bc220",
+      "bookThumbSha256": "7ea9d1eb75f00988c6735eaefb3e643860d1261018378787a28bc109dd59ccb3",
+      "match": {
+        "correlation": 0.963,
+        "error": 0.053
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1755,
+      "name": "دايسينون امبوول",
+      "path": "assets/owner-packs-20261209/1755.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/30/308c26907c6eb0a4063ea40b67b6839c08243d2eb049356a80d44099566c6ef7.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/dicynone-250mg-ampoule-3x2ml",
+      "rows": 112,
+      "photoHash": "1250a056aa65fe91bf117be1c35c421fea94f177",
+      "bookThumbSha256": "abbf6179e3fa3ebdfeec23185c9932bafb6efb514c033cb5a59c055072d072e4",
+      "match": {
+        "correlation": 0.974,
+        "error": 0.064
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1786,
+      "name": "دورمانت محلول س ج",
+      "path": "assets/owner-packs-20261209/1786.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/f3/f372aff5cf24426e39ee62de7f93f4d852fc3a87825fe451542b2f6268d064c2.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/dormant-vaginal-douche-240ml",
+      "rows": 118,
+      "photoHash": "9362157a18b557545319d613395650a7cd4c778b",
+      "bookThumbSha256": "c199b84507194b8a6fdaeac9f6f07c74443c76e7227179ceea8a117f84da4708",
+      "match": {
+        "correlation": 0.955,
+        "error": 0.083
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1851,
+      "name": "دى ديب فيتامين دى3 نقط 15 مل",
+      "path": "assets/owner-packs-20261209/1851.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/ec/ecd25bae4e9ce30620781579152a39937ac722b7fbb124295a682973ec4512fd.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/d-dep-10mcg-vitamin-d3-oral-supplement-drops-with-vitamin-k2-dha-gluten-free-lactose-free-15-ml",
+      "rows": 125,
+      "photoHash": "2a2b261bcc10e3fe3bb649b9d37a3a1b22f9e8f2",
+      "bookThumbSha256": "b6dd097ca4bbdd80ea418ff271dbf6067a7dbb8a5b2b3e1ef08d783c5686fc10",
+      "match": {
+        "correlation": 0.963,
+        "error": 0.08
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 1907,
+      "name": "ديسبريلوون - و د20 مجم 30 ق",
+      "path": "assets/owner-packs-20261209/1907.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/b6/b63d5f722b077096a949a8fe1edcb3cc7b0d848da98a7a3840d7a0a605c63015.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/disprelone-od-20mg-30-oro-dispersible-tablet",
+      "rows": 128,
+      "photoHash": "e2adc7c487b322ed16909122e3dce3944e3b342e",
+      "bookThumbSha256": "3224fd1ce6ef71acc03e47e91a7fbfe10d298417627c0330b83d4202700d3ba5",
+      "match": {
+        "correlation": 0.986,
+        "error": 0.043
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1922,
+      "name": "ديكساتوبرين قطره37 جديد",
+      "path": "assets/owner-packs-20261209/1922.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/67/67c94d0e10397220aaa72af2dafdf035749c7c93d521b121d6d85ce5ebd5ee79.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/dexatobrin-eye-drop-5ml",
+      "rows": 129,
+      "photoHash": "e064e1a5ff696231b62b959e8d51c82bd154c863",
+      "bookThumbSha256": "741d76e67fa3fca21434a611c6d41bed09d38bd22d400737548408ad533dd4f3",
+      "match": {
+        "correlation": 0.956,
+        "error": 0.05
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1936,
+      "name": "ديكسيفيت اقراص",
+      "path": "assets/owner-packs-20261209/1936.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/94/947b702b049b4b761d613bf0d78a23c81a478c871aaf9d0676bab67ccbbb1a75.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/dixvit-10-000-iu-vitamin-d3-immune-system-muscle-function-bones-support-supplement",
+      "rows": 130,
+      "photoHash": "755e0cc04c90d3e8db8d10523e6098b358eb7de2",
+      "bookThumbSha256": "2204d0c8f43bf9a8261f8b97dc8b91311733a5696abb5bfa8c707b71c93b3f33",
+      "match": {
+        "correlation": 0.932,
+        "error": 0.087
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 1944,
+      "name": "ديكلوفين بلس قرص",
+      "path": "assets/owner-packs-20261209/1944.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/df/dfaeae8fd5471eba0c7520e514802b7df914429fa5ed04cd760735b5c6232419.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/declophen-plus-30-capsule",
+      "rows": 131,
+      "photoHash": "514025bb2ec9d97d572d206826c09fd1d04c2477",
+      "bookThumbSha256": "e7bd6902cb45d43395d42ba602febf91092cefc79e9c1bb9881c13ce753d99c5",
+      "match": {
+        "correlation": 0.979,
+        "error": 0.048
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 1976,
+      "name": "ديى ديب10000",
+      "path": "assets/owner-packs-20261209/1976.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2026/01/d-dep-10000-iu-30-capsules.jpg",
+      "sourcePage": "eldawaelmasry.com | https://eldawaelmasry.com/product/%d8%af%d9%8a-%d8%af%d9%8a%d8%a8-10000-%d9%88%d8%ad%d8%af%d8%a9",
+      "rows": 137,
+      "photoHash": "f90a34c442d508af21a94a4444de8ce575f3c245",
+      "bookThumbSha256": "cc374a87248aaefdc07c535fb717d9df3e25438a19fb06984a5b3de98d65e025",
+      "match": {
+        "correlation": 0.964,
+        "error": 0.075
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2032,
+      "name": "روكسوجيسك كبسول",
+      "path": "assets/owner-packs-20261209/2032.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/ed/ed978e400a55b3e336229fad397a3d8b68e2ad34a8e79c25866b53c650d129e1.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/roxogesic-60mg-20-tablets",
+      "rows": 140,
+      "photoHash": "40b0ae726912d38471a196605f206fe4da422ad7",
+      "bookThumbSha256": "360a9f4c65d9fa7147c7453e99cc8a269a5d84814604af355b64d7f14cc50bd8",
+      "match": {
+        "correlation": 0.955,
+        "error": 0.087
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2036,
+      "name": "روماكسيماب90 مجم",
+      "path": "assets/owner-packs-20261209/2036.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/fa/fa9873d1ccce324ccf1a0bdc0b44d6852a5e289418b8108ec352112706ff11f7.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/rumaximap-90mg-30-film-coated-tablet",
+      "rows": 141,
+      "photoHash": "6b7305f3fb49c5d8a0f311c67418e9ed0735ad03",
+      "bookThumbSha256": "ef4da46345fdc12f995ca1c888d75010131e51d6a85b8d3a12836442389f47c5",
+      "match": {
+        "correlation": 0.967,
+        "error": 0.055
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2091,
+      "name": "ريﻼكومب مساج جيل ج/باكت72",
+      "path": "assets/owner-packs-20261209/2091.svg",
+      "sourceUrl": "https://almohamdypharmacy.com/wp-content/uploads/2026/07/Gemini_Generated_Image_3u9djj3u9djj3u9d.png",
+      "sourcePage": "almohamdypharmacy.com | https://almohamdypharmacy.com/product/%d8%b1%d9%8a%d9%84%d8%a7%d9%83%d9%85%d8%a8-%d8%ac%d9%84-%d9%85%d8%b3%d8%a7%d8%ac-100-%d8%ac%d9%85-%d9%84%d8%aa%d8%ae%d9%81%d9%8a%d9%81-%d8%a2%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%b9%d8%b6%d9%84%d8%a7",
+      "rows": 145,
+      "photoHash": "e2754248ca99684f0cff806cfce38026ea808bc5",
+      "bookThumbSha256": "758f56aab1da475abe2de142014330a5c3ea001436752128eec3361b15f494cd",
+      "match": {
+        "correlation": 0.955,
+        "error": 0.041
+      },
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": 2195,
+      "name": "زيلون عادى شراب باكو25",
+      "path": "assets/owner-packs-20261209/2195.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/6a/6ab6a2d858384861cf008a42107822c2e7e44400600b4e97fff02e67561a643e.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/xilone-5mg-5ml-syrup-100ml",
+      "rows": 155,
+      "photoHash": "4e704c76cc6bfcad82234d80181444b4ed646a29",
+      "bookThumbSha256": "91f54c674ee11920e49b8cc97e74058f44be03abd0c987583a4bb1a5137ca860",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.013
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2203,
+      "name": "سات كريم",
+      "path": "assets/owner-packs-20261209/2203.svg",
+      "sourceUrl": "https://beseha.com/wp-content/uploads/beseha-performance/images/95eb9eb8f805e3621c60b514d6f13d9cf2e9288296567f0387313377a891afe4-q82.webp?v=1789186848",
+      "sourcePage": "https://beseha.com/ar/product/%d8%b3%d8%a7%d8%aa-%d9%83%d8%b1%d9%8a%d9%85-50-%d8%ac%d9%85-%d9%83%d8%b1%d9%8a%d9%85-%d8%ad%d9%85%d8%b6-%d8%a7%d9%84%d8%b3%d8%a7%d9%84%d9%8a%d8%b3%d9%8a%d9%84%d9%8a%d9%83-%d9%84%d8%aa%d9%82%d8%b4",
+      "rows": 156,
+      "photoHash": "5b16384ad7de48e0fea6d17de65c4c7473175274",
+      "bookThumbSha256": "f7f77ab273899a727fc0fd89779fdd52a065b088a2b9f99b7f2edb066b07b327",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.009
+      },
+      "resolution": [
+        768,
+        768
+      ]
+    },
+    {
+      "id": 2207,
+      "name": "سافيبليد500 اقراص",
+      "path": "assets/owner-packs-20261209/2207.svg",
+      "sourceUrl": "https://magdyelhaddad.com/magdy-pharmacy-app-screen.png",
+      "sourcePage": "https://magdyelhaddad.com/ar/products/%D8%B3%D8%A7%D9%81%D9%8A%D8%A8%D9%84%D9%8A%D8%AF500%D9%85%D8%AC%D9%8520%D9%82%D8%B1%D8%B5-%D8%AC-63532",
+      "rows": 157,
+      "photoHash": "1c6573528a77199b1c689acdcdc979b875b1dbbf",
+      "bookThumbSha256": "6987a951ec99eeff4768cefcde314808fa994bd2a4ffe36d14f7ca4edac477e0",
+      "match": {
+        "correlation": 0.996,
+        "error": 0.017
+      },
+      "resolution": [
+        480,
+        1024
+      ]
+    },
+    {
+      "id": 2214,
+      "name": "سالجى كريم جديد",
+      "path": "assets/owner-packs-20261209/2214.svg",
+      "sourceUrl": "https://octabiotic.com/wp-content/uploads/2026/01/Salgy@4x-100-2048x2048.jpg",
+      "sourcePage": "https://octabiotic.com/product/salgy-cream",
+      "rows": 159,
+      "photoHash": "faa62dacc69b66a0227854e5f162f914f239b1f0",
+      "bookThumbSha256": "f015e92b24e52ef53605047c143ac28ab8189248c626bbae60d39081518f6f62",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.013
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2217,
+      "name": "ساليتروكسيب90مجم اقراص",
+      "path": "assets/owner-packs-20261209/2217.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1784568777.png",
+      "sourcePage": "https://dwaprices.com/med.php?id=4656",
+      "rows": 161,
+      "photoHash": "baec9c905852e2021e2ce19eb22185835c730d9e",
+      "bookThumbSha256": "8ac5db16c268c28c490759facf9969212c28f1d32baa558d6025e5f02f482b06",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.012
+      },
+      "resolution": [
+        362,
+        274
+      ]
+    },
+    {
+      "id": 2238,
+      "name": "ساين اب شراب باكو25",
+      "path": "assets/owner-packs-20261209/2238.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/45/457f853f0b82cbca9eeaf0cbb730dc45f87d70bef0693366020bbd27ced22706.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/sine-up-syrup-120ml",
+      "rows": 163,
+      "photoHash": "5fec8079a2fd5c0c8c0fa770d5bcfb152e990304",
+      "bookThumbSha256": "2aac7569fbd43f76c0725a6b9a15b39fe318aca2c1d571717bb0711e8788a59c",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.012
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2249,
+      "name": "سبازيولانز62.5 فيلم",
+      "path": "assets/owner-packs-20261209/2249.svg",
+      "sourceUrl": "https://drugs.doseshq.com/_next/image?url=https%3A%2F%2Fdose-images.doseshq.com%2F317b10ec-1b20-42d1-a96b-0a21c7bc4388.png&w=384&q=75",
+      "sourcePage": "https://drugs.doseshq.com/ar/drugs/2a53698f-4339-421b-8086-024d14b4fe3c/%D8%B3%D8%A8%D8%A7%D8%B2%D9%8A%D9%88%D9%84%D8%A7%D9%86%D8%B3-62-5%D9%85%D8%AC%D9%85-20-%D8%B4%D8%B1%D9%8A%D8%AD%D8%A9-%D8%B0%D8%A7%D8%A6%D8%A8%D8%A9-%D8%A8%D8%A7%D9%84%D9%81%D9%85",
+      "rows": 164,
+      "photoHash": "e96ca8fdef1abdb3fbcd98bc3bc7b98715787f5a",
+      "bookThumbSha256": "213873afba54d776d050d6934314b0d8255e06124982c1960ab629073508a08c",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.015
+      },
+      "resolution": [
+        339,
+        501
+      ]
+    },
+    {
+      "id": 2254,
+      "name": "سبترين اقراص",
+      "path": "assets/owner-packs-20261209/2254.svg",
+      "sourceUrl": "https://magdyelhaddad.com/_next/image?url=https%3A%2F%2Fapi.magdyelhaddad.com%2Fuploads%2Fc5a43929-d3d7-4545-a7d2-12a001d9e4fb.webp&w=3840&q=75",
+      "sourcePage": "https://magdyelhaddad.com/ar/products/%D8%B3%D8%A8%D8%AA%D8%B1%D9%8A%D9%86-%D9%850-%D9%82%D9%88%D8%A9-10-%D8%A7%D9%82%D8%B1%D8%A7%D8%B5-45695",
+      "rows": 165,
+      "photoHash": "4a9a33d7f9dd72dbbca26bf867aa839506b99d45",
+      "bookThumbSha256": "b3de3c04d72dd9b89419c8b0cc78baef9abc284d2a8f00217c60b1ab24eaf6d6",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.008
+      },
+      "resolution": [
+        300,
+        300
+      ]
+    },
+    {
+      "id": 2308,
+      "name": "ستيبس اقراص شيكولاتة",
+      "path": "assets/owner-packs-20261209/2308.svg",
+      "sourceUrl": "https://drugs.doseshq.com/_next/image?url=https%3A%2F%2Fdose-images.doseshq.com%2F78bed04e-352e-45ca-ac30-e82a47bd1e77.png&w=384&q=75",
+      "sourcePage": "https://drugs.doseshq.com/ar/drugs/1c3707b4-72e3-47e4-ab39-b11f045a56bc/%D8%B3%D8%AA%D9%8A%D8%A8%D8%B3-%D9%83%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%85-20-%D9%82%D8%B1%D8%B5",
+      "rows": 172,
+      "photoHash": "bed875b63f545179751f5073120d5e2fe72d3f1c",
+      "bookThumbSha256": "1c0fbcdb445202b8cc38f3d2d2b1137d18e96b1443f830e49ab82f677f7336df",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.013
+      },
+      "resolution": [
+        368,
+        543
+      ]
+    },
+    {
+      "id": 2326,
+      "name": "سرنجات انسولين الدوليه بالكيس",
+      "path": "assets/owner-packs-20261209/2326.svg",
+      "sourceUrl": "https://style-healthy.com/wp-content/uploads/2026/08/D8ACD988D8A7D986D8AAD98A-D981D8ADD8B5-D8B4D981D8A7D981-D8AED981D98AD981-300x300-1.jpg",
+      "sourcePage": "https://style-healthy.com/product/%d8%b3%d8%b1%d9%86%d8%ac%d8%a7%d8%aa-%d8%a7%d9%86%d8%b3%d9%88%d9%84%d9%8a%d9%86-%d8%a7%d9%84%d8%af%d9%88%d9%84%d9%8a%d8%a9-%d9%a1%d9%a0-%d9%82%d8%b7%d8%b9",
+      "rows": 174,
+      "photoHash": "9bc69eb0f8851c1815d889d59067a0bda8728c08",
+      "bookThumbSha256": "60f9b89e82b3a46432c26a0b8510cddb9f67021caf8ceae1e8f4d056c611cd69",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.009
+      },
+      "resolution": [
+        300,
+        300
+      ]
+    },
+    {
+      "id": 2379,
+      "name": "سورتى20 قطع حديد",
+      "path": "assets/owner-packs-20261209/2379.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1740598713.png",
+      "sourcePage": "https://dwaprices.com/indications.php?id=27311",
+      "rows": 177,
+      "photoHash": "5d67014b4d3a6de518c3ec2a4b5339f88abbfc6c",
+      "bookThumbSha256": "f3b8c8411cb5b958c5c8103192c567224b71a38841acb83eb06b7d01fc7967af",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.013
+      },
+      "resolution": [
+        365,
+        618
+      ]
+    },
+    {
+      "id": 2390,
+      "name": "سوكابريسكام10/2.5/10 اقراص",
+      "path": "assets/owner-packs-20261209/2390.svg",
+      "sourceUrl": "https://drugs.doseshq.com/_next/image?url=https%3A%2F%2Fdose-images.doseshq.com%2F4d8c2213-1b2d-49db-a055-c88f59922605.png&w=384&q=75",
+      "sourcePage": "https://drugs.doseshq.com/ar/drugs/88b329b8-660c-4d8a-9fc4-39758043e3c6/%D8%B3%D9%88%D9%83%D8%A7%D8%A8%D8%B1%D9%8A%D9%83%D8%B3%D8%A7%D9%85-10%D9%85%D8%AC%D9%85-2-5%D9%85%D8%AC%D9%85-10%D9%85%D8%AC%D9%85-30-%D9%82%D8%B1%D8%B5",
+      "rows": 178,
+      "photoHash": "909fdd1e73b06233a6025be31568f227b8261420",
+      "bookThumbSha256": "6a814790b24acf78b508269c1f02667db578bd9cac7768338cefff0fe48665f9",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.011
+      },
+      "resolution": [
+        384,
+        311
+      ]
+    },
+    {
+      "id": 2393,
+      "name": "سولباسيف1500 امبول",
+      "path": "assets/owner-packs-20261209/2393.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/4b/4bcd6b07c1565a11b3e8451170f893a5f6a69c1962121342d200689d75263bf9.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/sulbacef-1500mg-1-vial",
+      "rows": 179,
+      "photoHash": "f8b662f79d1ee64a52d270eeae3bf896f12946c5",
+      "bookThumbSha256": "dc5425adc81adc8292959f29d76013fb491f9aea5ae8c197acd2027d0e53b1b8",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.016
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2406,
+      "name": "سومازينا سوبرا اقراص",
+      "path": "assets/owner-packs-20261209/2406.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/fb/fbf208ca0d171a5869fbad5b82e5d13b07303f3a9a90f24a93f429857f36bd0b.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/somazina-supra-500mg-20-cap",
+      "rows": 183,
+      "photoHash": "29425e9e35c23677b64c309ce6f11d47a59feca7",
+      "bookThumbSha256": "a36d954575671b76bf2a907e2bca225ccbed4577e6f29c666f7dd724fa12e33e",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.008
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 2470,
+      "name": "سيجما تريبزيم اقراص",
+      "path": "assets/owner-packs-20261209/2470.svg",
+      "sourceUrl": "https://drugs.doseshq.com/_next/image?url=https%3A%2F%2Fdose-images.doseshq.com%2F7654014c-5f06-46ab-b0a6-ef995c13fc4a.png&w=384&q=75",
+      "sourcePage": "https://drugs.doseshq.com/ar/drugs/1dc233a5-787d-4703-b9aa-5b07be9947c5/%D8%B3%D9%8A%D8%AC%D9%85%D8%A7-%D8%AA%D8%B1%D9%8A%D8%A8%D8%B2%D9%8A%D9%85-20-%D9%82%D8%B1%D8%B5",
+      "rows": 185,
+      "photoHash": "86ed26be0642b04dbfdc34cb1824e496fe5bdfa2",
+      "bookThumbSha256": "aa44b6affd6f0733e513daed11c59a8d76733cc53fe83935eeb687e7a36edcbf",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.014
+      },
+      "resolution": [
+        363,
+        663
+      ]
+    },
+    {
+      "id": 2479,
+      "name": "سيدوبروكت لبوس",
+      "path": "assets/owner-packs-20261209/2479.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/cd/cd33d0750dceac08b8de232bc3f11888c6c0bc86abb3c71e041ed35d1a8afde7.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/sediproct-6-suppository",
+      "rows": 187,
+      "photoHash": "b14a60c4880bd143fc7ea5bb8727bd7b1ef528d7",
+      "bookThumbSha256": "a3f2d6c8b3cd1c66d3325c8476ce7119e8b75eef525bcaa3466617c418968fd1",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.008
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2481,
+      "name": "سيدوفاج50 شريط",
+      "path": "assets/owner-packs-20261209/2481.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2026/10/cidophage-500-metformin-carton.webp",
+      "sourcePage": "https://eldawaelmasry.com/product/%d8%b3%d9%8a%d8%af%d9%88%d9%81%d8%a7%d8%ac-500-1-%d8%b4%d8%b1%d9%8a%d8%b7",
+      "rows": 188,
+      "photoHash": "1c419c4f5c2c5015b48e81bb68943db6092721b0",
+      "bookThumbSha256": "3d19e5aa4826fc871436411485cd7f941e1e6aeb3f45cbb6d6e18e8526f01eaf",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.011
+      },
+      "resolution": [
+        1200,
+        776
+      ]
+    },
+    {
+      "id": 2491,
+      "name": "سيرفيتام اقراص",
+      "path": "assets/owner-packs-20261209/2491.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/38/383adbe4f0706795cf1747bcc7963afe8a40c7513115f8ef4ad7b75ebb4da3b6.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/cervitam-20-capsule",
+      "rows": 190,
+      "photoHash": "71ddeafdc9f7058942a9525c86fc926b4673d784",
+      "bookThumbSha256": "a9a6ab2e485cb3a54405689b0f5abd43b77c8ceb536789c7e42066353e6562e6",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.011
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2495,
+      "name": "سيرفيتولكا بلس5/500",
+      "path": "assets/owner-packs-20261209/2495.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/4f/4fe4f2b5c420e398b3f19b6fd6631e6d62fbbd9aefd756ac9d0494c9ad420af4.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/cervetolka-plus-500mg-citicoline-50mg-tyrosine-normal-brain-function-support-supplement",
+      "rows": 192,
+      "photoHash": "6c907f1963268a4f761e4e56f864fa27babad29b",
+      "bookThumbSha256": "a4bc8dbc776061b6318b390b88ebb166225f60504e10dd62b7e6a282cc8aaf92",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.01
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 2514,
+      "name": "سيريﻼك عسل صغير ك40",
+      "path": "assets/owner-packs-20261209/2514.svg",
+      "sourceUrl": "https://ucpksa.com/wp-content/uploads/2025/09/934.jpg",
+      "sourcePage": "https://ucpksa.com/ar/shop/cerelac-honey-400gm",
+      "rows": 195,
+      "photoHash": "710edf506febc848bf87e35e930a01681e881b3e",
+      "bookThumbSha256": "603b4af340e6e09e4a595f567ccaf7398f87f2f7f8490765f74ba57416fa9fde",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.014
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2579,
+      "name": "سيلدوكير8مجم اقراص",
+      "path": "assets/owner-packs-20261209/2579.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2026/02/سيلوكير.webp",
+      "sourcePage": "https://eldawaelmasry.com/product/%d8%b3%d9%8a%d9%84%d8%af%d9%88%d9%83%d9%8a%d8%b1-8-%d9%85%d8%ac-%d8%a7%d9%82%d8%b1%d8%a7%d8%b5",
+      "rows": 198,
+      "photoHash": "655187a157d5fd00f5a659262db538ccf403f658",
+      "bookThumbSha256": "5fbfd778cfa44f623c9fe61f3129185a3500f2b4e4004b696f592481d030478d",
+      "match": {
+        "correlation": 0.992,
+        "error": 0.011
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 2604,
+      "name": "سيمباكت كاربون س210ج",
+      "path": "assets/owner-packs-20261209/2604.svg",
+      "sourceUrl": "https://symmetrypharm.com/wp-content/uploads/2026/02/2-1.png",
+      "sourcePage": "https://symmetrypharm.com/ar/product/%d8%b3%d9%8a%d9%85%d8%a8%d8%a7%d9%83%d8%aa-%d9%83%d8%a7%d8%b1%d8%a8%d9%88%d9%86",
+      "rows": 201,
+      "photoHash": "0713f62e463e40fa9fc8ede160d9865f83ca187f",
+      "bookThumbSha256": "1d280bb3f443e42bb7dbb6aab0dd70d59aa89c645c38e628c85c0b4715976bfb",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.007
+      },
+      "resolution": [
+        1000,
+        1200
+      ]
+    },
+    {
+      "id": 2624,
+      "name": "سينكولين بلس20ك",
+      "path": "assets/owner-packs-20261209/2624.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2024/09/cyncholine-plus-20-capsules-mepaco-ghanem.webp",
+      "sourcePage": "https://eldawaelmasry.com/product/%d8%b3%d8%b9%d8%b1-%d8%b3%d9%8a%d9%86%d9%83%d9%88%d9%84%d9%8a%d9%86-%d8%a8%d9%84%d8%b3-20-%d9%83%d8%a8%d8%b3%d9%88%d9%84%d8%a9",
+      "rows": 203,
+      "photoHash": "cde4140184948d8fd85b57d9939316ba86be03a9",
+      "bookThumbSha256": "ab87cdf999b0df525c877c7f0582d41c43156075f28a841c439d452ac8350e5b",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.009
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 2632,
+      "name": "سينوزيم30قرص/باكت 270",
+      "path": "assets/owner-packs-20261209/2632.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1780929270.png",
+      "sourcePage": "https://dwaprices.com/med.php?id=15385",
+      "rows": 204,
+      "photoHash": "a3c0756f35ddc109e7f049fd64869d9b44abbc11",
+      "bookThumbSha256": "270ae768bf19076d4380f0a67e9aa213fb687648cef027bf4cfb9b0c9940da3b",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.012
+      },
+      "resolution": [
+        322,
+        257
+      ]
+    },
+    {
+      "id": 2647,
+      "name": "شاركول اقراص فحم",
+      "path": "assets/owner-packs-20261209/2647.svg",
+      "sourceUrl": "https://octabiotic.com/wp-content/uploads/2025/08/Charcoal@4x-100-2048x2048.jpg",
+      "sourcePage": "https://octabiotic.com/product/%d8%b4%d8%a7%d8%b1%d9%83%d9%88%d9%84",
+      "rows": 205,
+      "photoHash": "ef1e7a3278a992be42678506bcd8e154a849b0f3",
+      "bookThumbSha256": "b1623739afcf36941608d6bbb773c7d99b79878da369507412144e70ea2d198f",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.012
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2658,
+      "name": "شانسى اقراص مكمل غذائى",
+      "path": "assets/owner-packs-20261209/2658.svg",
+      "sourceUrl": "https://drugs.doseshq.com/_next/image?url=https%3A%2F%2Fdose-images.doseshq.com%2Fdf683edb-5739-4c6a-87f6-9174737136e5.jpg&w=384&q=75",
+      "sourcePage": "https://drugs.doseshq.com/ar/drugs/17be602f-e109-4bb6-a177-706069763164/%D8%B4%D8%A7%D9%86%D8%B3%D9%8A-30-%D9%82%D8%B1%D8%B5-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%84%D8%B3%D8%A7%D9%86",
+      "rows": 207,
+      "photoHash": "b17158b3b04eb60efecd8181924650991a64ecf3",
+      "bookThumbSha256": "900ad267c1e94df36605f3a97034555ff626d941f5bdedcf98481e06a5cbec9a",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.01
+      },
+      "resolution": [
+        384,
+        683
+      ]
+    },
+    {
+      "id": 2667,
+      "name": "شوكو مونستر حديد وكالسيوم",
+      "path": "assets/owner-packs-20261209/2667.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1782490576.png",
+      "sourcePage": "https://dwaprices.com/indications.php?id=16256",
+      "rows": 210,
+      "photoHash": "ae24f3146f484341b69c5935ad774f53cbf0378b",
+      "bookThumbSha256": "9985b6de574d3cb1253bf21d9749d218dbd224c5d476aadd714b6e412cb40a21",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.01
+      },
+      "resolution": [
+        438,
+        461
+      ]
+    },
+    {
+      "id": 2669,
+      "name": "شيتوكال اقراص",
+      "path": "assets/owner-packs-20261209/2669.svg",
+      "sourceUrl": "https://souqaldawaa.com/wp-content/uploads/2018/09/unnamed-file-1.jpg",
+      "sourcePage": "https://souqaldawaa.com/%d8%b4%d9%8a%d8%aa%d9%88%d9%83%d8%a7%d9%84-%d9%85%d9%83%d9%85%d9%84-%d8%ba%d8%b0%d8%a7%d8%a6%d9%89-%d9%8a%d8%b3%d8%aa%d8%ae%d8%af%d9%85-%d8%a3%d8%ab%d9%86%d8%a7%d8%a1-%d8%a8%d8%b1%d8%a7%d9%85%d8%ac/",
+      "rows": 211,
+      "photoHash": "ccb26be157a23ad2b4a954e9dea51abcffb07348",
+      "bookThumbSha256": "d4116050ebb8a9d1357f0ea0878cc2ef831c73c1ae7fd057ecba55594589fefb",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.016
+      },
+      "resolution": [
+        479,
+        320
+      ]
+    },
+    {
+      "id": 2675,
+      "name": "صفا كريم بديل ميبو كريم",
+      "path": "assets/owner-packs-20261209/2675.svg",
+      "sourceUrl": "https://elsaeedpharmacyeg.com/wp-content/uploads/2025/06/SAFARI-CHERRY-SOOTHER-6-12M.webp",
+      "sourcePage": "https://elsaeedpharmacyeg.com/product/safa-soothing-cream-50gm",
+      "rows": 212,
+      "photoHash": "762a66b167d6e53cee9c83e4d288d2f58e714124",
+      "bookThumbSha256": "1c11965d34a597b502bb1ac316f772ad62014db19bd4effebd252f142aa13b8c",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.01
+      },
+      "resolution": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": 2701,
+      "name": "فارما اكتيف سبراى",
+      "path": "assets/owner-packs-20261209/2701.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/71/711f14d1893c5f3f6362c6e92f46a62e0ddf8d45c54303ed9bc98eb69436c805.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/farmactive-silver-powdered-spray-125ml",
+      "rows": 214,
+      "photoHash": "e7856b06d3075e7eca08a8128d79defee29b0ddf",
+      "bookThumbSha256": "57c9eff7e43cc2c66ff5c15c4fab1646f67220a427e807aa5fd99842b642cc6d",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.007
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2762,
+      "name": "فايسيد لوسيون60 مل",
+      "path": "assets/owner-packs-20261209/2762.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1778504950.png",
+      "sourcePage": "https://dwaprices.com/aorder.php?id=18885",
+      "rows": 216,
+      "photoHash": "c92dcdbb000536185a89db486f67c4d4026f5f49",
+      "bookThumbSha256": "2f882b81ce81a0cdf329bd7ad4bed49d9625f66c17070ebdc08ba61d63a39a2b",
+      "match": {
+        "correlation": 0.996,
+        "error": 0.016
+      },
+      "resolution": [
+        345,
+        627
+      ]
+    },
+    {
+      "id": 2798,
+      "name": "فﻼميفاست كبسول",
+      "path": "assets/owner-packs-20261209/2798.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/17/17b9a27e63facd3ca5dbbc434a83d6cacdab9245067d914260916da4de298d0b.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/flamifast-50mg-30-tablet",
+      "rows": 217,
+      "photoHash": "95e931335d54cc5351a8651245a503193694fe33",
+      "bookThumbSha256": "e1630186ec2e18958ec51cbb7dc5e0c0daa8910a9d8980f7098fc840103ad143",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.013
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2808,
+      "name": "فلورودام اسبراى للفم",
+      "path": "assets/owner-packs-20261209/2808.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1780328588.png",
+      "sourcePage": "https://dwaprices.com/indications.php?id=30555",
+      "rows": 218,
+      "photoHash": "595308045203035417ce7e02baf70127a6738193",
+      "bookThumbSha256": "535dd43e77d510bdb8c0b69c7bfeb789a27f7eade65476d819ef002e44f8be7d",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.019
+      },
+      "resolution": [
+        293,
+        737
+      ]
+    },
+    {
+      "id": 2820,
+      "name": "فليبوفينال جيل بديل ريباريل ابيكو",
+      "path": "assets/owner-packs-20261209/2820.svg",
+      "sourceUrl": "https://drugs.doseshq.com/_next/image?url=https%3A%2F%2Fdose-images.doseshq.com%2F52416e0e-484f-4713-a1d5-8ed1351be3c8.jpg&w=384&q=75",
+      "sourcePage": "https://drugs.doseshq.com/ar/drugs/35b2cd29-d662-461d-8a6f-86039ee59fd9/%D9%81%D9%84%D9%8A%D8%A8%D9%88%D9%81%D9%8A%D9%86%D8%A7%D9%84-%D8%AC%D9%84-40-%D8%AC%D9%85",
+      "rows": 219,
+      "photoHash": "777e59e9096646e94a3e4fb471bf334c8b908d36",
+      "bookThumbSha256": "5abda285415debef81ea0ed49981b0cc6a556f24a296f1d56536cba8585da8cb",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.009
+      },
+      "resolution": [
+        384,
+        288
+      ]
+    },
+    {
+      "id": 2857,
+      "name": "فورماهال كبسول س ج",
+      "path": "assets/owner-packs-20261209/2857.svg",
+      "sourceUrl": "https://almasrypharmacy.com/media/catalog/product/i/s/isg002874.png",
+      "sourcePage": "https://almasrypharmacy.com/default/formohale-formoterol-fumarate12mcg-30caps-1inhaler.html",
+      "rows": 222,
+      "photoHash": "1615905db08924b898e6169108544f76a31f4dc0",
+      "bookThumbSha256": "b307f814a75b74a8eb0d56a91019d0e0970a0ca6adfdd7ec8933d836685735ef",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.012
+      },
+      "resolution": [
+        1200,
+        823
+      ]
+    },
+    {
+      "id": 2880,
+      "name": "فوليكاب2.5 اقراص",
+      "path": "assets/owner-packs-20261209/2880.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/5c/5cf7213d7de2e02e145a6fad55e6b7107262c61b47af6ba18603988f6f08fc7b.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/folicap-2-5mg-24-capsule",
+      "rows": 224,
+      "photoHash": "0dc22be973156bd4283bd22319bd24ea04c0308c",
+      "bookThumbSha256": "d6f49306c2d92b5c355187c16502ec35ea04c8d09282611be4ecc5ea9210d97e",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.015
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2889,
+      "name": "فونانيفى20مجم اقراص 2شريط فوناسبير",
+      "path": "assets/owner-packs-20261209/2889.svg",
+      "sourceUrl": "https://vs1s2s-dy.myshopify.com/cdn/shop/files/1784567827.png?v=1795806284&width=3840",
+      "sourcePage": "https://vs1s2s-dy.myshopify.com/products/sally-med-78967",
+      "rows": 225,
+      "photoHash": "362a00f87159f201eee0b45cae341ee165b8c6d2",
+      "bookThumbSha256": "d03a6ce267c98d1c5c2f7549d50711f6e1ccd5c56a97984044a1cf7a377e7a0a",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.01
+      },
+      "resolution": [
+        450,
+        319
+      ]
+    },
+    {
+      "id": 2929,
+      "name": "فيربينو كبسول حديد",
+      "path": "assets/owner-packs-20261209/2929.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1781718117.png",
+      "sourcePage": "https://dwaprices.com/ause.php?id=34",
+      "rows": 232,
+      "photoHash": "d7e490bcce55c678da1279021ab0024763116c89",
+      "bookThumbSha256": "d0acd1cc122d5faedd01eb0fed735dade3b81160ee9ac04afa01d157e122e0c6",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.011
+      },
+      "resolution": [
+        397,
+        277
+      ]
+    },
+    {
+      "id": 2937,
+      "name": "فيرنوفا10 بديل ليفيترا",
+      "path": "assets/owner-packs-20261209/2937.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/cb/cbab436ddad0ff81bb52658eeb18fb8bb96a42ef7806e60854df66b81b9bb3aa.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/varnova-10mg-30-film-coated-tablet",
+      "rows": 233,
+      "photoHash": "45ccd6596810f24c79193727fa4a203f9ea98c41",
+      "bookThumbSha256": "43c1a3ab32c64973105599f108608987021941745fae42158bbd876d129c67ea",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.009
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 2941,
+      "name": "فيرو هيلثى شرب",
+      "path": "assets/owner-packs-20261209/2941.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/b8/b85ba53766942bfa50111948e32f6b2d0ceb6c898276f59a59a1e133dc7749e4.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/veexia-vee-ferro-30-cap",
+      "rows": 235,
+      "photoHash": "b61fbd4cb21f8e5ec487ad1ac5ccf22489983f1d",
+      "bookThumbSha256": "714f2a42aec003c878fd1042c42e06b7ef3f17b777348770824d808e0b1b773a",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.013
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 2944,
+      "name": "فيروترون فورت اقراص",
+      "path": "assets/owner-packs-20261209/2944.svg",
+      "sourceUrl": "https://www.3lagak.com/wp-content/uploads/2019/09/فيروترون-ferrotron-مكمل-غذائي-30-كبسولة-13193-01-main-600x600-1-600x470.jpg",
+      "sourcePage": "https://www.3lagak.com/drug/ferrotron/",
+      "rows": 237,
+      "photoHash": "0450788c3fc4f27fffb2008e872df17512c7d7d9",
+      "bookThumbSha256": "46a987e959bd372fd90ca4f4701bf8ea5339274b4e648203d58f7d3720d481a3",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.015
+      },
+      "resolution": [
+        600,
+        470
+      ]
+    },
+    {
+      "id": 2953,
+      "name": "فيروستات400مجم ق /30باكو",
+      "path": "assets/owner-packs-20261209/2953.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2024/09/virustat-acyclovir-400mg-35tablets.jpg",
+      "sourcePage": "https://eldawaelmasry.com/product/%d9%81%d9%8a%d8%b1%d9%88%d8%b3%d8%aa%d8%a7%d8%aa-400%d9%85%d8%ac%d9%85-35-%d8%a7%d9%82%d8%b1%d8%a7%d8%b5",
+      "rows": 238,
+      "photoHash": "8e87f5c0c393821d935a1ff0d843273cf386895d",
+      "bookThumbSha256": "a262aeb34b6a22246c5120d5b2ded1fc535bcf0a44f4c570cc2b2353efbb227a",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.011
+      },
+      "resolution": [
+        600,
+        600
+      ]
+    },
+    {
+      "id": 2958,
+      "name": "فيزومير جيت نورمال ك12",
+      "path": "assets/owner-packs-20261209/2958.svg",
+      "sourceUrl": "https://media.s-bol.com/BR1PwX1j0VrN/D9wm9An/859x1200.jpg",
+      "sourcePage": "https://www.bol.com/be/fr/p/physiomer-normal-jet-135-ml-spray-nasal/9200000005137751/",
+      "rows": 239,
+      "photoHash": "11ef20e3a7c51fdbba18faecd3500ab01f6701cd",
+      "bookThumbSha256": "166762acbc9ae2d967fb5027fb0d4e046ec9353551ad95266e2328462a757a02",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.013
+      },
+      "resolution": [
+        859,
+        1200
+      ]
+    },
+    {
+      "id": 2996,
+      "name": "فينﻼماش75اكس ار س ج",
+      "path": "assets/owner-packs-20261209/2996.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2026/09/venlamash-75mg-xr-venlafaxine-30-capsules.webp",
+      "sourcePage": "https://eldawaelmasry.com/product/%d9%81%d9%8a%d9%86%d9%84%d8%a7%d9%85%d8%a7%d8%b4-75%d9%85%d8%ac%d9%85",
+      "rows": 242,
+      "photoHash": "cb90acaf44dfa6e44ea8b40b5581dc558b5afc13",
+      "bookThumbSha256": "21ea5800c41f82f912044aa03b562cf3fcb187cd09417e3d7021c576346fc8a0",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.009
+      },
+      "resolution": [
+        413,
+        413
+      ]
+    },
+    {
+      "id": 3015,
+      "name": "فيوسى زون كريم30 مجم كبير",
+      "path": "assets/owner-packs-20261209/3015.svg",
+      "sourceUrl": "https://www.rosheta.com/upload/44386bdf4ae952cf1923af5c41dadf5cbbbeb630106674ca1e66f57e794a5ba2.webp",
+      "sourcePage": "https://www.rosheta.com/ar-sa/234/فيوسي-زون",
+      "rows": 244,
+      "photoHash": "e24d937e8a67d70cd11ee51aeee8a7bd72290fcf",
+      "bookThumbSha256": "8b4bc601f19e376712b456356de4ae8c9f6029234bdde4088e6ea668b36c2dde",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.015
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 3079,
+      "name": "كارلا اكسترا كالسيوم",
+      "path": "assets/owner-packs-20261209/3079.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1777764631.png",
+      "sourcePage": "https://dwaprices.com/indications.php?id=18444",
+      "rows": 245,
+      "photoHash": "f127a6f7e6d52900364895b78522538ed51fad6f",
+      "bookThumbSha256": "2578cb988256c0543b11c9b0cd72938b5e638f70918cb02474e8e15750a5e66c",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.011
+      },
+      "resolution": [
+        669,
+        731
+      ]
+    },
+    {
+      "id": 3094,
+      "name": "كافسيد لبوس رضع",
+      "path": "assets/owner-packs-20261209/3094.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2024/09/coughsed-paracetamol-12-suppositories.webp",
+      "sourcePage": "https://eldawaelmasry.com/product/%d9%83%d8%a7%d9%81%d8%b3%d9%8a%d8%af-%d8%a8%d8%a7%d8%b1%d8%b3%d9%8a%d8%aa%d8%a7%d9%85%d9%88%d9%84-12%d9%82%d9%85%d8%b9-%d9%84%d9%84%d8%b1%d8%b6%d8%b9",
+      "rows": 246,
+      "photoHash": "ef7ba419c62747050476fbc63365a3fbf6bffa27",
+      "bookThumbSha256": "a5a8549dbe2bf16c5bb421d4c77129a05b19566715b84bfb0084185641fc16e4",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.006
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 3107,
+      "name": "كالتيرا بلس كالسيوم",
+      "path": "assets/owner-packs-20261209/3107.svg",
+      "sourceUrl": "https://cdn.chefaa.com/public/uploads/products/caltera-plus-30-tabs-e1fv-01762087538.png",
+      "sourcePage": "https://mtalaatpharmacy.com/products/35231/kaltyra-bls-akras",
+      "rows": 249,
+      "photoHash": "449cff50c873c9690ff675eaab045f075737a5ad",
+      "bookThumbSha256": "ca2da6a42fdd00d452271bb0d953a00ebaea99ffe8efc6f80a7b89e4f4897d08",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.017
+      },
+      "resolution": [
+        336,
+        336
+      ]
+    },
+    {
+      "id": 3114,
+      "name": "كالسيترون اقراص",
+      "path": "assets/owner-packs-20261209/3114.svg",
+      "sourceUrl": "https://blog.rosheta.com/wp-content/uploads/2022/03/ddddd.jpg",
+      "sourcePage": "https://blog.rosheta.com/مد-الجسم-بالكالسيوم-و-الفيتامينات-الت/",
+      "rows": 251,
+      "photoHash": "088fc7cef1f5e3db76c12772909c888dde8818e6",
+      "bookThumbSha256": "5d57ecf7001e0c777ed23f5c9bb7ca4ddde9e975c0b56d0d3eb343817b33ded6",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.012
+      },
+      "resolution": [
+        800,
+        600
+      ]
+    },
+    {
+      "id": 3143,
+      "name": "كاندى كريز فيتامين سى12ق س.ج",
+      "path": "assets/owner-packs-20261209/3143.svg",
+      "sourceUrl": "https://nabdaonline.co/cdn/shop/files/NA28016_1200x.jpg?v=1757843452",
+      "sourcePage": "https://nabdaonline.co/products/%D9%83%D8%A7%D9%86%D8%AF%D9%8A-%D8%B3%D9%8A-%D8%A7%D9%82%D8%B1%D8%A7%D8%B5-%D8%A7%D8%B3%D8%AA%D8%AD%D9%84%D8%A7%D8%A8-%D9%84%D8%AA%D9%82%D9%88%D9%8A%D8%A9-%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B9%D8%A9-%D9%88%D9%85%D8%AD%D8%A7%D8%B1%D8%A8%D8%A9-%D9%86%D8%B2%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF-%D8%A8%D9%86%D9%83%D9%87%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84-12-%D9%82%D8%B1%D8%B5",
+      "rows": 255,
+      "photoHash": "13f0b9a01c6e36485a54ce670f7ac386667f8347",
+      "bookThumbSha256": "c788fca0d2706f779e435da7f4a8976ee8ac6c717750001749141ffe9d70aabc",
+      "match": {
+        "correlation": 0.997,
+        "error": 0.011
+      },
+      "resolution": [
+        500,
+        500
+      ]
+    },
+    {
+      "id": 3152,
+      "name": "كانولايف اقراص",
+      "path": "assets/owner-packs-20261209/3152.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/e1/e125ecd6581bd9bab1e549c5c9e12fd8877ad69a14df80cae549422134ebcc72.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/canolife-100mg-lactoferrin-immune-system-support-supplement-with-vitamin-c-10-capsules",
+      "rows": 257,
+      "photoHash": "0ead6f8ade2a59916d2557241f7d6352cc3e0a01",
+      "bookThumbSha256": "01565ccb6d3e108e67369cf1565d5cad1f9c7a5e9b550e3440a09f672f454d1f",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.009
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 3156,
+      "name": "كبريت كبريت روتكس",
+      "path": "assets/owner-packs-20261209/3156.svg",
+      "sourceUrl": "https://rxplus.plus/wp-content/uploads/2026/09/432135.webp",
+      "sourcePage": "https://rxplus.plus/product/%d8%b1%d9%88%d8%aa%d8%a7-%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%83%d8%a8%d8%b1%d9%8a%d8%aa-60-%d8%ac%d9%85",
+      "rows": 259,
+      "photoHash": "7a81416bdd550a7716399548fe99825e6861af7f",
+      "bookThumbSha256": "45d9d67abdf63264bdef130b7dc0767d45b43cee5698809f093519408719ac11",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.009
+      },
+      "resolution": [
+        614,
+        640
+      ]
+    },
+    {
+      "id": 3164,
+      "name": "كروماكس اقراص",
+      "path": "assets/owner-packs-20261209/3164.svg",
+      "sourceUrl": "https://chefaa.com/blog/wp-content/uploads/2020/03/كروماكس.jpg",
+      "sourcePage": "https://chefaa.com/blog/%D9%83%D8%B1%D9%88%D9%85%D8%A7%D9%83%D8%B3-chromax/",
+      "rows": 261,
+      "photoHash": "77453c04540907b411ccca50f5892f25e5b408af",
+      "bookThumbSha256": "78a94e42e9a8800cfae7eed5bc97c892a147e12581bf046d72a325819fb38224",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.009
+      },
+      "resolution": [
+        750,
+        369
+      ]
+    },
+    {
+      "id": 3165,
+      "name": "كروموشيت اقراص جديد",
+      "path": "assets/owner-packs-20261209/3165.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1788859981.png",
+      "sourcePage": "https://dwaprices.com/similars.php?id=3538",
+      "rows": 262,
+      "photoHash": "83dadf494fc9b2a48822c8b819154558e0411469",
+      "bookThumbSha256": "305b4211ced2e0d4ed349358c334629f4f8ad453e827609228a910438f5f6621",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.013
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 3177,
+      "name": "كريستوليب20/10",
+      "path": "assets/owner-packs-20261209/3177.svg",
+      "sourceUrl": "https://cdn.dawaagate.com/images/medicines/crestolip-plus-1020-mg-30-film-coated-tablets-19116-2f4337.webp",
+      "sourcePage": "https://www.dawaagate.com/medicine/crestolip-plus-1020-mg-30-film-coated-tablets",
+      "rows": 265,
+      "photoHash": "55e7ba5f816bc8fda339c212c37bd9d7fb6981a7",
+      "bookThumbSha256": "d7ecd9e68f224502acd49a42f7050a631dbc0ba9cf0ac9eff7bb54c11b3fe7ee",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.011
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 3212,
+      "name": "كليرتى لوسيون100 مم",
+      "path": "assets/owner-packs-20261209/3212.svg",
+      "sourceUrl": "https://glob-trade.com/wp-content/uploads/2023/11/clerty@0.5x.png",
+      "sourcePage": "https://glob-trade.com/product/%d9%84%d9%88%d8%b4%d9%86-%d9%83%d9%84%d9%8a%d8%b1%d8%aa%d9%8a-clearty",
+      "rows": 269,
+      "photoHash": "de279ea30b9ea0badba59668af5512ead1182165",
+      "bookThumbSha256": "a9c368e00f1674e23d3e57594e2fd76018151ecbeb25d7f184004d4469c5b721",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.012
+      },
+      "resolution": [
+        1200,
+        890
+      ]
+    },
+    {
+      "id": 3233,
+      "name": "كوبال امون ب12 اقراص",
+      "path": "assets/owner-packs-20261209/3233.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/95/959bf580cce17d9ccc0f5ca603cffd29e7fbfb29dca9a797f68e4abd4d00be75.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/cobalamoun-1000mcg-methylcobalamin-nervous-system-normal-red-blood-cells-formation-support-supplement",
+      "rows": 272,
+      "photoHash": "bdda3567285e90b892216ca2e429df623596b68a",
+      "bookThumbSha256": "7e2b8a9ee8c1d8772e5312da157ea1f509da6414e28eb186b57501fda2f9ac1a",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.013
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 3248,
+      "name": "كورتبكت ادفاتس",
+      "path": "assets/owner-packs-20261209/3248.svg",
+      "sourceUrl": "https://www.rosheta.com/upload/3bae18c2c1ee39a6aa1efeef0adce26793cf836230f0fdc49b78bf719a980105.webp",
+      "sourcePage": "https://www.rosheta.com/en/13104/cortopect-advance",
+      "rows": 274,
+      "photoHash": "77916c69c171df52360dc5ff773c6616bd9d899a",
+      "bookThumbSha256": "e33242e62d277979c76bd7466d496bbc93f5e416fd57cae2e20fd06c5913a3bb",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.008
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 3259,
+      "name": "كوزينتكس150 امبول",
+      "path": "assets/owner-packs-20261209/3259.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2025/10/كوزينتكس-150-مجم-Cosentyx-150-mgml-صيدليات-غانم-الدواء-المصرى.png.webp",
+      "sourcePage": "https://eldawaelmasry.com/product/%d9%83%d9%88%d8%b2%d9%8a%d9%86%d8%aa%d9%83%d8%b3-150-%d9%85%d8%ac%d9%85-cosentyx-150-mg-ml",
+      "rows": 276,
+      "photoHash": "0fe97706b69283828f059b1390545e5459cf4e39",
+      "bookThumbSha256": "20a5ca059302466ab6f2b3d279165af29b47c2c5849e6b0ccd4fe425bc15b5b7",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.013
+      },
+      "resolution": [
+        376,
+        323
+      ]
+    },
+    {
+      "id": 3266,
+      "name": "كوفى زنك لوسيون",
+      "path": "assets/owner-packs-20261209/3266.svg",
+      "sourceUrl": "https://dwaprices.com/upload/1790192056.png",
+      "sourcePage": "https://dwaprices.com/med.php?id=30335",
+      "rows": 277,
+      "photoHash": "6b2b014b273e324f19938f8844f4381166489514",
+      "bookThumbSha256": "3795b3c96526f319cad41765bbf11dc8ce8d469bf96ace6c5757eb2f6187f09d",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.011
+      },
+      "resolution": [
+        253,
+        376
+      ]
+    },
+    {
+      "id": 3318,
+      "name": "كوليتركس1000اقراص 2شريط",
+      "path": "assets/owner-packs-20261209/3318.svg",
+      "sourceUrl": "https://af-pharmacy.com/pharma/wp-content/uploads/2026/11/sku-56124-1.jpg",
+      "sourcePage": "https://af-pharmacy.com/product/%d9%83%d9%88%d9%84%d9%8a%d8%aa%d8%b1%d9%83%d8%b3-%d8%af3-1000iu%d8%a7%d9%82%d8%b1%d8%a7%d8%b5",
+      "rows": 280,
+      "photoHash": "dff025223fa7624b3daa50c990e2cb22c737d201",
+      "bookThumbSha256": "9b78ee9cbb4c77e08b39745796abd9a5137aaf981693ef735315a220ec60796a",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.01
+      },
+      "resolution": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "id": 3364,
+      "name": "كويتازيك150مجم",
+      "path": "assets/owner-packs-20261209/3364.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/9a/9ad735fdc53a3a492ad0020131a309a4059f3eff0f50291b8160f41b4151ae5d.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/quetiazic-xr-150mg-quetiapine",
+      "rows": 283,
+      "photoHash": "1fa03c947f9125fd8976948fa85ae9a77c253576",
+      "bookThumbSha256": "0f4c7124829f78a56660511331d1e5bdad596e05c2c4df3de8fc08f7dcd72abd",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.014
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 3400,
+      "name": "كيرفى ايست كبسول30ك/ باريشيا",
+      "path": "assets/owner-packs-20261209/3400.svg",
+      "sourceUrl": "https://alsaydaliya.com/wp-content/uploads/2026/07/كيرفي-ايست-اقراص-curvy-east-supplement-curvy-east-capsule-كيرفي-إيست.jpg",
+      "sourcePage": "https://alsaydaliya.com/product/%d9%83%d9%8a%d8%b1%d9%81%d9%8a-%d8%a7%d9%8a%d8%b3%d8%aa-curvy-east-supplement",
+      "rows": 286,
+      "photoHash": "9ca2acac11b5e7b0c7424d08794ab660828d3805",
+      "bookThumbSha256": "6df24f7258d0fe68b56027802761612cd01f41790f26c236ad51ce4c8f8686aa",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.012
+      },
+      "resolution": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "id": 3401,
+      "name": "كيرلا لوسيون",
+      "path": "assets/owner-packs-20261209/3401.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/3b/3b5fd2a219d3b2b1c73a7b000f33fee08c3c08f40e3e458a07646ef10d08e8a3.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/kerella-scalp-lotion-30ml",
+      "rows": 287,
+      "photoHash": "6631cd3a73b35b1e08b4c2f16731d86a4ffea8fc",
+      "bookThumbSha256": "e5b9a214edda1e0b177acf3d81cc1e5b34168d1ecd6e80e98ec1253457916fef",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.011
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 3414,
+      "name": "كينوستار ماكس750 مضاد حيوي",
+      "path": "assets/owner-packs-20261209/3414.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/15/153e133939c755ef6c727aaf1f7a20a5598199cedbe33bd93d10afa38f52f255.webp",
+      "sourcePage": "https://www.lotusonline.com/ar/products/quinostarmax-750mg-levofloxacin",
+      "rows": 289,
+      "photoHash": "7f42d988ceba28122f3d91642b52e82abe598fa4",
+      "bookThumbSha256": "8ff164825f879bee12d711cdec9e8b50bab5170a6d32286ad76763c843132901",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.009
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 3436,
+      "name": "لافاندرزين لوسيون بديل ايفرزين",
+      "path": "assets/owner-packs-20261209/3436.svg",
+      "sourceUrl": "https://files.easy-orders.net/1776878534007156070.jpg",
+      "sourcePage": "https://www.shakshakpharmacy.com/products/lavanderzine-hair-lotion-lice-dandruff-60ml",
+      "rows": 291,
+      "photoHash": "6089783fd52cebc5de3c09603bb58f0412d00392",
+      "bookThumbSha256": "310bc8f41b23ba337ac157d9f76f1fd4e1271c110e0c36a130ace6d63fcf0ac2",
+      "match": {
+        "correlation": 0.999,
+        "error": 0.01
+      },
+      "resolution": [
+        900,
+        900
+      ]
+    },
+    {
+      "id": 3442,
+      "name": "لاكتو فرين دولز",
+      "path": "assets/owner-packs-20261209/3442.svg",
+      "sourceUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPM1WoWO9Gyvs0imfAzifN41MFH3_qa2KqO_LtgVkYHUsXyBT3033kxLvaQnLDzljFdyJXXnecujlccZVVGfXEE6Rb0AC9klGFuMVJ-F6kiyi_AR9-mYJUbHWuRJTTNl_BUXxGWwJ2L5A/s1600/%25D9%2584%25D8%25A7%25D9%2583%25D8%25AA%25D9%2588-%25D8%25A3%25D9%2583%25D9%258A%25D8%25A7%25D8%25B3-%25D9%2584%25D8%25B2%25D9%258A%25D8%25A7%25D8%25AF%25D8%25A9-%25D8%25A5%25D8%25AF%25D8%25B1%25D8%25A7%25D8%25B1-%25D8%25A7%25D9%2584%25D9%2584%25D8%25A8%25D9%2586-%25D9%2584%25D9%2584%25D9%2585%25D8%25B1%25D8%25B6%25D8%25B9%25D8%25A9-%25D9%2588%25D8%25AA%25D9%2582%25D9%258A-%25D9%2585%25D9%2586-%25D8%25A7%25D9%2584%25D8%25B3%25D9%2585%25D9%2586%25D8%25A9-%25D9%2588%25D8%25A7%25D9%2584%25D8%25B3%25D8%25B1%25D8%25B7%25D8%25A7%25D9%2586-%25D9%2588%25D8%25AA%25D9%2582%25D9%2588%25D9%258A%25D8%25A9-%25D8%25A7%25D9%2584%25D8%25B1%25D8%25B6%25D9%258A%25D8%25B9.jpg",
+      "sourcePage": "https://www.suydaly.com/2020/07/lacto.html",
+      "rows": 292,
+      "photoHash": "29e3e76396e46fb58550f6b69af5c44f2f9077bd",
+      "bookThumbSha256": "7fa5d1112567b921fe7b2b98c4ffaf61812f602d50e5b940e67675c990a36614",
+      "match": {
+        "correlation": 0.998,
+        "error": 0.011
+      },
+      "resolution": [
+        764,
+        401
+      ]
+    },
+    {
+      "id": 3540,
+      "name": "ليت اب كريم",
+      "path": "assets/owner-packs-20261209/3540.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/51/519375dd329c03050dd1624aa126658be307ec9c9787d9f05df6fe424645295e.jpg",
+      "sourcePage": "https://www.lotusonline.com/ar/products/lit-up-whitening-cream-50gm",
+      "rows": 297,
+      "photoHash": "8ed9ae9f35869156c3452266c39623069bba385a",
+      "bookThumbSha256": "5a5a13c2bd4621c6cc03820acec54a6de92687cad8d9c1a693f87b26b98efa5e",
+      "match": {
+        "correlation": 1.0,
+        "error": 0.007
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 3606,
+      "name": "ليمتليس كروماكس تخسيس س.ج",
+      "path": "assets/owner-packs-20261209/3606.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/e2/e2e4f7858c096ce9106ed6b8edaae880052b6878a717ef781a287dd38889d812.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/limitless-chromax-cut-30-sachet",
+      "rows": 300,
+      "photoHash": "f98dadc3116fbf9c03e640c55aa19044fd0a070d",
+      "bookThumbSha256": "659ec524c93562262bc03c7e6257cdb80118bcf57ad173652490e681ab3faff7",
+      "match": {
+        "correlation": 0.953,
+        "error": 0.058
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 3632,
+      "name": "ماء مذيب مضاد حيوى",
+      "path": "assets/owner-packs-20261209/3632.svg",
+      "sourceUrl": "https://gardeniapharmacies.com/wp-content/uploads/2021/09/47400.jpg",
+      "sourcePage": "gardeniapharmacies.com | https://gardeniapharmacies.com/product/%d9%85%d8%a7%d8%a1-%d9%85%d8%b0%d9%8a%d8%a8-50%d9%85%d9%84-2/",
+      "rows": 301,
+      "photoHash": "6efb66a885406ce9073f1a6c1f3f308166dadb89",
+      "bookThumbSha256": "2d54f19c718af970eaf8c1d1097aaa2095670a04817671f729fc1b59c8bcf4b4",
+      "match": {
+        "correlation": 0.954,
+        "error": 0.059
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 3693,
+      "name": "مانو فيبركين بخاخ",
+      "path": "assets/owner-packs-20261209/3693.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/0c/0c6ef0f8eee10e462596b9f6faa1c7cf4a7ad74590cf611d6c07a32c1d0e7cc5.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/manovipercaine-plus-topical-spray-15ml",
+      "rows": 304,
+      "photoHash": "15e41cbb7b53249460d74038c389f37d5c535a5d",
+      "bookThumbSha256": "fc367ad0ef6b0f0fa782002d3a6c4959ca81fe072f4e70c3af496cfb2c6fe699",
+      "match": {
+        "correlation": 0.966,
+        "error": 0.07
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 3713,
+      "name": "موبى ايز جيل له كود اخر",
+      "path": "assets/owner-packs-20261209/3713.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2024/09/mobiease-gel-60-gm.webp",
+      "sourcePage": "eldawaelmasry.com | https://eldawaelmasry.com/product/%d9%85%d9%88%d8%a8%d9%8a%d9%8a-%d8%a7%d9%8a%d8%b2-%d8%ac%d9%84-60-%d8%ac%d9%85",
+      "rows": 307,
+      "photoHash": "b720434c0ceff1237c4c1ad041c5f7c43c828664",
+      "bookThumbSha256": "7ce8e69f2b910c65aa1ab7188a5dcb1c502ea9b90cfc836687ddcd7b37cb7acb",
+      "match": {
+        "correlation": 0.946,
+        "error": 0.045
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 3890,
+      "name": "ميوكوسول شراب لﻼطفال ك25",
+      "path": "assets/owner-packs-20261209/3890.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/74/7483ca365d518236b0b4ca66f022aeaf99486ec4f86e8398effc95ab07b72cc0.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/mucosol-infant-syrup-120ml",
+      "rows": 321,
+      "photoHash": "fe97dd8dd452a59dc964aa66ce35bc5114b72892",
+      "bookThumbSha256": "2660d5cc1911cc2a68732e819d0f7fb93301bd09f296d006b5290f98693e2cbb",
+      "match": {
+        "correlation": 0.931,
+        "error": 0.064
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 3972,
+      "name": "نوكال سكر دايت250جم برطمان",
+      "path": "assets/owner-packs-20261209/3972.svg",
+      "sourceUrl": "https://elmahalawystores.com/wp-content/uploads/2026/05/6224000843267-1-1024x1024.jpg",
+      "sourcePage": "elmahalawystores.com | https://elmahalawystores.com/product/%d9%86%d9%88%d9%83%d8%a7%d9%84-%d8%b3%d9%83%d8%b1-%d8%af%d8%a7%d9%8a%d8%aa-250%d8%ac%d9%85",
+      "rows": 327,
+      "photoHash": "3906e2dc4b0c4e299775245970398ff2c9bd7669",
+      "bookThumbSha256": "bbe61c9591e262f0fb38e39b4a975e28269afdc1d9da6f2dc0dfb230340b392a",
+      "match": {
+        "correlation": 0.931,
+        "error": 0.083
+      },
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": 3973,
+      "name": "نوكال سكر دايت50 كيس",
+      "path": "assets/owner-packs-20261209/3973.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2026/09/nocal-50-packets-2-teaspoons.jpg",
+      "sourcePage": "eldawaelmasry.com | https://eldawaelmasry.com/product/%d9%86%d9%88%d9%83%d8%a7%d9%84-50-%d8%a8%d8%a7%d9%83%d9%88",
+      "rows": 328,
+      "photoHash": "88a8835bb35010f39b52fe36ac6a1ed88f41a97f",
+      "bookThumbSha256": "0055aed03557bca04e0efff3c459caadb83c9ae79eb732e4a5fc3071082a4267",
+      "match": {
+        "correlation": 0.944,
+        "error": 0.074
+      },
+      "resolution": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "id": 4041,
+      "name": "نيورتونيكس20 ك",
+      "path": "assets/owner-packs-20261209/4041.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2026/01/نيروتونيكس-كبسول.jpg",
+      "sourcePage": "eldawaelmasry.com | https://eldawaelmasry.com/product/%d9%86%d9%8a%d8%b1%d9%88%d8%aa%d9%88%d9%86%d9%8a%d9%83%d8%b3-%d9%83%d8%a8%d8%b3%d9%88%d9%84",
+      "rows": 338,
+      "photoHash": "113adf3fd0375516079fa29f8e43ce6357f0b9e9",
+      "bookThumbSha256": "37bfd76a35a8b2de8f70a8d521aa8d85f4c041bce32da4c8db9b3f2757db3af2",
+      "match": {
+        "correlation": 0.953,
+        "error": 0.039
+      },
+      "resolution": [
+        515,
+        515
+      ]
+    },
+    {
+      "id": 4055,
+      "name": "هاى بانتين لوسيون",
+      "path": "assets/owner-packs-20261209/4055.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2024/09/hipanthen-plus-topical-lotion-120ml.webp",
+      "sourcePage": "eldawaelmasry.com | https://eldawaelmasry.com/product/%d9%87%d8%a7%d9%89-%d8%a8%d8%a7%d9%86%d8%aa%d9%8a%d9%86-%d8%a8%d9%84%d8%b3-%d9%84%d9%88%d8%b3%d9%8a%d9%88%d9%86-%d9%84%d9%84%d8%a8%d8%b4%d8%b1%d9%87",
+      "rows": 343,
+      "photoHash": "343eeb9cc974dac17f12bf8765f9ee204a9741ee",
+      "bookThumbSha256": "1ccb7d36c7c43ee60ec9f3c4d942da8141b39b09a8feb7b71517732697ebdc6e",
+      "match": {
+        "correlation": 0.937,
+        "error": 0.076
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    },
+    {
+      "id": 4121,
+      "name": "هيدروكورتيزون امبوول",
+      "path": "assets/owner-packs-20261209/4121.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/92/92d288fbcdce02881eef3b7ccb1dc4fffa1bf8d01a1080be1888e2576c7ba822.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/hydrocortisone-100mg-vial-1x2ml",
+      "rows": 351,
+      "photoHash": "b32e74542fe11e6b3cfd320d34989661ce7179dc",
+      "bookThumbSha256": "066363f741342667b840fa2e3e5eec0a01dc100fa8c8c3f33283d9d37b06a953",
+      "match": {
+        "correlation": 0.982,
+        "error": 0.056
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 4186,
+      "name": "ويلفينج كريم",
+      "path": "assets/owner-packs-20261209/4186.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/80/80be078a1934efd132f152ab035aff3b549fa530eb2159133ec4f7e283723021.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/wellofung-2-cream-40gm",
+      "rows": 362,
+      "photoHash": "743578279d7b2d8ae8d370bcd466d3431e655e64",
+      "bookThumbSha256": "015b88db0bf17679b693066a88b23ffb3b596fe2125f3832ab4fefb5654032e6",
+      "match": {
+        "correlation": 0.958,
+        "error": 0.067
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 4187,
+      "name": "-ويلميتازون كريم جديد56ج",
+      "path": "assets/owner-packs-20261209/4187.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/9a/9a7a8a938d9a741540931a3c6096d6ca582f7966c9273e1014d800e51867d306.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/wellmetazone-1-30gm-cream",
+      "rows": 363,
+      "photoHash": "29ea34e9ad34c6b1a409533a87d4a136f10eaa4a",
+      "bookThumbSha256": "911645932b35d9b18ac818beefd7ec9c97246d19bd4c54c83293d4364c998eba",
+      "match": {
+        "correlation": 0.979,
+        "error": 0.067
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 230097,
+      "name": "ايفانيوتريوم ق 60قرص",
+      "path": "assets/owner-packs-20261209/230097.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/e5/e57a989567cdff0d1abb3907fd3c16a11e31f5ff26f72a2c13f336dcbbf23f10.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/evaneotrim-8mg-naltrexone-hydrochloride-90mg-bupropion-hydrochloride-60-tablets",
+      "rows": 374,
+      "photoHash": "130f4a1011b2bd545eba587f0f23972850577d99",
+      "bookThumbSha256": "8ed45bbbb077e53a1a1b624e4d3abe335b2feb2de6d21cd06278e241c65160b8",
+      "match": {
+        "correlation": 0.936,
+        "error": 0.061
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 230156,
+      "name": "تانتم اخضر مضمضه ك 25",
+      "path": "assets/owner-packs-20261209/230156.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/6f/6f3e23b5585e23fb48099c8cd870a9604bc6e4e3c0bf1b57f74078b3818626a7.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/tantum-verde-mouth-wash-125ml",
+      "rows": 378,
+      "photoHash": "2beb4a8d1f7c094c824a29c37af205b60e13783a",
+      "bookThumbSha256": "9759b202f8811ed4662cf20d17a47df02a6a5a8c789c9b01ea9989681391fcf6",
+      "match": {
+        "correlation": 0.98,
+        "error": 0.067
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 230183,
+      "name": "جاستروليف اقراص",
+      "path": "assets/owner-packs-20261209/230183.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/22/223c0602bd90477f6bf4c7136ef91869424308f75bb82279c05fc49293dbe69f.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/gastorelive-50mg-30-tablet",
+      "rows": 380,
+      "photoHash": "769b21c7d026ed17bcf6dca00841d94bb3c29cf5",
+      "bookThumbSha256": "c621eb2754d3945ed7e0210cdb3212c080289f1db39dccbaffc451598d77fbd2",
+      "match": {
+        "correlation": 0.968,
+        "error": 0.065
+      },
+      "resolution": [
+        1200,
+        1200
+      ]
+    },
+    {
+      "id": 230212,
+      "name": "دلتافيت بلاس اقراص ركزز",
+      "path": "assets/owner-packs-20261209/230212.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/4f/4fdb7ab7c2e3619e3788fe96568e053db854f238076f31b7e0adba87c34e4cc7.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/deltavit-1000mcg-vitamin-b12-supplement",
+      "rows": 382,
+      "photoHash": "ad11dde9eaa4666d967d05f49ef2acb6964fa461",
+      "bookThumbSha256": "2d702a9db7301a77faffd81bf1db80ce1623d8131544f31df17787d745599a37",
+      "match": {
+        "correlation": 0.949,
+        "error": 0.084
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 230318,
+      "name": "سولفاكس جيل كبيير 120جم",
+      "path": "assets/owner-packs-20261209/230318.svg",
+      "sourceUrl": "https://almohamdypharmacy.com/wp-content/uploads/2026/07/Gemini_Generated_Image_9qt8kb9qt8kb9qt8.png",
+      "sourcePage": "almohamdypharmacy.com | https://almohamdypharmacy.com/product/%d8%b3%d9%88%d9%84%d9%81%d8%a7%d9%83%d8%b3-%d8%a8%d9%84%d8%b3-%d9%85%d8%b3%d8%a7%d8%ac-%d8%ac%d9%84-120-%d8%ac%d9%85-%d9%84%d8%aa%d8%ae%d9%81%d9%8a%d9%81-%d8%a2%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%b9",
+      "rows": 394,
+      "photoHash": "1b639d7368a64561afeaf79876acd4fcbc1c4f74",
+      "bookThumbSha256": "45fa563855319d92dbab9f33be2dab816cb3934467c9964df42a45f545b6b15f",
+      "match": {
+        "correlation": 0.957,
+        "error": 0.062
+      },
+      "resolution": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": 230395,
+      "name": "فوليتراكتين 500مج 100ج",
+      "path": "assets/owner-packs-20261209/230395.svg",
+      "sourceUrl": "https://lotus-catalog-media-production.fra1.cdn.digitaloceanspaces.com/catalog/0a/0ade5be76278c8bcbc60d8d87b87ce952207cb6153e580eda75b7c39ef2ee0c9.jpg",
+      "sourcePage": "lotusonline.com | https://www.lotusonline.com/ar/products/volitractin-500mg-7-f-c-tab",
+      "rows": 400,
+      "photoHash": "ff1bb696f435293a0ace7f7a7fec004f4c024e23",
+      "bookThumbSha256": "df364bc422cf85d4525d46ea6f979c9254640575ea5eacb0dc597610f64c76b0",
+      "match": {
+        "correlation": 0.932,
+        "error": 0.074
+      },
+      "resolution": [
+        750,
+        750
+      ]
+    },
+    {
+      "id": 230513,
+      "name": "ميديكسيفلام امبولل",
+      "path": "assets/owner-packs-20261209/230513.svg",
+      "sourceUrl": "https://eldawaelmasry.com/wp-content/uploads/2024/09/d985d98ad8afd98ad983d8b3d8a7d981d984d8a7d985-d8a7d985.webp",
+      "sourcePage": "eldawaelmasry.com | https://eldawaelmasry.com/product/%d9%85%d9%8a%d8%af%d9%8a%d9%83%d8%b3%d8%a7%d9%81%d9%84%d8%a7%d9%85-%d8%a7%d9%85%d8%a8%d9%88%d9%84",
+      "rows": 411,
+      "photoHash": "c8155545583da898d21abfd83ac2aea2bcbd52df",
+      "bookThumbSha256": "0e93414b0a2d8cfe5b53f83f7c68980871364a2382aff28aab4ff69515a46fd3",
+      "match": {
+        "correlation": 0.951,
+        "error": 0.054
+      },
+      "resolution": [
+        800,
+        800
+      ]
+    }
+  ]
+}
