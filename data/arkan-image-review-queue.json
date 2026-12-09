@@ -6787,21 +6787,30 @@
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:05.237Z"
+      "searchedAt": "2026-12-09T15:25:30.749Z"
     },
     "3596": {
       "name": "ليمتليس باور ماكس كبسول",
       "en": "Limitless Naturals",
-      "results": [],
-      "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:07.189Z"
+      "results": [
+        {
+          "imageUrl": "https://images.openfoodfacts.org/images/products/622/301/248/0125/front_en.3.400.jpg",
+          "sourcePage": "https://world.openfoodfacts.org/product/6223012480125",
+          "title": "Limitless Naturals Limitless Man Max",
+          "provider": "world.openfoodfacts.org",
+          "license": "Open Facts contributors — CC BY-SA 3.0 product photo; database ODbL; attribution/share-alike apply",
+          "foundAt": "2026-12-09T15:25:32.646Z",
+          "status": "pending_manual_packaging_and_license_review"
+        }
+      ],
+      "reason": "needs_review"
     },
     "3606": {
       "name": "ليمتليس كروماكس تخسيس س.ج",
       "en": "Limitless Naturals",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:08.298Z"
+      "searchedAt": "2026-12-09T15:25:33.981Z"
     },
     "3624": {
       "name": "لينجالابس بلس1000/2.5/12.5 اقراص",
@@ -6815,28 +6824,28 @@
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:10.271Z"
+      "searchedAt": "2026-12-09T15:25:35.797Z"
     },
     "3634": {
       "name": "ماتركس75مجم كريم",
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:11.810Z"
+      "searchedAt": "2026-12-09T15:25:37.219Z"
     },
     "3637": {
       "name": "ماتيو دى30 3 قرص س ج",
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:13.510Z"
+      "searchedAt": "2026-12-09T15:25:38.670Z"
     },
     "3639": {
       "name": "ماجنا توب كالسيوم كبسول س.ج",
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:15.152Z"
+      "searchedAt": "2026-12-09T15:25:40.109Z"
     },
     "3643": {
       "name": "ماجيك شامبو",
@@ -6856,21 +6865,21 @@
       "en": "Mariagon 10",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:16.634Z"
+      "searchedAt": "2026-12-09T15:25:41.548Z"
     },
     "3655": {
       "name": "مارينا لولب",
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T22:11:18.148Z"
+      "searchedAt": "2026-12-09T15:25:43.481Z"
     },
     "3656": {
       "name": "مارينو كولد اسبري",
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T23:02:14.044Z"
+      "searchedAt": "2026-12-09T15:25:44.920Z"
     },
     "3675": {
       "name": "ماكس لوشن",
@@ -6884,7 +6893,7 @@
       "en": "",
       "results": [],
       "reason": "no_match_found",
-      "searchedAt": "2026-12-06T23:02:15.678Z"
+      "searchedAt": "2026-12-09T15:25:46.367Z"
     },
     "3693": {
       "name": "مانو فيبركين بخاخ",
