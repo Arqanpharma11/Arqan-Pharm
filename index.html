@@ -20952,8 +20952,84 @@ function isMinimumOrderExempt(user) {
             } catch (e) {}
             return found.slice(0, 6);
         }
+        const arqanPackZoomLevels = [1, 1.5, 2, 3];
+        let arqanPackZoomIndex = 0;
+        function updateArqanPackZoom(reset = false) {
+            const box = document.getElementById('pimg-box');
+            const image = document.getElementById('pimg-el');
+            const controls = document.getElementById('arqan-pack-zoom-controls');
+            const equipped = document.getElementById('product-image-modal').classList.contains('arqan-pharm-pack-view');
+            if (reset) arqanPackZoomIndex = 0;
+            const ready = equipped && image?.naturalWidth > 0 && image.style.visibility === 'visible';
+            controls.hidden = !ready;
+            box.classList.remove('arqan-pack-scrolling');
+            box.removeAttribute('tabindex');
+            if (!ready) return;
+            const scale = arqanPackZoomLevels[arqanPackZoomIndex];
+            const stage = image.parentElement;
+            image.style.removeProperty('width');
+            image.style.removeProperty('height');
+            stage.style.removeProperty('width');
+            stage.style.removeProperty('height');
+            const fit = Math.min((box.clientWidth - 10) / image.naturalWidth,
+                (box.clientHeight - 10) / image.naturalHeight);
+            if (scale > 1 && fit > 0) {
+                box.classList.add('arqan-pack-scrolling');
+                box.tabIndex = 0;
+                const w = Math.round(image.naturalWidth * fit * scale);
+                const h = Math.round(image.naturalHeight * fit * scale);
+                image.style.width = w + 'px';
+                image.style.height = h + 'px';
+                stage.style.width = Math.max(box.clientWidth, w + 10) + 'px';
+                stage.style.height = Math.max(box.clientHeight, h + 10) + 'px';
+                box.scrollLeft = (box.scrollWidth - box.clientWidth) / 2;
+                box.scrollTop = (box.scrollHeight - box.clientHeight) / 2;
+            } else {
+                box.scrollLeft = box.scrollTop = 0;
+            }
+            document.getElementById('arqan-pack-zoom-out').disabled = arqanPackZoomIndex === 0;
+            document.getElementById('arqan-pack-zoom-in').disabled = arqanPackZoomIndex === arqanPackZoomLevels.length - 1;
+            const label = scale === 1 ? 'العبوة كاملة' : (scale * 100) + '٪ • حرّك الصورة لقراءة التفاصيل';
+            const original = Math.max(image.naturalWidth, image.naturalHeight) < 450
+                ? ' • دقة الصورة الأصلية محدودة' : '';
+            document.getElementById('arqan-pack-zoom-level').textContent = label + original;
+        }
+        function stepArqanPackZoom(step) {
+            arqanPackZoomIndex = step ? Math.min(arqanPackZoomLevels.length - 1, Math.max(0, arqanPackZoomIndex + step)) : 0;
+            updateArqanPackZoom();
+            if (document.activeElement?.disabled) document.getElementById('arqan-pack-zoom-reset').focus();
+        }
+        window.addEventListener('resize', () => {
+            const modal = document.getElementById('product-image-modal');
+            if (modal?.classList.contains('arqan-pharm-pack-view') && !modal.classList.contains('hidden')) updateArqanPackZoom();
+        }, {passive: true});
+
+        function arqanLoadLargerPack(box, preview, src) {
+            const product = products.find(p => p.id === _liveCurrent?.id);
+            const original = product && window.arkanGetExactPackOriginal?.(product, src);
+            if (!original || Math.max(preview.naturalWidth, preview.naturalHeight) >= 800) return;
+            const candidate = new Image();
+            candidate.referrerPolicy = 'no-referrer';
+            candidate.decoding = 'async';
+            candidate.onload = () => {
+                if (!box.contains(preview) || preview.getAttribute('src') !== src) return;
+                if (candidate.naturalWidth < preview.naturalWidth * 1.3 || candidate.naturalHeight < preview.naturalHeight * 1.3) return;
+                const shape = candidate.naturalWidth / candidate.naturalHeight /
+                    (preview.naturalWidth / preview.naturalHeight);
+                if (shape < .92 || shape > 1.08) return;
+                candidate.id = preview.id;
+                candidate.alt = preview.alt;
+                candidate.className = preview.className;
+                candidate.style.visibility = 'visible';
+                preview.replaceWith(candidate);
+                updateArqanPackZoom();
+            };
+            // Failure of the original must leave the already-visible local photo intact.
+            candidate.src = original;
+        }
         function showMainImage(src, fb) {
             const box = document.getElementById('pimg-box');
+            const equipped = document.getElementById('product-image-modal').classList.contains('arqan-pharm-pack-view');
             const pending = document.createElement('span');
             pending.className = 'absolute inset-0 grid place-items-center text-xs font-bold text-arkan-dark';
             pending.setAttribute('role', 'status');
@@ -20964,11 +21040,21 @@ function isMinimumOrderExempt(user) {
             el.className = 'max-h-full max-w-full object-contain';
             el.decoding = 'async';
             el.style.visibility = 'hidden';
-            box.replaceChildren(pending, el);
+            if (equipped) {
+                const stage = document.createElement('div');
+                stage.className = 'arqan-pack-stage';
+                stage.append(el);
+                box.replaceChildren(pending, stage);
+                updateArqanPackZoom(true);
+            } else box.replaceChildren(pending, el);
             el.onload = () => {
                 if (!box.contains(el)) return;
                 pending.remove();
                 el.style.visibility = 'visible';
+                if (equipped) {
+                    updateArqanPackZoom(true);
+                    arqanLoadLargerPack(box, el, src);
+                }
             };
             el.onerror = () => {
                 if (!box.contains(el)) return;
@@ -20979,6 +21065,7 @@ function isMinimumOrderExempt(user) {
                 const safeName = product ? String(product.name || '').replace(/[<>&"]/g, '') : '';
                 const searchUrl = pid != null ? getGoogleProductImageUrl(pid) : 'https://www.google.com/imghp';
                 box.replaceChildren();
+                if (equipped) updateArqanPackZoom(true);
                 const wrap = document.createElement('div');
                 wrap.className = 'text-center text-arkan-bronze p-6 text-xs font-bold';
                 const message = document.createElement('div');
@@ -21137,10 +21224,16 @@ function isMinimumOrderExempt(user) {
                 productImageOpener = document.activeElement;
                 productImageOpenerId = productImageOpener?.getAttribute('data-product-image-opener');
             }
+            const pharmacistView = !document.getElementById('pharmacist-portal-view').classList.contains('hidden');
+            modal.classList.toggle('arqan-pharm-pack-view', pharmacistView);
+            document.getElementById('arqan-pack-zoom-controls').hidden = true;
+            box.classList.remove('arqan-pack-scrolling');
+            box.removeAttribute('tabindex');
             modal.classList.remove('hidden');
             if (opening) document.getElementById('pimg-close').focus({preventScroll:true});
             if (src) {
-                showMainImage(src, null);
+                const catalogSrc = pharmacistView ? getArkanCatalogImage(p) : src;
+                showMainImage(catalogSrc !== ARKAN_MISSING_PHOTO ? catalogSrc : src, catalogSrc !== src ? src : null);
                 st.textContent = guide ? "صورة من دليل إدارة المخزن" : official
                     ? 'صورة عبوة مسجلة' + (PROD_IMG_SRC[id] ? ' — ' + PROD_IMG_SRC[id] : '')
                     : manualPack ? 'صورة عبوة مطابقة بصريًا — ' + manualPack.source
@@ -21196,7 +21289,7 @@ function isMinimumOrderExempt(user) {
                 return;
             }
             if (event.key !== 'Tab') return;
-            const controls = [...event.currentTarget.querySelectorAll('button, a[href], input, select, textarea')]
+            const controls = [...event.currentTarget.querySelectorAll('button, a[href], input, select, textarea, #pimg-box[tabindex="0"]')]
                 .filter(el => !el.disabled && el.tabIndex >= 0 && el.getClientRects().length > 0);
             const first = controls[0], last = controls[controls.length - 1];
             const boundary = event.shiftKey ? first : last;
@@ -22717,8 +22810,14 @@ ${url}`);
                     class="shrink-0 text-arkan-bronze hover:text-arkan-dark text-lg font-bold cursor-pointer"
                     style="min-width:44px;min-height:44px">✕</button>
             </div>
+            <div id="arqan-pack-zoom-controls" role="group" aria-label="تكبير ومعاينة صورة العبوة" hidden>
+                <button type="button" id="arqan-pack-zoom-in" onclick="stepArqanPackZoom(1)" aria-label="تكبير صورة العبوة">＋</button>
+                <button type="button" id="arqan-pack-zoom-out" onclick="stepArqanPackZoom(-1)" aria-label="تصغير صورة العبوة">−</button>
+                <button type="button" id="arqan-pack-zoom-reset" onclick="stepArqanPackZoom(0)">العبوة كاملة</button>
+                <span id="arqan-pack-zoom-level" role="status" aria-atomic="true"></span>
+            </div>
             <div id="pimg-box" class="relative h-64 bg-arkan-light border border-arkan-sand rounded-2xl flex items-center justify-center overflow-hidden"
-                style="height:clamp(160px, 42dvh, 420px)"></div>
+                aria-label="عرض صورة العبوة" style="height:clamp(160px, 42dvh, 420px)"></div>
             <div id="pimg-live-status" class="text-[11px] font-bold text-arkan-bronze text-center"></div>
             <a id="pimg-web-search" href="https://www.google.com/imghp" target="_blank" rel="noopener noreferrer"
                 class="block w-full text-center rounded-xl bg-emerald-700 py-2 text-xs font-black text-white">🔎 عرض صور الصنف على الويب</a>
@@ -23139,7 +23238,7 @@ ${url}`);
 </script>
 
 <script src="./assets/arkan-invoice-ui.js?v=1"></script>
-<script src="./assets/arkan-cart-invoice.js?v=2"></script>
+<script src="./assets/arkan-cart-invoice.js?v=3"></script>
 <script defer src="./assets/arkan-acquisition.js?v=5"></script>
 <style>
 #arqan-private-admin[hidden]{display:none!important}
@@ -24125,6 +24224,57 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
 }
 @media print {
   #pharm-tab-content-catalog .arqan-store-title { display: none; }
+}
+</style>
+
+<style id="arqan-pharmacist-pack-detail">
+@media screen {
+  #pharm-tab-content-catalog #pharm-catalog-tbody button[data-product-image-opener] {
+    padding: 22px 5px 4px;
+  }
+  #pharm-tab-content-catalog #pharm-catalog-tbody button[data-product-image-opener] img {
+    padding: 1px;
+    image-rendering: auto;
+  }
+  #product-image-modal.arqan-pharm-pack-view { padding: clamp(7px, 1.4vw, 16px); }
+  #product-image-modal.arqan-pharm-pack-view > [role="dialog"] {
+    max-width: 69rem !important;
+    max-height: calc(100dvh - 14px) !important;
+    padding: clamp(9px, 1.3vw, 19px);
+  }
+  #product-image-modal.arqan-pharm-pack-view #pimg-box {
+    display: block; width: 100%; height: clamp(200px, 62dvh, 720px) !important;
+    padding: 0; background: #fff; direction: ltr;
+  }
+  #product-image-modal.arqan-pharm-pack-view #pimg-box.arqan-pack-scrolling {
+    overflow: auto; overscroll-behavior: contain; touch-action: pan-x pan-y pinch-zoom; cursor: move;
+  }
+  #product-image-modal.arqan-pharm-pack-view .arqan-pack-stage {
+    box-sizing: border-box; display: grid; place-items: center; width: 100%; height: 100%;
+    padding: 4px; margin: 0;
+  }
+  #product-image-modal.arqan-pharm-pack-view #pimg-el {
+    display: block; width: 100%; height: 100%; min-width: 0; min-height: 0;
+    object-fit: contain; image-rendering: auto;
+  }
+  #product-image-modal.arqan-pharm-pack-view .arqan-pack-scrolling #pimg-el { max-width: none; max-height: none; }
+  #product-image-modal #arqan-pack-zoom-controls[hidden] { display: none !important; }
+  #product-image-modal.arqan-pharm-pack-view #arqan-pack-zoom-controls {
+    display: flex; align-items: center; flex-wrap: wrap; gap: 5px;
+  }
+  #product-image-modal.arqan-pharm-pack-view #arqan-pack-zoom-controls button {
+    min-width: 44px; min-height: 44px; padding: 4px 9px; border: 1px solid #a8c4b3;
+    border-radius: 11px; background: #f0f7f1; color: #143d2d; font-size: 12px; font-weight: 850; cursor: pointer;
+  }
+  #product-image-modal.arqan-pharm-pack-view #arqan-pack-zoom-controls button:disabled {
+    opacity: .5; cursor: default;
+  }
+  #product-image-modal.arqan-pharm-pack-view :is(#pimg-box, #arqan-pack-zoom-controls button):focus-visible {
+    outline: 2px solid #805a1f; outline-offset: 2px;
+  }
+  #product-image-modal.arqan-pharm-pack-view #arqan-pack-zoom-level {
+    color: #355e4b; font-size: 11px; font-weight: 750;
+  }
 }
 </style>
 
