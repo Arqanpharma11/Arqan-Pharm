@@ -121,7 +121,13 @@ function reset(){quantities={};demo.querySelector('#arqan-demo-search').value=''
 demo.querySelector('#arqan-demo-search').addEventListener('input',products);
 demoBtn.addEventListener('click',()=>{mark('demo');reset();if(!demo.open){if(typeof demo.showModal==='function')demo.showModal();else demo.setAttribute('open','');}});
 function close(){if(typeof demo.close==='function')demo.close();else demo.removeAttribute('open');}
-demo.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(!b)return;const id=Number(b.dataset.id);switch(b.dataset.d){
+function restoreDemoCartFocus(button){
+ if(button.isConnected)return;
+ const controls=[...host('cart').querySelectorAll('button[data-id]')];
+ const next=controls.find(x=>x.dataset.id===button.dataset.id&&x.dataset.d===button.dataset.d)||controls[0]||demo.querySelector('[data-d="fill"]');
+ next?.focus({preventScroll:true});
+}
+demo.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(!b)return;const id=Number(b.dataset.id),restoreCartFocus=b===document.activeElement&&host('cart').contains(b);switch(b.dataset.d){
  case 'close':close();break;
  case 'register':close();window.switchPharmAuthTab('register');document.getElementById('arqan-public-auth')?.scrollIntoView({block:'start'});mark('register_start');break;
  case 'add':if(samples.some(p=>p.id===id)){quantities[id]=Math.min(999,(quantities[id]||0)+1);basket();}break;
@@ -134,7 +140,9 @@ demo.addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(
  case 'download':{const blob=new Blob(['\uFEFF'+message()],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=make('a');a.href=url;a.download='ARQAN-DEMO-INVOICE.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);break;}
  case 'send':if(totals().count){host('delivery').textContent=demo.querySelector('#arqan-demo-time').value;show('success');}break;
  case 'reset':reset();break;
-}});
+}
+ if(restoreCartFocus)restoreDemoCartFocus(b);
+});
 const ids=['reg-pharm-name','reg-phone','reg-doc-name','reg-address','reg-password'];
 const inputs=ids.map(id=>document.getElementById(id));
 if(inputs.every(Boolean)){
