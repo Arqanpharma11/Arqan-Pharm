@@ -22026,16 +22026,16 @@ function isMinimumOrderExempt(user) {
                 const pharmPrice = calcPharmacyPrice(prod.price, prod.disc, pharmPaymentMode);
                 const lineTotal = Number((pharmPrice * qty).toFixed(2));
                 return '<div class="py-3 space-y-2 text-xs"><div class="min-w-0">' +
-                    '<p class="font-extrabold text-arkan-dark leading-snug">' + prod.name + '</p>' +
+                    '<p id="pharm-cart-product-' + id + '" class="font-extrabold text-arkan-dark leading-snug">' + prod.name + '</p>' +
                     '<p dir="ltr" class="text-[10px] text-arkan-bronze text-right">' + getEn(prod) + '</p>' +
                     '<p class="mt-1 text-[10px] leading-relaxed text-slate-600"><strong>الاستخدام:</strong> ' + getProductUseInfo(prod) + '</p>' +
                     '<p class="mt-1 text-[11px] text-arkan-bronze">' + qty + ' × ' + fmtMoney(pharmPrice) + ' <span class="text-arkan-primary font-extrabold">(خصم ' + fmtPercent(clientDisc) + ')</span></p></div>' +
                     '<div class="arqan-cart-row-controls flex flex-wrap items-center justify-between gap-2"><div class="arqan-cart-quantity inline-flex items-center bg-white border border-arkan-sand rounded-xl overflow-hidden">' +
-                    '<button type="button" data-cart-qty-id="' + prod.id + '" data-cart-qty-step="-1" onclick="changePharmCartQty(' + prod.id + ', -1, this)" aria-label="تقليل كمية الصنف" class="w-8 h-8 bg-arkan-cream text-arkan-dark font-black">−</button>' +
-                    '<input type="number" min="0" max="9999" step="1" value="' + qty + '" onchange="setPharmCartQty(' + prod.id + ', this.value)" aria-label="كمية الصنف" class="num-en w-14 h-8 text-center font-black text-arkan-dark focus:outline-none">' +
-                    '<button type="button" data-cart-qty-id="' + prod.id + '" data-cart-qty-step="1" onclick="changePharmCartQty(' + prod.id + ', 1, this)" aria-label="زيادة كمية الصنف" class="w-8 h-8 bg-arkan-dark text-white font-black">+</button></div>' +
+                    '<button type="button" data-cart-qty-id="' + prod.id + '" data-cart-qty-step="-1" onclick="changePharmCartQty(' + prod.id + ', -1, this)" aria-label="تقليل كمية الصنف" aria-describedby="pharm-cart-product-' + id + '" class="w-8 h-8 bg-arkan-cream text-arkan-dark font-black">−</button>' +
+                    '<input type="number" min="0" max="9999" step="1" value="' + qty + '" onchange="setPharmCartQty(' + prod.id + ', this.value)" aria-label="كمية الصنف" aria-describedby="pharm-cart-product-' + id + '" class="num-en w-14 h-8 text-center font-black text-arkan-dark focus:outline-none">' +
+                    '<button type="button" data-cart-qty-id="' + prod.id + '" data-cart-qty-step="1" onclick="changePharmCartQty(' + prod.id + ', 1, this)" aria-label="زيادة كمية الصنف" aria-describedby="pharm-cart-product-' + id + '" class="w-8 h-8 bg-arkan-dark text-white font-black">+</button></div>' +
                     '<div class="flex items-center gap-2"><span class="num-en font-black text-arkan-dark">' + fmtMoney(lineTotal) + '</span>' +
-                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -' + qty + ')" aria-label="حذف الصنف من السلة" class="arqan-cart-remove text-emerald-700 hover:bg-emerald-50 px-1.5 py-0.5 rounded font-black cursor-pointer" title="حذف الصنف">✕</button></div></div></div>';
+                    '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -' + qty + ')" aria-label="حذف الصنف من السلة" aria-describedby="pharm-cart-product-' + id + '" class="arqan-cart-remove text-emerald-700 hover:bg-emerald-50 px-1.5 py-0.5 rounded font-black cursor-pointer" title="حذف الصنف">✕</button></div></div></div>';
             }).join('');
         }
         function toggleMobileCart() {
