@@ -8,7 +8,7 @@
  "rejectionCounts": {
   "metadata_pass_needs_visual_review": 637,
   "modified_release_not_confirmed": 1,
-  "strength_or_stage_not_present_in_catalog": 968,
+  "strength_or_stage_not_present_in_catalog": 969,
   "strength_stage_or_pack_mismatch": 80,
   "previous_verified_listing_form_mismatch": 4,
   "dosage_form_mismatch": 12,
@@ -798,17 +798,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Acti Colla C Advanced - 30 Sachets",
+     "source": "Bloom Pharmacy",
+     "reason": "commercial_brand_mismatch"
+    },
+    {
      "title": "Acti Colla C - 30 Sachets",
      "source": "Bloom Pharmacy",
      "reason": "commercial_brand_mismatch"
     },
     {
      "title": "Acti Colla C Advanced - 30 Sachets",
-     "source": "Re3aya Pharmacy",
-     "reason": "commercial_brand_mismatch"
-    },
-    {
-     "title": "ACTI - COLLA ADVANCE ( COLLAGEN 8 GM + VITAMIN C 500 MG + TURMERIC 700 MG + BLACK PEPPER 0.25 MG ) 30 SACHETS",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -3656,6 +3656,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Pravotin - 14 Sachets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/pravotin-14-sachets-5985867.jpg?v=1790781490",
+     "sourceName": "Bloom Pharmacy",
+     "productPage": "https://www.bloompharmacy.com/products/pravotin-14-sachets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Pravotin 100 mg ( Lactofferin ) 14 sachets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/pravotin-400x400.png?v=1734054784",
      "sourceName": "Re3aya Pharmacy",
@@ -3701,17 +3709,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Pravotin - 14 Sachets",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Pravotin - 30 Sachets",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Pravotin - 30 Sachets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Pravotin 100 mg ( Lactofferin ) 7 sachets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -11831,6 +11839,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Sanso C Plus - 28 Tablets",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "SANSO C PLUS 900 MG ( VIT. A 450 MCG + VIT. C 900 MG + VIT. D3 1000 IU + VIT. E 15 MG + ZINC  11 MG ) 28 TABLETS",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -11851,17 +11864,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Sanso C Plus - 28 Tablets",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Sanso Zinc 25 mg 30-Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Sanso D3 Plus 28-Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "SANSO CAL-D ( VIT. D 400 IU + CALCIUM 800 MG + MAGNESIUM 130 MG + ZINC 5 MG + COPPER 440 MCG + SELENIUM 30 MCG + BORON 7.38 MG ) 30 CHEWABLE TABLETS",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
