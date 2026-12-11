@@ -7,9 +7,8 @@
   },
   "discoveryReasons": {
     "not_found:no_title_match": 97,
-    "review:ocr_mismatch": 1,
-    "review:title_unconfirmed": 1,
-    "not_found:no_good_image": 1
+    "review:conflicting_images": 2,
+    "review:ocr_mismatch": 1
   },
   "ids": []
 }
