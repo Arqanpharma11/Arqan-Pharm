@@ -159,6 +159,23 @@ if(inputs.every(Boolean)){
    mark('register_submit');return registerHandler.call(this,e);
  };
 }
+// Clear only the admin catalog query; keep the existing search and payment preview.
+const adminSearch=document.querySelector('#arqan-admin-catalog-tools #adm-search-input');
+if(adminSearch){
+ const clear=make('button');clear.type='button';clear.id='arqan-admin-clear-search';clear.textContent='مسح بحث الأصناف';
+ clear.setAttribute('aria-controls','adm-search-input');
+ clear.className='mt-2 px-3 rounded-xl border border-arkan-sand bg-white text-arkan-dark text-sm font-extrabold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2';
+ clear.style.minHeight='44px';
+ const updateClear=()=>{clear.hidden=!adminSearch.value;};
+ adminSearch.after(clear);
+ adminSearch.addEventListener('input',updateClear);
+ clear.addEventListener('click',()=>{
+  adminSearch.value='';
+  adminSearch.focus({preventScroll:true});
+  adminSearch.dispatchEvent(new Event('input',{bubbles:true}));
+ });
+ updateClear();
+}
 const admin=document.getElementById('adm-sec-crm');
 if(admin){
  const panel=make('section');panel.id='arqan-funnel-panel';
