@@ -47,6 +47,20 @@ css.textContent += `
 `;
 document.head.append(css);
 const make=(tag,txt)=>{const el=document.createElement(tag);if(txt)el.textContent=txt;return el;};
+// Give keyboard users a direct route past the public header tools.
+const publicHeading=gateway.querySelector('#arqan-premium-hero h2'),publicHeader=document.querySelector('header');
+if(publicHeading&&publicHeader){
+ const jump=make('a','انتقل للمحتوى الرئيسي');
+ jump.id='arqan-public-skip';
+ jump.href='#arqan-premium-hero';
+ publicHeading.setAttribute('tabindex','-1');
+ jump.addEventListener('click',event=>{event.preventDefault();publicHeading.focus();});
+ const syncPublicJump=()=>{jump.hidden=gateway.hidden||gateway.classList.contains('hidden');};
+ syncPublicJump();
+ new MutationObserver(syncPublicJump).observe(gateway,{attributes:true,attributeFilter:['class','hidden']});
+ publicHeader.before(jump);
+ css.textContent+='\n#arqan-public-skip{position:fixed;z-index:60;inset-block-start:10px;inset-inline-start:10px;padding:12px 16px;background:#123d2b;color:#fff;border-radius:10px;font-weight:800;outline:2px solid #bfa164;outline-offset:2px}#arqan-public-skip:not(:focus){clip-path:inset(50%)}#arqan-public-skip[hidden]{display:none!important}#arqan-premium-hero h2{scroll-margin-block-start:8rem}#arqan-premium-hero h2:focus-visible{outline:2px solid #f2d58b;outline-offset:4px}@media print{#arqan-public-skip{display:none!important}}';
+}
 const events=['visit','demo','register_start','register_submit','register_success','whatsapp','order_attempt'];
 const sent=new Set(),inFlight=new Set();let storage;
 try{storage=sessionStorage}catch(_){}
