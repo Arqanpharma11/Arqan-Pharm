@@ -20999,9 +20999,10 @@ function isMinimumOrderExempt(user) {
             document.getElementById('arqan-pack-zoom-level').textContent = label + original;
         }
         function stepArqanPackZoom(step) {
+            const focusedControl = document.activeElement;
             arqanPackZoomIndex = step ? Math.min(arqanPackZoomLevels.length - 1, Math.max(0, arqanPackZoomIndex + step)) : 0;
             updateArqanPackZoom();
-            if (document.activeElement?.disabled) document.getElementById('arqan-pack-zoom-reset').focus();
+            if (focusedControl?.disabled) document.getElementById('arqan-pack-zoom-reset').focus({preventScroll:true});
         }
         window.addEventListener('resize', () => {
             const modal = document.getElementById('product-image-modal');
