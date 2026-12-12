@@ -23218,7 +23218,7 @@ ${url}`);
  const make=(tag,text)=>{const n=document.createElement(tag);if(text)n.textContent=text;return n;};
  const box=make('section');box.id='arkan-concierge';box.setAttribute('aria-label','مقارنة الأصناف المعروضة');box.hidden=true;
  const head=make('div');head.id='arkan-concierge-head';
- const label=make('strong','مقارنة ذكية للأصناف'),actions=make('div'),toggle=make('button','بدء المقارنة'),clear=make('button','مسح الاختيارات');toggle.type=clear.type='button';clear.hidden=true;toggle.setAttribute('aria-pressed','false');actions.append(toggle,clear);head.append(label,actions);box.append(head);
+ const label=make('strong','مقارنة ذكية للأصناف'),actions=make('div'),toggle=make('button','بدء المقارنة'),clear=make('button','مسح الاختيارات');toggle.type=clear.type='button';clear.hidden=true;toggle.setAttribute('aria-pressed','false');label.setAttribute('role','status');label.setAttribute('aria-atomic','true');actions.append(toggle,clear);head.append(label,actions);box.append(head);
  const panel=make('div');panel.id='arkan-compare-panel';panel.hidden=true;
  const grid=make('div');grid.id='arkan-compare-grid';const note=make('div','اختر حتى 3 أصناف من الصفحة الحالية. المقارنة للسعر والخصم المعروضين فقط، وليست توصية علاجية.');note.id='arkan-compare-note';panel.append(grid,note);box.append(panel);lounge.after(box);
  let enabled=false,queued=false;
@@ -23235,7 +23235,8 @@ ${url}`);
      card.append(dl);grid.append(card);
    }
    if(!grid.childElementCount)grid.append(make('p','لم يتم اختيار أصناف بعد.'));
-   label.textContent=enabled?'مقارنة ذكية • '+chosen.size+' / 3':'مقارنة ذكية للأصناف';
+   const selectionLabel=enabled?'مقارنة ذكية • '+chosen.size+' / 3':'مقارنة ذكية للأصناف';
+   if(label.textContent!==selectionLabel)label.textContent=selectionLabel;
    for(const [row,b] of buttons){b.setAttribute('aria-pressed',String(chosen.has(row)));b.textContent=chosen.has(row)?'✓ تم الاختيار':'＋ قارن';b.disabled=!chosen.has(row)&&chosen.size>=3;}
  }
  function removeButtons(){for(const b of buttons.values())b.remove();buttons.clear();chosen.clear();}
