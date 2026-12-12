@@ -23245,6 +23245,8 @@ ${url}`);
      if(buttons.has(row))continue;
      const anchor=row.cells[0].querySelector('a[title="فتح بحث صور الصنف في Google Images"]');
      const b=make('button','＋ قارن');b.type='button';b.className='arkan-compare-pick';b.setAttribute('aria-pressed','false');
+     const productName=(anchor.firstChild?.nodeValue || anchor.textContent).trim().replace(/\s+/g,' ');
+     if(productName)b.setAttribute('aria-label','قارن: '+productName);
      b.addEventListener('click',()=>{if(chosen.has(row))chosen.delete(row);else if(chosen.size<3)chosen.add(row);draw();});
      anchor.parentElement.append(b);buttons.set(row,b);
    }
