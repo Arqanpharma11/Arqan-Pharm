@@ -138,8 +138,9 @@ html:not(.arkan-ui-ready) .gap-2,html:not(.arkan-ui-ready) .gap-3,html:not(.arka
 html:not(.arkan-ui-ready) .w-full{width:100%}
 html:not(.arkan-ui-ready) .fixed{position:fixed}
 html:not(.arkan-ui-ready) .inset-0{inset:0}
-html:not(.arkan-ui-ready) #share-qr-modal{z-index:90;padding:16px;overflow:auto;background:#000b}
-html:not(.arkan-ui-ready) #share-qr-modal>div{background:white;max-width:480px;padding:16px;border-radius:16px;margin:auto}
+#share-qr-modal{position:fixed;inset:0;margin:auto;width:calc(100% - 32px);max-width:28rem;max-height:calc(100% - 32px);overflow:auto;padding:0;border:0;border-radius:24px;background:#fff;color:#123b2d}
+#share-qr-modal:not([open]){display:none}
+#share-qr-modal::backdrop{background:#000a;backdrop-filter:blur(4px)}
 </style>
     <style>
         body {
@@ -1472,14 +1473,14 @@ window.arkanFirebaseReady=(function(){
     <!-- =========================================================
          SHARE & QR CODE MODAL
          ========================================================= -->
-    <div id="share-qr-modal" class="hidden fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+    <dialog id="share-qr-modal" class="no-print" aria-labelledby="share-qr-title">
         <div class="bg-white rounded-3xl max-w-md w-full border-2 border-arkan-sand shadow-2xl overflow-hidden animate-fade-in">
             <div class="bg-arkan-dark text-white px-6 py-4 flex items-center justify-between">
                 <div>
-                    <h3 class="text-base font-black text-arkan-sand">مشاركة منصة مخزن أركان</h3>
+                    <h3 id="share-qr-title" class="text-base font-black text-arkan-sand">مشاركة منصة مخزن أركان</h3>
                     <p class="text-[11px] text-arkan-cream/80">امسح رمز الاستجابة السريعة أو انسخ الرابط المباشر</p>
                 </div>
-                <button type="button" onclick="closeShareAndQRModal()" aria-label="إغلاق نافذة المشاركة" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white font-black cursor-pointer">✕</button>
+                <button type="button" onclick="closeShareAndQRModal()" aria-label="إغلاق نافذة المشاركة" autofocus class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white font-black cursor-pointer">✕</button>
             </div>
             <div class="p-6 space-y-4 text-center">
                 <div class="bg-arkan-light border-2 border-arkan-sand rounded-2xl p-4 inline-flex flex-col items-center justify-center shadow-inner">
@@ -1512,7 +1513,7 @@ window.arkanFirebaseReady=(function(){
                 </div>
             </div>
         </div>
-    </div>
+    </dialog>
 
     <!-- =========================================================
          INSTALL DIAGNOSTIC & SIMULATION MODAL (تشغيل تجريبي للتثبيت)
@@ -22641,11 +22642,12 @@ function isMinimumOrderExempt(user) {
             const urlInput = document.getElementById('share-url-input');
             if (urlInput) urlInput.value = shareUrl;
             renderQRCodeInto('modal-qr-container', shareUrl, 192);
-            document.getElementById('share-qr-modal').classList.remove('hidden');
+            const shareDialog = document.getElementById('share-qr-modal');
+            if (!shareDialog.open) shareDialog.showModal();
         }
 
         function closeShareAndQRModal() {
-            document.getElementById('share-qr-modal').classList.add('hidden');
+            document.getElementById('share-qr-modal').close();
         }
 
         async function sharePlatformLink() {
