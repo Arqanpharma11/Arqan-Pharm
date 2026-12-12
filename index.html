@@ -711,7 +711,7 @@ window.arkanFirebaseReady=(function(){
                     <div>
                         <label for="adm-search-input">ابحث في الأصناف</label>
                         <input type="text" id="adm-search-input" aria-keyshortcuts="Alt+/" oninput="renderAdminProductsTable()"
-                            placeholder="اسم الصنف أو التصنيف" dir="auto" enterkeyhint="search"
+                            placeholder="اسم الصنف أو التصنيف" dir="auto" enterkeyhint="search" autocorrect="off" autocapitalize="none" spellcheck="false"
                             class="w-full bg-arkan-light border border-arkan-sand rounded-xl px-3 py-2.5 font-bold">
                     </div>
                     <div>
@@ -911,7 +911,7 @@ window.arkanFirebaseReady=(function(){
                         <div id="arkan-pharm-search-wrap" style="display:flex;align-items:center;gap:8px;flex:0 0 100%;width:100%;min-width:0;max-width:100%;position:static;box-sizing:border-box">
                             <input type="text" id="pharm-search-input" aria-keyshortcuts="Alt+/" oninput="renderPharmacistCatalog()"
                                 placeholder="ابحث باسم الصنف بالعربي أو الإنجليزي"
-                                autocomplete="off" dir="auto" enterkeyhint="search"
+                                autocomplete="off" dir="auto" enterkeyhint="search" autocorrect="off" autocapitalize="none" spellcheck="false"
                                 style="display:block!important;position:static!important;box-sizing:border-box!important;flex:1 1 0!important;width:0!important;min-width:0!important;max-width:100%!important;height:48px!important;padding:10px 14px!important;border:1px solid #597d67!important;border-radius:12px!important;background:#fff!important;color:#172b22!important;-webkit-text-fill-color:#172b22!important;caret-color:#172b22!important;font:700 16px/normal Arial,Tahoma,sans-serif!important;letter-spacing:normal!important;text-indent:0!important;text-shadow:none!important;opacity:1!important;visibility:visible!important;appearance:none!important;-webkit-appearance:none!important;filter:none!important;transform:none!important;clip-path:none!important"
                                 class="font-bold">
                             <button type="button" id="pharm-clear-search" onclick="clearPharmSearch(true)"
