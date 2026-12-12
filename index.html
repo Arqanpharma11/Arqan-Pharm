@@ -742,9 +742,9 @@ window.arkanFirebaseReady=(function(){
                         class="bg-emerald-700 hover:bg-emerald-800 text-white px-3 py-2 rounded-xl text-xs font-extrabold cursor-pointer">
                         تصدير كشف صور الأصناف
                     </button>
-                    <label class="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 px-3 py-2 rounded-xl text-xs font-extrabold cursor-pointer">
+                    <label class="arqan-admin-photo-import bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 px-3 py-2 rounded-xl text-xs font-extrabold cursor-pointer">
                         استيراد صور مؤكدة دفعة واحدة
-                        <input id="product-image-manifest-input" type="file" accept=".json,application/json" class="hidden" onchange="importProductImageManifest(this)">
+                        <input id="product-image-manifest-input" type="file" accept=".json,application/json" class="arqan-admin-photo-import-input" onchange="importProductImageManifest(this)">
                     </label>
                     <span id="product-image-manifest-status" class="text-[10px] font-bold text-emerald-800" aria-live="polite"></span>
                     <span id="product-image-coverage" class="text-[10px] font-black text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-2 py-1"></span>
@@ -23950,6 +23950,18 @@ img[src*="arqan-logo-3d.png"][alt="Arkan"]{border:0!important;background:transpa
   #arqan-admin-catalog-tools :is(#adm-search-input, #adm-preview-mode):focus-visible {
     outline: 2px solid #805914;
     outline-offset: 2px;
+  }
+  #arqan-admin-catalog-tools .arqan-admin-photo-import { position: relative; }
+  #arqan-admin-catalog-tools .arqan-admin-photo-import:focus-within {
+    outline: 2px solid #145c40;
+    outline-offset: 2px;
+  }
+  #arqan-admin-catalog-tools .arqan-admin-photo-import-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
   #arqan-admin-catalog-tools #adm-search-feedback:not(:empty) {
     margin-block-start: 8px;
