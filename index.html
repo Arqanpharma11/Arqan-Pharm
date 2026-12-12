@@ -604,7 +604,7 @@ window.arkanFirebaseReady=(function(){
                                 <button type="button" onclick="openShareAndQRModal()" class="text-[11px] font-extrabold text-arkan-primary underline cursor-pointer">تكبير الكود</button>
                             </div>
                             <div class="bg-white p-2.5 rounded-2xl border border-arkan-sand inline-flex items-center justify-center shadow-sm mx-auto">
-                                <div id="gateway-qr-container" class="w-[116px] h-[116px] flex items-center justify-center"><img src="./assets/arkan-platform-qr.svg" width="112" height="112" alt="QR Code" style="display:block;width:112px;height:112px;max-width:100%;object-fit:contain"></div>
+                                <div id="gateway-qr-container" class="w-[116px] h-[116px] flex items-center justify-center"><img src="./assets/arkan-platform-qr.svg" width="112" height="112" alt="رمز QR لفتح منصة أركان" style="display:block;width:112px;height:112px;max-width:100%;object-fit:contain"></div>
                             </div>
                             <p class="text-[11px] text-arkan-bronze font-bold">امسح الكود بكاميرا الموبايل لفتح المنصة وتثبيتها مباشرة</p>
                         </div>
@@ -1479,16 +1479,16 @@ window.arkanFirebaseReady=(function(){
                     <h3 class="text-base font-black text-arkan-sand">مشاركة منصة مخزن أركان</h3>
                     <p class="text-[11px] text-arkan-cream/80">امسح رمز الاستجابة السريعة أو انسخ الرابط المباشر</p>
                 </div>
-                <button type="button" onclick="closeShareAndQRModal()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white font-black cursor-pointer">✕</button>
+                <button type="button" onclick="closeShareAndQRModal()" aria-label="إغلاق نافذة المشاركة" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 text-white font-black cursor-pointer">✕</button>
             </div>
             <div class="p-6 space-y-4 text-center">
                 <div class="bg-arkan-light border-2 border-arkan-sand rounded-2xl p-4 inline-flex flex-col items-center justify-center shadow-inner">
-                    <div id="modal-qr-container" class="w-[200px] h-[200px] flex items-center justify-center bg-white p-2 rounded-xl"><img src="./assets/arkan-platform-qr.svg" width="192" height="192" alt="QR Code" style="display:block;width:192px;height:192px;max-width:100%;object-fit:contain"></div>
+                    <div id="modal-qr-container" class="w-[200px] h-[200px] flex items-center justify-center bg-white p-2 rounded-xl"><img src="./assets/arkan-platform-qr.svg" width="192" height="192" alt="رمز QR لفتح منصة أركان" style="display:block;width:192px;height:192px;max-width:100%;object-fit:contain"></div>
                     <span class="mt-2 text-[11px] font-extrabold text-arkan-primary">مخزن أركان للأدوية - القاهرة</span>
                 </div>
 
                 <div class="bg-arkan-cream border border-arkan-sand rounded-xl p-2.5 flex items-center gap-2">
-                    <input type="text" id="share-url-input" readonly
+                    <input type="text" id="share-url-input" aria-label="رابط منصة أركان للمشاركة" readonly
                         class="num-en flex-1 bg-transparent text-xs font-bold text-arkan-dark focus:outline-none text-left" dir="ltr">
                     <button type="button" onclick="copyPlatformLink()"
                         class="bg-arkan-dark text-white px-3 py-1.5 rounded-lg text-xs font-extrabold cursor-pointer shrink-0">
@@ -22475,7 +22475,8 @@ function isMinimumOrderExempt(user) {
             const unit=Math.max(2,Math.ceil(size/matrix.length));
             canvas.width=canvas.height=unit*matrix.length;
             canvas.style.cssText='display:block;max-width:100%;width:'+size+'px;height:'+size+'px;image-rendering:pixelated';
-            canvas.setAttribute('aria-label','QR Code');
+            canvas.setAttribute('role','img');
+            canvas.setAttribute('aria-label','رمز QR لفتح منصة أركان');
             const ctx=canvas.getContext('2d');
             if(!ctx)return;
             ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
