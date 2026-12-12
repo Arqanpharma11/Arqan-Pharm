@@ -976,7 +976,7 @@ window.arkanFirebaseReady=(function(){
             <div class="flex flex-wrap items-center gap-3 text-xs">
                 <span class="font-bold text-arkan-dark">التوصيل داخل القاهرة فقط • أول طلب مؤهل 5,000 ج.م بعد مراجعة الطلبات السابقة • الطلبات التالية 10,000 ج.م (إلا للحسابات المعفاة)</span>
                 <span class="text-arkan-sand">|</span>
-                <span class="font-extrabold text-arkan-bronze">المتاح: <span id="pharm-visible-count" class="num-en text-arkan-dark">0</span> صنف</span>
+                <span id="pharm-results-status" class="font-extrabold text-arkan-bronze" role="status" aria-atomic="true">نتائج الكتالوج: <span id="pharm-visible-count" class="num-en text-arkan-dark">0</span> صنف</span>
             </div>
         </div>
 
@@ -21768,7 +21768,9 @@ function isMinimumOrderExempt(user) {
                     item.en.toLowerCase().includes(query)));
             }
 
-            document.getElementById('pharm-visible-count').textContent = filtered.length;
+            const visibleCount = document.getElementById('pharm-visible-count');
+            const nextCount = String(filtered.length);
+            if (visibleCount.textContent !== nextCount) visibleCount.textContent = nextCount;
 
             if (filtered.length === 0) {
                 tbody.innerHTML = '';
