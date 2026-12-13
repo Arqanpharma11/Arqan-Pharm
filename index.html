@@ -342,7 +342,7 @@ window.arkanFirebaseReady=(function(){
                         </div>
                     </div>
 
-                    <button type="button" id="mobile-cart-trigger" aria-controls="pharm-cart-sidebar" onclick="toggleMobileCart()"
+                    <button type="button" id="mobile-cart-trigger" aria-controls="pharm-cart-sidebar" onclick="toggleMobileCart(this)"
                         class="lg:hidden bg-arkan-primary hover:bg-arkan-dark text-white px-3.5 py-2 rounded-xl text-xs font-extrabold flex items-center gap-1.5 shadow cursor-pointer">
                         <span>سلة الطلبية</span>
                         <span id="mobile-cart-count" class="num-en bg-arkan-sand text-arkan-dark px-2 py-0.5 rounded-full text-[11px]">0</span>
@@ -919,7 +919,7 @@ window.arkanFirebaseReady=(function(){
                                 aria-label="مسح البحث" class="hidden text-arkan-dark font-bold cursor-pointer"
                                 style="position:static;flex:0 0 44px;width:44px;height:44px;border:1px solid #b7dacb;border-radius:10px;background:#edf5ef;color:#123b2d">مسح</button>
                         </div>
-                        <button type="button" class="arqan-store-cart-pill" aria-controls="pharm-cart-sidebar" onclick="openArqanCatalogCart()">
+                        <button type="button" class="arqan-store-cart-pill" aria-controls="pharm-cart-sidebar" onclick="openArqanCatalogCart(this)">
                             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h2l3 12h11l3-8H5"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg>
                             <span>السلة</span><strong dir="ltr" id="arqan-store-cart-total">0.00</strong><span>ج.م</span>
                             <span id="arqan-store-cart-count" class="arqan-store-cart-count">0</span>
@@ -21712,12 +21712,16 @@ function isMinimumOrderExempt(user) {
             renderPharmacistCatalog();
         }
 
-        function openArqanCatalogCart() {
+        let arqanMobileCartOpener;
+        function openArqanCatalogCart(trigger) {
             const sidebar = document.getElementById('pharm-cart-sidebar');
             if (!sidebar) return;
-            if (sidebar.classList.contains('hidden')) toggleMobileCart();
-            else sidebar.scrollIntoView({ block: 'start' });
-            document.getElementById('pharm-cart-items')?.focus({ preventScroll: true });
+            if (sidebar.classList.contains('hidden')) toggleMobileCart(trigger);
+            else {
+                if (trigger) arqanMobileCartOpener = trigger;
+                sidebar.scrollIntoView({ block: 'start' });
+                document.getElementById('pharm-cart-items')?.focus({ preventScroll: true });
+            }
         }
 
         function renderPharmacistCatalog() {
@@ -22043,12 +22047,18 @@ function isMinimumOrderExempt(user) {
                     '<button type="button" onclick="changePharmCartQty(' + prod.id + ', -' + qty + ')" aria-label="حذف الصنف من السلة" aria-describedby="pharm-cart-product-' + id + '" class="arqan-cart-remove text-emerald-700 hover:bg-emerald-50 px-1.5 py-0.5 rounded font-black cursor-pointer" title="حذف الصنف">✕</button></div></div></div>';
             }).join('');
         }
-        function toggleMobileCart() {
+        function toggleMobileCart(trigger) {
             const sidebar = document.getElementById('pharm-cart-sidebar');
             if (!sidebar) return;
             sidebar.classList.toggle('hidden');
             if (!sidebar.classList.contains('hidden')) {
+                arqanMobileCartOpener = trigger;
                 sidebar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                document.getElementById('pharm-cart-items')?.focus({ preventScroll: true });
+            } else {
+                const returnTo = trigger || arqanMobileCartOpener;
+                arqanMobileCartOpener = undefined;
+                if (returnTo?.getClientRects().length) returnTo.focus();
             }
         }
 
