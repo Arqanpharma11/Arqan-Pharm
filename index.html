@@ -23223,6 +23223,9 @@ ${url}`);
  #arkan-compare-grid dd:last-child{color:#166534}
  #arkan-compare-note{margin-top:6px;font-size:11px;color:#448066}
 }
+@media screen and (max-width: 640px){
+ #arkan-compare-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+}
 @media print{#arkan-concierge,.arkan-compare-pick{display:none!important}}
 </style>
 <script>
