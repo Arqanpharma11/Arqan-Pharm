@@ -13,7 +13,7 @@
   "previous_verified_listing_form_mismatch": 4,
   "dosage_form_mismatch": 12,
   "commercial_brand_mismatch": 117,
-  "english_trade_name_missing": 64,
+  "english_trade_name_missing": 65,
   "unconfirmed_trade_variant": 31
  },
  "instructions": "Open and inspect each surviving actual pack. Confirm trade name, strength, form, and pack count. Only then approve; the candidate title alone is not sufficient.",
@@ -13440,6 +13440,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "سوبر كولاجين 90 قرص - نيوسيل",
+     "source": "AlFouad Pharmacies",
+     "reason": "english_trade_name_missing"
+    },
+    {
      "title": "سوبر مارين كولاجين بودر 200 جرام - نيوسيل",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
@@ -15804,17 +15809,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "صابون دوف 100 غرام وردي",
+     "source": "AlFouad Pharmacies",
+     "reason": "english_trade_name_missing"
+    },
+    {
      "title": "صابون المزاج أحلام الزهور 115 جرام",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     },
     {
      "title": "صابون أليجون للبشرة الدهنية 100 جرام",
-     "source": "AlFouad Pharmacies",
-     "reason": "english_trade_name_missing"
-    },
-    {
-     "title": "صابون ستارفيل لحب الشباب 100 جرام",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     }
@@ -22849,17 +22854,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "ماسك لوريال أبسلوت ريبير 500 مل",
+     "source": "AlFouad Pharmacies",
+     "reason": "english_trade_name_missing"
+    },
+    {
      "title": "ماسك الشفايف الجيلي المرطب بالبطيخ والبيبتيد من فاكيشن 20 مل",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     },
     {
      "title": "ماسك لوريال بروفيسيونال كيراتين ألفا سليك لفرد وترميم الشعر 250 مل",
-     "source": "AlFouad Pharmacies",
-     "reason": "english_trade_name_missing"
-    },
-    {
-     "title": "ماسك لوريال ابسيليوت لترميم الشعر 250 مل",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     }
@@ -22874,17 +22879,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "ماسك لوريال أبسلوت ريبير 500 مل",
+     "source": "AlFouad Pharmacies",
+     "reason": "english_trade_name_missing"
+    },
+    {
      "title": "ماسك الشفايف الجيلي المرطب بالبطيخ والبيبتيد من فاكيشن 20 مل",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     },
     {
      "title": "ماسك لوريال بروفيسيونال كيراتين ألفا سليك لفرد وترميم الشعر 250 مل",
-     "source": "AlFouad Pharmacies",
-     "reason": "english_trade_name_missing"
-    },
-    {
-     "title": "ماسك لوريال ابسيليوت لترميم الشعر 250 مل",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     }
