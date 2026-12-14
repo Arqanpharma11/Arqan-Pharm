@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-13T23:19:18.909Z",
+  "runAt": "2026-12-14T00:23:00.224Z",
   "masterItems": 4489,
   "cloudItems": 0,
   "catalogItems": 4489,
@@ -7,7 +7,7 @@
   "unapprovedCatalogItems": 3801,
   "autoPublishedCount": 3364,
   "publishedThisRun": 0,
-  "searchAttempted": 13,
+  "searchAttempted": 11,
   "searchHits": 0,
   "searchErrors": 1,
   "rejectionReasons": {},
@@ -31,20 +31,20 @@
   "providerHealth": {
     "commons.wikimedia.org": {
       "failures": 1,
-      "retryAt": "2026-12-13T23:39:18.508Z",
-      "lastSuccess": "2026-12-13T23:19:17.344Z",
+      "retryAt": "2026-12-14T00:42:59.823Z",
+      "lastSuccess": "2026-12-14T00:22:58.668Z",
       "lastError": "429"
     },
     "world.openfoodfacts.org": {
-      "failures": 1,
-      "retryAt": "2026-12-13T23:39:04.251Z",
+      "failures": 2,
+      "retryAt": "2026-12-14T00:42:44.615Z",
       "lastSuccess": "2026-12-13T23:19:02.426Z",
       "lastError": "503"
     },
     "eg-drugs-api.mahmoudfalous.workers.dev": {
       "failures": 0,
       "retryAt": null,
-      "lastSuccess": "2026-12-13T23:19:16.988Z"
+      "lastSuccess": "2026-12-14T00:22:59.814Z"
     },
     "world.openbeautyfacts.org": {
       "failures": 0,
