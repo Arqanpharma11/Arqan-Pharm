@@ -22895,6 +22895,7 @@ ${url}`);
   #arkan-welcome-note small{display:block;font-size:11px;color:#dbece1;line-height:1.6}
   .arkan-section-enter{animation:arqanSectionIn .18s ease-out both}
   .arkan-tap-glow{position:fixed;z-index:90;pointer-events:none;width:36px;height:36px;margin:-18px;border-radius:50%;background:#a4d8c1;animation:arqanTapGlow .32s ease-out both}
+  @media(max-width:639px){#toast-container{max-width:min(24rem,calc(100% - 2.5rem));padding-inline:0}}
   #toast-container>div{animation:arqanWelcomeIn .2s ease-out both}
   @media(prefers-reduced-motion:reduce){#arkan-welcome-note,#toast-container>div,.arkan-section-enter{animation:none;transition:none}.arkan-tap-glow{display:none}}
 }
