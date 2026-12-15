@@ -21372,6 +21372,9 @@ function isMinimumOrderExempt(user) {
                 .replace(/[^a-z0-9./% ]/g, ' ').replace(/\s+/g, ' ').trim();
             const en = norm(getEn(item));
             const label = norm(candidate[1]);
+            // A shared cosmetics brand or SPF number cannot identify this serum.
+            if (String(item.id) === '2741' &&
+                (!/\bniacinamide\b/.test(label) || !/\bserum\b/.test(label) || !/\b30\s*ml\b/.test(label))) return false;
             // No reliable Latin drug brand? Do not try to infer it from Arabic.
             const brand = en.match(/^[a-z][a-z0-9-]*/)?.[0];
             const other = label.match(/^[a-z][a-z0-9-]*/)?.[0];
