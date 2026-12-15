@@ -1362,6 +1362,22 @@
       "manualVisualInspected": true,
       "matchReason": "product_pack_visually_checked_against_catalog_and_source_listing"
     },
+    "380": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/380.webp",
+      "source": "chefaa.com",
+      "sourcePage": "https://chefaa.com/blog/الفيرينسبازم-alverin-spasm/",
+      "originalImageUrl": "https://chefaa.com/blog/wp-content/uploads/2025/03/الفيرينسبازم-اقراص.webp",
+      "catalogName": "الفيرنسبازم اقراص",
+      "englishName": "",
+      "title": "الفيرنسبازم اقراص",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "993f0f28981066e7d8b47c215dfa9782ecc66d4892198d798df495768eefaca6",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "382": {
       "catalogName": "الفيولين ب شراب",
       "englishName": "Alfiolin B Syrup",
