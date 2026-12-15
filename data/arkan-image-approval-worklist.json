@@ -3,10 +3,10 @@
  "version": 1,
  "totalCatalogItems": 4218,
  "candidateItemsReviewed": 1332,
- "metadataPassItemCount": 637,
+ "metadataPassItemCount": 636,
  "status": "metadata_filtered_NOT_VISUALLY_APPROVED",
  "rejectionCounts": {
-  "metadata_pass_needs_visual_review": 637,
+  "metadata_pass_needs_visual_review": 636,
   "modified_release_not_confirmed": 1,
   "strength_or_stage_not_present_in_catalog": 966,
   "strength_stage_or_pack_mismatch": 80,
@@ -14,7 +14,8 @@
   "dosage_form_mismatch": 12,
   "commercial_brand_mismatch": 118,
   "english_trade_name_missing": 65,
-  "unconfirmed_trade_variant": 31
+  "unconfirmed_trade_variant": 31,
+  "vacation_niacinamide_serum_variant_mismatch": 3
  },
  "instructions": "Open and inspect each surviving actual pack. Confirm trade name, strength, form, and pack count. Only then approve; the candidate title alone is not sufficient.",
  "items": [
@@ -16292,35 +16293,26 @@
    "id": 2741,
    "name": "فاكيشن نياسينميد سيرم30مل",
    "englishName": "Vacation",
-   "status": "metadata_pass_needs_visual_review",
+   "status": "needs_corrected_candidate",
    "exactMatchConfirmed": false,
-   "reviewCandidates": [
+   "reviewCandidates": [],
+   "excluded": [
     {
      "title": "Vacation Pro-Series Glycolic Acid Serum - 30ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/64331.jpg?v=1797258624",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/vacation-pro-series-glycolic-acid-serum-30ml",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
+     "source": "Bloom Pharmacy",
+     "reason": "vacation_niacinamide_serum_variant_mismatch"
     },
     {
      "title": "Vacation Aqua Repair Strawberry Bubblegum SPF 30 Lip Balm - 15gm",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/64330_1.jpg?v=1797258440",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/vacation-aqua-repair-strawberry-bubblegum-spf-30-lip-balm-15gm",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
+     "source": "Bloom Pharmacy",
+     "reason": "vacation_niacinamide_serum_variant_mismatch"
     },
     {
      "title": "Vacation Aqua Repair Honey & Cocoa Butter SPF 30 Lip Balm - 15gm",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/64328_1.jpg?v=1797257260",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/vacation-aqua-repair-honey-cocoa-butter-spf-30-lip-balm-15gm",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
+     "source": "Bloom Pharmacy",
+     "reason": "vacation_niacinamide_serum_variant_mismatch"
     }
-   ],
-   "excluded": []
+   ]
   },
   {
    "id": 2742,
