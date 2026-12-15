@@ -58,6 +58,13 @@ def check(item, candidate, reference):
     if not title.startswith(english + " "):
         return "commercial_brand_mismatch"
     name = norm(item["name"])
+    # This brand spans several materially different cosmetic product lines.
+    if str(item.get("id")) == "2741" and not (
+        re.search(r"\bniacinamide\b", title)
+        and re.search(r"\bserum\b", title)
+        and re.search(r"\b30\s*ml\b", title)
+    ):
+        return "vacation_niacinamide_serum_variant_mismatch"
     required = number_tokens(name)
     found = number_tokens(title)
     if not required:
