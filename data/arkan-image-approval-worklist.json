@@ -2,17 +2,17 @@
  "format": "arkan-image-approval-worklist",
  "version": 1,
  "totalCatalogItems": 4218,
- "candidateItemsReviewed": 1333,
+ "candidateItemsReviewed": 1332,
  "metadataPassItemCount": 637,
  "status": "metadata_filtered_NOT_VISUALLY_APPROVED",
  "rejectionCounts": {
   "metadata_pass_needs_visual_review": 637,
   "modified_release_not_confirmed": 1,
-  "strength_or_stage_not_present_in_catalog": 969,
+  "strength_or_stage_not_present_in_catalog": 966,
   "strength_stage_or_pack_mismatch": 80,
   "previous_verified_listing_form_mismatch": 4,
   "dosage_form_mismatch": 12,
-  "commercial_brand_mismatch": 117,
+  "commercial_brand_mismatch": 118,
   "english_trade_name_missing": 65,
   "unconfirmed_trade_variant": 31
  },
@@ -3721,21 +3721,6 @@
     {
      "title": "Pravotin - 30 Sachets",
      "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
-  },
-  {
-   "id": 965,
-   "name": "بران كبسول ميباكو",
-   "englishName": "Bran",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Bran 400 mg - 60 Capsules",
-     "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -9413,17 +9398,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Dg Care Clove Mouthwash - 350ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Dg - Care Wash  Clove  Mouth . Wash  220 Ml (389987)  قرنفل",
      "source": "Azzam Pharmacy",
      "reason": "commercial_brand_mismatch"
     },
     {
      "title": "Dg - Care  0.1%  75 Gm  Toothpaste (Oral Gel) #",
+     "source": "Azzam Pharmacy",
+     "reason": "commercial_brand_mismatch"
+    },
+    {
+     "title": "Dg - Care Wash  Clove  Mouth . Wash  125 Ml (389987)  قرنفل",
      "source": "Azzam Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -15689,18 +15674,18 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Shaan Body Milk Lotion - 300ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/products/shaan-body-milk-lotion-for-dry-to-very-dry-skin-300ml-550864.jpg?v=1708357949",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/shaan-body-milk-lotion-for-dry-to-very-dry-skin-300ml",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "Shaan BODY MILK VANILLA COCONUT 300ML",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/75.webp?v=1779986529",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/shaan-body-milk-vanilla-coconut-300ml",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Shaan Tulip Rose Body Milk Lotion - 300ml",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/shaan-tulip-rose-body-milk-lotion-300ml-237890.webp?v=1735269041",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/shaan-tulip-rose-body-milk-lotion-300ml",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -15740,14 +15725,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Shaan Facial Cleanser Gel For All Skin Types – 250ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/products/shaan-facial-cleanser-gel-for-all-skin-types-250ml-652250.jpg?v=1708357950",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/shaan-facial-cleanser-gel-for-all-skin-types-250ml",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "SHAAN INTIMATE FEMININE CLEANSER VITAMIN E 250ML",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/2024-06-22T152926.726.webp?v=1780274151",
      "sourceName": "Re3aya Pharmacy",
@@ -15760,6 +15737,14 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Shaan-Facial-Cleanser-Anwar-Store-600.webp?v=1779986595",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/shaan-facial-cleanser",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Shaan Facial Cleanser 250Ml",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/356934.webp?v=1786649180",
+     "sourceName": "Azzam Pharmacy",
+     "productPage": "https://azzampharmacy.com/products/shaan-facial-cleanser-250ml-13948",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -16162,17 +16147,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "title": "Vacation Piña Colada Whitening Deodorant Roll On - 50ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Niacinamide 10% Face Serum - 30ml",
+     "title": "Vacation Aqua Repair Body Milk - 300ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Pro-Series Glycolic Acid Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16187,17 +16172,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Vacation Wrinkless Retinole Eye Cream - 15ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Vacation Aqua repair cica cream gel 60ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Vacation Sunscreen Cream SPF50+ 60 ml | واقي شمس فاكيشن SPF50+ 60 مل",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "VACATION WHITE NIGHT CREAM  60ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16212,17 +16197,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "title": "Vacation Piña Colada Whitening Deodorant Roll On - 50ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Niacinamide 10% Face Serum - 30ml",
+     "title": "Vacation Aqua Repair Body Milk - 300ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Pro-Series Glycolic Acid Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16237,17 +16222,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "title": "Vacation Piña Colada Whitening Deodorant Roll On - 50ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Niacinamide 10% Face Serum - 30ml",
+     "title": "Vacation Aqua Repair Body Milk - 300ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Pro-Series Glycolic Acid Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16262,17 +16247,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Vacation Wrinkless Retinole Eye Cream - 15ml",
+     "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Vacation Aqua repair cica cream gel 60ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Vacation Sunscreen Cream SPF50+ 60 ml | واقي شمس فاكيشن SPF50+ 60 مل",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "VACATION WHITE NIGHT CREAM  60ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16287,17 +16272,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Vacation Sunscreen SPF 50+ Gel - 60ml",
+     "title": "Vacation Piña Colada Whitening Deodorant Roll On - 50ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Niacinamide 10% Face Serum - 30ml",
+     "title": "Vacation Aqua Repair Body Milk - 300ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
+     "title": "Vacation Pro-Series Glycolic Acid Serum - 30ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16311,26 +16296,26 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Vacation Niacinamide 10% Face Serum - 30ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/vacation-niacinamide-10-face-serum-30ml-9861850.jpg?v=1767993066",
+     "title": "Vacation Pro-Series Glycolic Acid Serum - 30ml",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/64331.jpg?v=1797258624",
      "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/vacation-niacinamide-10-face-serum-30ml",
+     "productPage": "https://www.bloompharmacy.com/products/vacation-pro-series-glycolic-acid-serum-30ml",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Vacation Aqua-Repair SPF 30+ Pina Colada Lip Balm - 15gm",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/vacation-aqua-repair-spf-30-pina-colada-lip-balm-15gm-1152687.jpg?v=1787867834",
+     "title": "Vacation Aqua Repair Strawberry Bubblegum SPF 30 Lip Balm - 15gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/64330_1.jpg?v=1797258440",
      "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/vacation-aqua-repair-spf-30-pina-colada-lip-balm-15gm",
+     "productPage": "https://www.bloompharmacy.com/products/vacation-aqua-repair-strawberry-bubblegum-spf-30-lip-balm-15gm",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Vacation Caffeine 5% Serum - 30ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/vacation-caffeine-5-serum-30ml-1472772.jpg?v=1767115386",
+     "title": "Vacation Aqua Repair Honey & Cocoa Butter SPF 30 Lip Balm - 15gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/64328_1.jpg?v=1797257260",
      "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/vacation-caffeine-5-serum-30ml",
+     "productPage": "https://www.bloompharmacy.com/products/vacation-aqua-repair-honey-cocoa-butter-spf-30-lip-balm-15gm",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -18245,11 +18230,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
-    {
-     "title": "Capixy Hair Fertlizer Cream - 120ml",
-     "source": "Bloom Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
     {
      "title": "Capixy Cream 120ml",
      "source": "Re3aya Pharmacy",
@@ -23518,14 +23498,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Mounjaro Kwikpen 2.5 Mg / 0.6 Ml x 4 Doses",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/mounjaro-25-mg-prefilled-pen-1-pen-4-doses-1060295.jpg?v=1755044892",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/mounjaro-2-5-mg-prefilled-pen-1-pen-4-doses",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "MOUNJARO 2.5 MG 1 PEN Mounjaro",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/rn-image_picker_lib_temp_711cec57-5ae7-4f6d-b287-15f5a1920ce4.jpg?v=1784326715",
      "sourceName": "Re3aya Pharmacy",
@@ -23540,6 +23512,14 @@
      "productPage": "https://azzampharmacy.com/products/mounjaro-2-5-mg-0-5-ml-s-c-4-vial-32370",
      "score": 0.76,
      "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Mounjaro  2.5 Mg / 0.6 Ml  S.c.  1 Kwik-Pen  2.4 Ml / 4 Doses",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/616583-1.webp?v=1786651810",
+     "sourceName": "Azzam Pharmacy",
+     "productPage": "https://azzampharmacy.com/products/mounjaro-2-5-mg-0-6-ml-s-c-1-kwik-pen-2-4-ml-4-doses-37761",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
     }
    ],
    "excluded": []
@@ -23552,23 +23532,23 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Mounjaro Kwikpen 5 Mg / 0.6 Ml x 4 Doses",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/files/mounjaro-5-mg-prefilled-pen-1-pen-4-doses-5227845.jpg?v=1755044894",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/mounjaro-5-mg-prefilled-pen-1-pen-4-doses",
+     "title": "MOUNJARO 5 MG 1 PEN Mounjaro",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/rn-image_picker_lib_temp_5decfce4-e37e-4f8c-9469-d5810c2027a4.jpg?v=1784329613",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/mounjaro-5-mg-1-pen-mounjaro-copy",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
    ],
    "excluded": [
     {
-     "title": "Mounjaro Kwikpen 2.5 Mg / 0.6 Ml x 4 Doses",
+     "title": "Mounjaro Kwikpen 7.5 Mg / 0.6 Ml x 4 Doses",
      "source": "Bloom Pharmacy",
      "reason": "strength_stage_or_pack_mismatch"
     },
     {
-     "title": "Mounjaro Kwikpen 7.5 Mg / 0.6 Ml x 4 Doses",
-     "source": "Bloom Pharmacy",
+     "title": "MOUNJARO 2.5 MG 1 PEN Mounjaro",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_stage_or_pack_mismatch"
     }
    ]
@@ -24582,14 +24562,6 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
-    {
-     "title": "Now Foods Ultra Omega 3 Fish Oil - 90 Capsules",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/products/now-ultra-omega-3-fish-oil-90-capsules-196560.jpg?v=1687733250",
-     "sourceName": "Bloom Pharmacy",
-     "productPage": "https://www.bloompharmacy.com/products/now-ultra-omega-3-fish-oil-90-capsules",
-     "score": 0.82,
-     "status": "needs_visual_pack_review"
-    },
     {
      "title": "Now Foods Melatonin 3 mg Healthy Sleep Cycle - 60 Capsules",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/products/now-melatonin-3-mg-healthy-sleep-cycle-60-capsules-315594.jpg?v=1687733249",
