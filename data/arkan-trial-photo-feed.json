@@ -4,9 +4,9 @@
   "approvedForProduction": false,
   "version": 2,
   "ambiguousLinksSkipped": 20,
-  "generatedAt": "2026-12-15T04:37:44.512Z",
+  "generatedAt": "2026-12-15T10:18:50.623Z",
   "catalogTotal": 4783,
-  "trialImages": 943,
+  "trialImages": 944,
   "notice": "UNVERIFIED IMAGES. Not for dispensing or identifying medicine. Never imported into approved pharmacy photo seeds.",
   "items": [
     {
@@ -6905,6 +6905,18 @@
       "source": "Bloom Pharmacy",
       "sourcePage": "https://www.bloompharmacy.com/products/shaan-oily-matte-cream-gel-60gm",
       "title": "Shaan Oily Matte Cream Gel - 60gm",
+      "status": "trial_unverified",
+      "catalogMatch": "not_visually_verified",
+      "rights": "source_rights_unconfirmed"
+    },
+    {
+      "id": "2659",
+      "name": "شاى ريجيم صغير",
+      "category": "مكملات وفيتامينات",
+      "imageUrl": "https://images.openfoodfacts.org/images/products/007/618/300/3213/front_en.22.400.jpg",
+      "source": "world.openfoodfacts.org",
+      "sourcePage": "https://world.openfoodfacts.org/product/0076183003213",
+      "title": "Snapple Diet snapple raspberry tea",
       "status": "trial_unverified",
       "catalogMatch": "not_visually_verified",
       "rights": "source_rights_unconfirmed"
