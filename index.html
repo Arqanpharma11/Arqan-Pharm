@@ -9945,7 +9945,9 @@ function isMinimumOrderExempt(user) {
         }
 
         function resetPharmFilters(searchFocus = '') {
-            clearPharmSearch();
+            // Apply the reset as one catalog update to avoid transient results and announcements.
+            document.getElementById('pharm-search-input').value = '';
+            document.getElementById('pharm-clear-search').classList.add('hidden');
             document.getElementById('pharm-cat-filter').value = 'ALL';
             const useFilter = document.getElementById('pharm-use-filter'); if (useFilter) useFilter.value = 'ALL';
             pharmShortageOnly = false;
