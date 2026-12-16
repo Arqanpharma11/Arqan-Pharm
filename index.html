@@ -643,7 +643,7 @@ window.arkanFirebaseReady=(function(){
                 <p class="text-xs text-arkan-cream/80 mt-0.5">تعديل كامل للأصناف، نسب الخصم الصامتة، سجل الصيادلة، وتقارير الأرباح (مربوط سحابياً لحظياً)</p>
             </div>
             <nav id="arqan-admin-sections" class="flex flex-wrap items-center gap-2" aria-label="التنقل داخل لوحة الإدارة">
-                <button type="button" onclick="switchAdminSection('products')" id="adm-nav-products" aria-controls="adm-sec-products"
+                <button type="button" onclick="switchAdminSection('products')" id="adm-nav-products" aria-controls="adm-sec-products" aria-current="true"
                     class="adm-nav-btn bg-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-black cursor-pointer">
                     إدارة الأصناف والأسعار (<span id="adm-total-items-badge" class="num-en">0</span>)
                 </button>
@@ -9261,9 +9261,11 @@ function isMinimumOrderExempt(user) {
                 const secEl = document.getElementById(`adm-sec-${key}`);
                 const btnEl = document.getElementById(`adm-nav-${key}`);
                 if (key === sec) {
+                    btnEl.setAttribute('aria-current', 'true');
                     secEl.classList.remove('hidden');
                     btnEl.className = 'adm-nav-btn bg-arkan-sand text-arkan-dark px-4 py-2 rounded-xl text-xs font-black cursor-pointer';
                 } else {
+                    btnEl.removeAttribute('aria-current');
                     secEl.classList.add('hidden');
                     btnEl.className = 'adm-nav-btn bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-xl text-xs font-bold cursor-pointer';
                 }
