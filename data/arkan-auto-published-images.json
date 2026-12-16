@@ -8326,6 +8326,22 @@
       "sha256": "3cabf0f9acc14917a5914a5f797b3ab7e064a8e6aff28a8b262ac72eb2b1f1f1",
       "matchReason": "catalog_name_and_pack_details_checked_against_retailer_listing_and_image_ocr"
     },
+    "1325": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/1325.webp",
+      "source": "d20ohkaloyme4g.cloudfront.net",
+      "sourcePage": "https://www.studocu.com/row/document/badr-university-in-cairo/pharmacology/tamsul-amoun-pharmaceutical-industries-company/51774753",
+      "originalImageUrl": "https://d20ohkaloyme4g.cloudfront.net/img/document_thumbnails/eb6420987c683ddd179c75eed8d61998/thumb_1200_1698.png",
+      "catalogName": "تامسول ق",
+      "englishName": "Tamsul",
+      "title": "Tamsul تامسول ق",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "89d243470bcbd2da269b4ba57b86997d56c7cdde2317647f94b402c7cc755853",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "1327": {
       "catalogName": "تامسولين كبسول",
       "title": "Tamsulin 0.4 mg - 28 Capsules",
