@@ -22708,7 +22708,8 @@ function isMinimumOrderExempt(user) {
             const url = getShareablePlatformUrl();
             const status = document.getElementById('share-copy-status');
             const dialog = document.getElementById('share-qr-modal');
-            status.textContent = '';
+            const inDialog = !!dialog.open;
+            if (inDialog) status.textContent = '';
             let copied = false;
             try {
                 if (navigator.clipboard?.writeText) {
@@ -22718,17 +22719,22 @@ function isMinimumOrderExempt(user) {
             } catch {
                 // Use the existing browser copy fallback if clipboard permission is denied.
             }
-            if (!dialog.open) return;
-            if (!copied) copied = fallbackCopyText(url);
-            status.textContent = copied
-                ? 'تم نسخ رابط المنصة!'
-                : 'تعذّر النسخ تلقائيًا. الرابط محدد، انسخه يدويًا.';
+            if (inDialog && !dialog.open) return;
+            if (!copied) copied = fallbackCopyText(url, inDialog);
+            if (inDialog) {
+                status.textContent = copied
+                    ? 'تم نسخ رابط المنصة!'
+                    : 'تعذّر النسخ تلقائيًا. الرابط محدد، انسخه يدويًا.';
+            } else {
+                showToast(copied ? 'تم نسخ رابط المنصة!' : 'تعذّر النسخ تلقائيًا. افتح نافذة مشاركة الرابط للنسخ يدويًا.', copied ? undefined : 'error');
+            }
         }
 
-        function fallbackCopyText(text) {
-            const input = document.getElementById('share-url-input');
+        function fallbackCopyText(text, inDialog) {
+            const input = inDialog ? document.getElementById('share-url-input') : document.createElement('input');
             const opener = document.activeElement;
             input.value = text;
+            if (!inDialog) document.body.appendChild(input);
             input.focus({ preventScroll: true });
             input.select();
             let copied = false;
@@ -22737,7 +22743,8 @@ function isMinimumOrderExempt(user) {
             } catch {
                 // Keep the link selected so it can be copied manually.
             }
-            if (copied) opener?.focus({ preventScroll: true });
+            if (!inDialog) input.remove();
+            if (copied || !inDialog) opener?.focus({ preventScroll: true });
             return copied;
         }
 
