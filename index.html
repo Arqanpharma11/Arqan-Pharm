@@ -1498,6 +1498,8 @@ window.arkanFirebaseReady=(function(){
                     </button>
                 </div>
 
+                <p id="share-copy-status" role="status" aria-atomic="true" class="text-sm font-semibold text-arkan-dark"></p>
+
                 <div class="grid grid-cols-3 gap-2 pt-1">
                     <button type="button" onclick="sharePlatformLink()"
                         class="bg-arkan-primary hover:bg-arkan-dark text-white font-extrabold text-xs py-2.5 px-2 rounded-xl cursor-pointer">
@@ -22676,7 +22678,10 @@ function isMinimumOrderExempt(user) {
             if (urlInput) urlInput.value = shareUrl;
             renderQRCodeInto('modal-qr-container', shareUrl, 192);
             const shareDialog = document.getElementById('share-qr-modal');
-            if (!shareDialog.open) shareDialog.showModal();
+            if (!shareDialog.open) {
+                document.getElementById('share-copy-status').textContent = '';
+                shareDialog.showModal();
+            }
         }
 
         function closeShareAndQRModal() {
@@ -22699,25 +22704,48 @@ function isMinimumOrderExempt(user) {
             copyPlatformLink();
         }
 
-        function copyPlatformLink() {
+        async function copyPlatformLink() {
             const url = getShareablePlatformUrl();
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(url).then(() => {
-                    showToast('تم نسخ رابط منصة مخزن أركان بنجاح!');
-                }).catch(() => fallbackCopyText(url));
+            const status = document.getElementById('share-copy-status');
+            const dialog = document.getElementById('share-qr-modal');
+            const inDialog = !!dialog.open;
+            if (inDialog) status.textContent = '';
+            let copied = false;
+            try {
+                if (navigator.clipboard?.writeText) {
+                    await navigator.clipboard.writeText(url);
+                    copied = true;
+                }
+            } catch {
+                // Use the existing browser copy fallback if clipboard permission is denied.
+            }
+            if (inDialog && !dialog.open) return;
+            if (!copied) copied = fallbackCopyText(url, inDialog);
+            if (inDialog) {
+                status.textContent = copied
+                    ? 'تم نسخ رابط المنصة!'
+                    : 'تعذّر النسخ تلقائيًا. الرابط محدد، انسخه يدويًا.';
             } else {
-                fallbackCopyText(url);
+                showToast(copied ? 'تم نسخ رابط المنصة!' : 'تعذّر النسخ تلقائيًا. افتح نافذة مشاركة الرابط للنسخ يدويًا.', copied ? undefined : 'error');
             }
         }
 
-        function fallbackCopyText(text) {
-            const inp = document.createElement('input');
-            inp.value = text;
-            document.body.appendChild(inp);
-            inp.select();
-            document.execCommand('copy');
-            inp.remove();
-            showToast('تم نسخ رابط المنصة!');
+        function fallbackCopyText(text, inDialog) {
+            const input = inDialog ? document.getElementById('share-url-input') : document.createElement('input');
+            const opener = document.activeElement;
+            input.value = text;
+            if (!inDialog) document.body.appendChild(input);
+            input.focus({ preventScroll: true });
+            input.select();
+            let copied = false;
+            try {
+                copied = document.execCommand('copy');
+            } catch {
+                // Keep the link selected so it can be copied manually.
+            }
+            if (!inDialog) input.remove();
+            if (copied || !inDialog) opener?.focus({ preventScroll: true });
+            return copied;
         }
 
         function shareOnWhatsApp() {
