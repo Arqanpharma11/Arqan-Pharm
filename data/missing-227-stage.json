@@ -351,8 +351,15 @@
       "name": "تومكس بلس كبسول",
       "status": "pending",
       "attemptedSources": [
-        "sekemonline.com"
-      ]
+        "sekemonline.com",
+        "edaegypt.gov.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "url": "https://edaegypt.gov.eg/media/pdzgaksr/otc-list-11-3-2026.pdf#page=62",
+        "note": "300 mg 50 enteric coated tablets; catalog says capsules",
+        "decision": "candidate not approved; specification discrepancy; no image stored"
+      }
     },
     {
       "id": 1498,
@@ -584,8 +591,15 @@
       "name": "ديكابرينو5000 امبول",
       "status": "pending",
       "attemptedSources": [
-        "minapharm.com"
-      ]
+        "minapharm.com",
+        "www.sallypharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "url": "https://www.sallypharmacies.com/ar/decapreno-200000-iu-2m",
+        "note": "200000 IU/ml 2 ampoules; catalog says 5000",
+        "decision": "candidate not approved; specification discrepancy; no image stored"
+      }
     },
     {
       "id": 1951,
@@ -1444,8 +1458,15 @@
       "name": "نيدو وان بلس575 جم",
       "status": "pending",
       "attemptedSources": [
-        "cdn.mafrservices.com"
-      ]
+        "cdn.mafrservices.com",
+        "www.noon.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "url": "https://www.noon.com/egypt-ar/powder-milk-plus-one-year-576grams/N48059434A/p/",
+        "note": "576 g; catalog says 575 g",
+        "decision": "candidate not approved; specification discrepancy; no image stored"
+      }
     },
     {
       "id": 4008,
@@ -1621,8 +1642,15 @@
       "name": "ثيوتكس 300مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "seif-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "url": "https://seif-online.com/en/thiotex-300-mg-30-cap",
+        "note": "300 mg 30 capsules; catalog says tablets",
+        "decision": "candidate not approved; specification discrepancy; no image stored"
+      }
     },
     {
       "id": 230206,
