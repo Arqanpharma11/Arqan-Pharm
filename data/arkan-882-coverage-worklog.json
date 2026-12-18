@@ -94,5 +94,30 @@
       "maybe": 24
     },
     "notes": "Use PDF_APPROVED_CATALOG and canonical IDs; 230023 and 23 are different products. Do not subtract 230000. Start with report.missing, then check maybe and all assigned packs visually. Do not infer correctness from a URL."
-  }
+  },
+  "missingFirstUpdates": [
+    {
+      "date": "2026-12-18",
+      "commit": "c8619ef82db86a9add12e816736a4677ece872d9",
+      "linkedExternal": [
+        2235
+      ],
+      "staticMissingEstimate": 231,
+      "liveCount": null,
+      "held": [
+        140,
+        1168,
+        1668,
+        1742,
+        2255,
+        2680,
+        2681,
+        2828,
+        3202,
+        230388,
+        230540
+      ],
+      "notes": "2235 visually checked, external URL decoded at 1024x1024. Confirm live. Prioritize remaining missing IDs in approvedCatalogAudit.report before any replacements. Skip ambiguous pack counts, variants, strengths and forms until independently resolved."
+    }
+  ]
 }
