@@ -21640,6 +21640,11 @@ function isMinimumOrderExempt(user) {
             return url === prefix + local ? local : url;
         }
         function arkanHandlePackError(img, id) {
+            const packPath = ARKAN_MANUAL_VERIFIED_PACKS[String(id)]?.src;
+            if (packPath === 'assets/pack-261218/' + id + '-verified.svg' && img.getAttribute('src') === packPath) {
+                img.src = 'https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/' + packPath;
+                return;
+            }
             const raw = ARKAN_AUTO_PUBLISHED_PACKS[String(id)]?.url || ARKAN_QUICK_PACKS[String(id)]?.[0];
             const local = 'assets/product-images/' + String(id) + '.webp';
             if (img.getAttribute('src') === local && raw === 'https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/' + local) {
