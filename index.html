@@ -22608,14 +22608,39 @@ function isMinimumOrderExempt(user) {
                 }
             }
 
+            const opener = document.activeElement;
             let modal = document.getElementById('arkan-install-help-modal');
             if (!modal) {
                 modal = document.createElement('div');
                 modal.id = 'arkan-install-help-modal';
+                modal.setAttribute('role', 'dialog');
+                modal.setAttribute('aria-modal', 'true');
+                modal.setAttribute('aria-labelledby', 'arkan-install-help-title');
                 modal.className = 'fixed inset-0 z-[10050] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 no-print';
                 modal.innerHTML = '<div class="bg-white rounded-3xl w-full max-w-md p-5 sm:p-6 shadow-2xl border border-arkan-sand text-right" dir="rtl"><div class="flex items-center justify-between gap-3 mb-4"><h3 id="arkan-install-help-title" class="text-lg font-black text-arkan-dark"></h3><button type="button" id="arkan-install-help-close" class="text-arkan-bronze text-2xl font-black px-2" aria-label="إغلاق">×</button></div><div id="arkan-install-help-steps" class="text-sm text-arkan-dark leading-8"></div><div id="arkan-install-help-reason" class="hidden mt-3 rounded-xl bg-emerald-50 border border-emerald-200 p-3 text-xs text-emerald-900"></div><div class="grid grid-cols-2 gap-2 mt-5"><button type="button" id="arkan-install-copy" class="bg-arkan-cream border border-arkan-sand text-arkan-dark rounded-xl py-2.5 px-3 text-xs font-extrabold">نسخ رابط التطبيق</button><button type="button" id="arkan-install-help-done" class="bg-arkan-dark text-white rounded-xl py-2.5 px-3 text-xs font-extrabold">فهمت</button></div></div>';
                 document.body.appendChild(modal);
-                const close = () => modal.classList.add('hidden');
+                const close = () => {
+                    modal.classList.add('hidden');
+                    if (modal.installHelpOpener?.isConnected) modal.installHelpOpener.focus({ preventScroll: true });
+                    modal.installHelpOpener = null;
+                };
+                modal.addEventListener('keydown', e => {
+                    if (e.key === 'Escape') {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        close();
+                    } else if (e.key === 'Tab') {
+                        const buttons = modal.querySelectorAll('button');
+                        const first = buttons[0], last = buttons[buttons.length - 1];
+                        if (e.shiftKey && document.activeElement === first) {
+                            e.preventDefault();
+                            last.focus();
+                        } else if (!e.shiftKey && document.activeElement === last) {
+                            e.preventDefault();
+                            first.focus();
+                        }
+                    }
+                });
                 modal.addEventListener('click', e => { if (e.target === modal) close(); });
                 modal.querySelector('#arkan-install-help-close').addEventListener('click', close);
                 modal.querySelector('#arkan-install-help-done').addEventListener('click', close);
@@ -22630,7 +22655,9 @@ function isMinimumOrderExempt(user) {
             } else {
                 reasonEl.classList.add('hidden');
             }
+            if (!modal.contains(opener)) modal.installHelpOpener = opener;
             modal.classList.remove('hidden');
+            modal.querySelector('#arkan-install-help-close').focus({ preventScroll: true });
         }
 
         async function triggerPlatformInstall(targetDevice) {
