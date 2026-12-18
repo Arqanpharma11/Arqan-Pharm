@@ -4,6 +4,12 @@
   "catalog": 4489,
   "scope": "Static approved catalog + default seeds + manual/guide/reviewed + exact-name auto mappings. Excludes device and cloud overrides. No assurance of URL health or image quality for legacy rows. Quick links counted separately before compatibility filtering. Wholesale bundle quantities are not individual package sizes.",
   "added": {
+    "3260": {
+      "name": "كوسيمبريل5/5 مج اقراص",
+      "src": "assets/product-images/3260-pack-v1.webp",
+      "source": "Pharma eMarket — Cosimprel 5 mg/5 mg • 15 film-coated tablets",
+      "sourcePage": "https://api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com/medias/000000000000036268.webp?context=bWFzdGVyfGltYWdlc3wyMDkwM3xpbWFnZS9qcGVnfGFHWm1MMmd4WVM4eE1UTTFOekU0TkRZNE9ERTFPQzh3TURBd01EQXdNREF3TURBd016WXlOamd1ZDJWaWNBfDI0N2Y2NTkxNjgwYjFlMWQxNWQ4OGVlNGRiYjIyYjM2NWI5M2U2NWJlNjY1MmI5ZGEyNmQxNjNiNDU3MmZjMmY"
+    },
     "4153": {
       "name": "هيستازين شراب باكو25",
       "src": "assets/product-images/4153-pack-v1.webp",
@@ -35,15 +41,18 @@
     "1453": "Tablets vs capsules",
     "1742": "3 vs 6 ampoules",
     "1850": "Capsules vs tablets",
+    "3260": "5/10 quick label vs 5/5 catalog. New manual photo takes precedence.",
     "3985": "576 vs 575 g",
+    "230023": "Aranesp instead of requested brand",
+    "230206": "30 g vs 50 g",
     "230214": "457 vs 642 mg"
   },
-  "tests": "WebP decoding, visual review, ID/name and admin precedence checks on four additions. No full visual audit.",
+  "tests": "WebP decoding, visual review, ID/name and admin precedence checks on five additions. No full visual audit.",
   "counts": {
-    "fixed": 1385,
+    "fixed": 1386,
     "auto": 2847,
     "missing": 232,
-    "maybe": 25
+    "maybe": 24
   },
   "missing": [
     [
@@ -1023,10 +1032,6 @@
     [
       3002,
       "فينيتين50 مل"
-    ],
-    [
-      3260,
-      "كوسيمبريل5/5 مج اقراص"
     ],
     [
       3413,

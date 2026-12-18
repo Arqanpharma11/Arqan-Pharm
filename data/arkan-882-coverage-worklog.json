@@ -35,7 +35,7 @@
     "Require exact name, strength, dosage form, pack count and accessible sharp pack image",
     "Preserve catalog data and UI performance"
   ],
-  "nextAction": "Verify names of 44 potential aliases against workbook, then verify image URLs/pack labels and publish passing images only",
+  "nextAction": "Use PDF_APPROVED_CATALOG and canonical IDs; 230023 and 23 are different products. Do not subtract 230000. Start with report.missing, then check maybe and all assigned packs visually. Do not infer correctness from a URL.",
   "idReconciliation": {
     "checked": 44,
     "offset": 230000,
@@ -77,5 +77,22 @@
     "rejectedFinal": 0,
     "remaining": "not independently reconciled",
     "performanceTests": "not performed; no catalog changes"
+  },
+  "approvedCatalogAudit": {
+    "report": "data/arkan-catalog-pack-audit-20261218.json",
+    "addedIds": [
+      "3260",
+      "4153",
+      "4174",
+      "4203",
+      "230420"
+    ],
+    "counts": {
+      "fixed": 1386,
+      "auto": 2847,
+      "missing": 232,
+      "maybe": 24
+    },
+    "notes": "Use PDF_APPROVED_CATALOG and canonical IDs; 230023 and 23 are different products. Do not subtract 230000. Start with report.missing, then check maybe and all assigned packs visually. Do not infer correctness from a URL."
   }
 }
