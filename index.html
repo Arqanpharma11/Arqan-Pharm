@@ -23215,8 +23215,7 @@ ${url}`);
  const assist=make('div');assist.className='arkan-search-assist';
  const status=make('strong'),tip=make('span','يمكنك البحث بالعربي أو الإنجليزي');
  status.id='arqan-pharm-search-status';
- status.setAttribute('role','status');
- status.setAttribute('aria-atomic','true');
+ // Keep this visual hint non-live: the persistent catalog count already announces results.
  const category=document.getElementById('pharm-cat-filter'), use=document.getElementById('pharm-use-filter'), shortages=document.getElementById('pharm-shortage-btn');
  const key=make('span');key.className='arkan-desktop-hint';key.append(make('kbd','Alt + /'),document.createTextNode(' للبحث السريع'));
  assist.append(tip,status,key);
