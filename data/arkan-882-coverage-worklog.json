@@ -58,5 +58,24 @@
         "name": "انتينال كبسول"
       }
     ]
+  },
+  "latestRun": {
+    "date": "2026-12-18",
+    "workbookLocated": true,
+    "manifestRow96": "\"96\",\"اتﻼكير اقراص20قرص\",\"مكملات وفيتامينات\",\"missing_external_photo\",\"\",\"\",\"not_checked\",\"0\"",
+    "productEvidence": {
+      "id": 96,
+      "name": "Atlacare 20 film coated tablets",
+      "manufacturer": "Atlas Pharma",
+      "sources": [
+        "https://atlaspharma.org/product/atlacare/",
+        "https://taypharmacies.com/product/889535/atlacare-20-film-coated-tab"
+      ],
+      "status": "product specification matched; image bytes and visual quality not verified"
+    },
+    "published": 0,
+    "rejectedFinal": 0,
+    "remaining": "not independently reconciled",
+    "performanceTests": "not performed; no catalog changes"
   }
 }
