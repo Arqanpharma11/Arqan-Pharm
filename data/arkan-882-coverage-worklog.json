@@ -25,7 +25,7 @@
   "approvedCandidatesPublicationState": "not_confirmed",
   "newlyPublishedThisAudit": 0,
   "knownBlockingIssues": [
-    "44 IDs absent from coverage manifest; verify catalog IDs, especially 230xxx series",
+    "44 workbook IDs have corresponding manifest IDs after subtracting 230000; verify names and product identity before accepting alias",
     "Approved candidate image URLs not confirmed downloaded/local-hosted",
     "No verified browser end-to-end tests or image quality test completed",
     "Catalog totals differ across agent and coverage reports"
@@ -35,5 +35,28 @@
     "Require exact name, strength, dosage form, pack count and accessible sharp pack image",
     "Preserve catalog data and UI performance"
   ],
-  "nextAction": "Resolve 44 missing IDs against live catalog, verify approved candidate bytes and visual matching, publish only passing local-hosted images, test catalog and update this report"
+  "nextAction": "Verify names of 44 potential aliases against workbook, then verify image URLs/pack labels and publish passing images only",
+  "idReconciliation": {
+    "checked": 44,
+    "offset": 230000,
+    "allOffsetIdsExistInManifest": true,
+    "status": "candidate_alias_only_not_verified_against_workbook_product_names",
+    "examples": [
+      {
+        "workbookId": 230023,
+        "manifestId": 23,
+        "name": "ابيدرم كريم لحب الشباب"
+      },
+      {
+        "workbookId": 230082,
+        "manifestId": 82,
+        "name": "اتروزيمب20/10"
+      },
+      {
+        "workbookId": 230514,
+        "manifestId": 514,
+        "name": "انتينال كبسول"
+      }
+    ]
+  }
 }
