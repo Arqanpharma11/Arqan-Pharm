@@ -23164,7 +23164,8 @@ ${url}`);
  function end(){tour.hidden=true;tourBtn.setAttribute('aria-expanded','false');}
  function draw(){const items=journeys[mode];title.textContent='جولة أركان • '+(step+1)+' / '+items.length;body.textContent=items[step];next.textContent=step===items.length-1?'تم':'التالي';}
  tourBtn.addEventListener('click',()=>{if(!tour.hidden){end();return;}mode=active();step=0;bar.after(tour);draw();tour.hidden=false;tourBtn.setAttribute('aria-expanded','true');});
- next.addEventListener('click',()=>{if(++step>=journeys[mode].length)end();else draw();});close.addEventListener('click',end);
+ function finish(){end();tourBtn.focus({preventScroll:true});}
+ next.addEventListener('click',()=>{if(++step>=journeys[mode].length)finish();else draw();});close.addEventListener('click',finish);
  motionBtn.addEventListener('click',()=>{const off=root.classList.toggle('arkan-delight-still');motionBtn.textContent=off?'استعادة الحركة':'تقليل الحركة';motionBtn.setAttribute('aria-pressed',String(off));});
  for(const n of [gateway,portal,admin])new MutationObserver(end).observe(n,{attributes:true,attributeFilter:['class']});
  const greetings=()=>{const h=new Date().getHours();return h<12?'صباح الخير':h<18?'مساء الخير':'مساء الخير';};
