@@ -1,0 +1,39 @@
+{
+  "schema": "arqan-photo-coverage-worklog-v1",
+  "auditDate": "2026-12-18",
+  "sourceWorkbook": "Arqan_Pharm_882.xlsx",
+  "sourceManifest": "data/arkan-image-coverage.csv",
+  "scope": {
+    "workbookRows": 882,
+    "reviewOrMissingSubset": 331,
+    "matchedById": 287,
+    "notFoundInManifest": 44
+  },
+  "reviewSubsetByManifestStatus": {
+    "review_queue": 197,
+    "auto_published_not_pack_verified": 45,
+    "missing_external_photo": 31,
+    "candidate_unverified": 14,
+    "not_in_manifest": 44
+  },
+  "independentlyVisuallyApprovedExistingEvidence": [
+    47,
+    82,
+    100,
+    185
+  ],
+  "approvedCandidatesPublicationState": "not_confirmed",
+  "newlyPublishedThisAudit": 0,
+  "knownBlockingIssues": [
+    "44 IDs absent from coverage manifest; verify catalog IDs, especially 230xxx series",
+    "Approved candidate image URLs not confirmed downloaded/local-hosted",
+    "No verified browser end-to-end tests or image quality test completed",
+    "Catalog totals differ across agent and coverage reports"
+  ],
+  "safetyRules": [
+    "Do not replace verified image with unverified candidate",
+    "Require exact name, strength, dosage form, pack count and accessible sharp pack image",
+    "Preserve catalog data and UI performance"
+  ],
+  "nextAction": "Resolve 44 missing IDs against live catalog, verify approved candidate bytes and visual matching, publish only passing local-hosted images, test catalog and update this report"
+}
