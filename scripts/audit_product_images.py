@@ -14,9 +14,33 @@ for pid, url, source in entries:
     if pid in rows: duplicate_ids.append(pid)
     rows[pid] = {"id": pid, "url": url, "source": source}
 UA = "Mozilla/5.0 (compatible; ArqanProductImageAudit/1.0)"
+def check_local(result):
+    path = (ROOT / result["url"]).resolve()
+    if not path.is_relative_to(ROOT / "assets"):
+        raise ValueError("outside_assets")
+    raw = path.read_bytes()
+    result["bytes"] = len(raw)
+    if raw.startswith(b"RIFF") and raw[8:12] == b"WEBP" and int.from_bytes(raw[4:8], "little") + 8 == len(raw):
+        mime = "image/webp"
+    elif raw.startswith(b"\xff\xd8\xff") and b"\xff\xd9" in raw[-64:]:
+        mime = "image/jpeg"
+    elif raw.startswith(b"\x89PNG\r\n\x1a\n") and b"IEND" in raw[-16:]:
+        mime = "image/png"
+    else:
+        result.update(status="invalid", reason="unrecognized_or_truncated_local_file")
+        return result
+    result["mime"] = mime
+    if len(raw) < 1000:
+        result.update(status="review", reason="tiny_local_image")
+    else:
+        result.update(status="loaded", reason="local_signature_checked_not_visually_approved")
+    return result
+
 def check(row):
     result = dict(row, status="unknown", http_status="", bytes="", mime="", reason="")
     try:
+        if row["url"].startswith("assets/"):
+            return check_local(result)
         req = urllib.request.Request(row["url"], headers={"User-Agent": UA, "Accept": "image/avif,image/webp,image/png,image/jpeg,image/*;q=0.8,*/*;q=0.5"})
         with urllib.request.urlopen(req, timeout=14) as resp:
             raw = resp.read(5 * 1024 * 1024)
