@@ -34,23 +34,51 @@
       "status": "pending",
       "attemptedSources": [
         "taypharmacies.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [],
+        "note": "Search for Arabic and English Acne Folic capsule yielded no confirmed exact product.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 341,
       "name": "التراسولف كبسول",
       "status": "pending",
       "attemptedSources": [
-        "dkud4u09qff41.cloudfront.net"
-      ]
+        "dkud4u09qff41.cloudfront.net",
+        "misr-online.com",
+        "tdawi.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://misr-online.com/ar/ultrasolv-10-tablets.html",
+          "https://tdawi.com/ar_eg/ultrasolv-10-tablets"
+        ],
+        "note": "Sources identify 10 tablets, catalog says capsules; no exact pack verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 361,
       "name": "السيزول30مجم قرص جديد",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "www.dawaagate.com",
+        "www.lotusonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://www.dawaagate.com/medicine/ulcezole-30mg-20-del-rel-capsules",
+          "https://www.lotusonline.com/products/ulcezole-30mg-20-capsule"
+        ],
+        "note": "30 mg 20 delayed-release capsules; catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 369,
