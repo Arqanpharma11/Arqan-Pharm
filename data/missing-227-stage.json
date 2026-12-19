@@ -159,8 +159,19 @@
       "name": "الكسوبرين اطفال عادى",
       "status": "pending",
       "attemptedSources": [
-        "st5.depositphotos.com"
-      ]
+        "st5.depositphotos.com",
+        "altibbi.com",
+        "www.almazeyd.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://altibbi.com/الأدوية/اليكسوبرين",
+          "https://www.almazeyd.com/الكسوبرين-فورت-alexoprine-forte.html"
+        ],
+        "note": "75 mg regular and 300 mg forte documented; exact regular pack image and count not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 585,
@@ -208,8 +219,19 @@
       "name": "ايه زد كير كريم",
       "status": "pending",
       "attemptedSources": [
-        "alainpharmacy-ae.gumlet.io"
-      ]
+        "alainpharmacy-ae.gumlet.io",
+        "glow-pharmaceutical.com",
+        "www.altkia.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://glow-pharmaceutical.com/ar/product/valve-index-knuckles/",
+          "https://www.altkia.com/ez-care/"
+        ],
+        "note": "Search returned AZEclear cream and EZ Care oral gel, neither establishes AZ Care cream identity.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 951,
@@ -232,8 +254,19 @@
       "name": "بركة فورت500 مجم 30 قرص",
       "status": "pending",
       "attemptedSources": [
-        "cdn2.mattca.ro"
-      ]
+        "cdn2.mattca.ro",
+        "www.dawaagate.com",
+        "abdinpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://www.dawaagate.com/medicine/baraka-forte-500-mg-30-caps",
+          "https://abdinpharmacies.com/shop/baraka-forte-cap-1-box-30-cap-90545"
+        ],
+        "note": "500 mg 30 capsules confirmed; catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 973,
