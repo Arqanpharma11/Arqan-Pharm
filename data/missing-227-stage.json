@@ -303,8 +303,18 @@
       "name": "بيسويفت1000 مجم",
       "status": "pending",
       "attemptedSources": [
-        "www.esraapharma.com"
-      ]
+        "www.esraapharma.com",
+        "tdawi.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "url": "https://tdawi.com/ar_eg/bswift-1000-mcg-30-fast-dissolving-tablets",
+        "sources": [
+          "https://tdawi.com/ar_eg/bswift-1000-mcg-30-fast-dissolving-tablets"
+        ],
+        "note": "1000 mcg, not 1000 mg; 30 fast dissolving tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1284,
@@ -319,8 +329,20 @@
       "name": "بيونال اقراص",
       "status": "pending",
       "attemptedSources": [
-        "re3ayapharmacy.com"
-      ]
+        "re3ayapharmacy.com",
+        "www.multicare-eg.com",
+        "www.bloompharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "url": "https://www.multicare-eg.com/product/9/Hepatology",
+        "sources": [
+          "https://www.multicare-eg.com/product/9/Hepatology",
+          "https://www.bloompharmacy.com/products/bional-30-capsules"
+        ],
+        "note": "Manufacturer confirms hard gelatin capsules; catalog says tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1365,
@@ -343,8 +365,20 @@
       "name": "توب مود50 مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "delmar-test.linkedgates.com"
-      ]
+        "delmar-test.linkedgates.com",
+        "www.vezeeta.com",
+        "abdinpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "url": "https://www.vezeeta.com/en-eg/pharmacy/topmode-50-mg-30-capsules",
+        "sources": [
+          "https://www.vezeeta.com/en-eg/pharmacy/topmode-50-mg-30-capsules",
+          "https://abdinpharmacies.com/shop/39986-topmode-50-mg-tab-3-strip-30-tab-18969"
+        ],
+        "note": "Conflicting capsule/tablet listings; pack not visually confirmed",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1453,
