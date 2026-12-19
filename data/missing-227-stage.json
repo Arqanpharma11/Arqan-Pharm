@@ -94,15 +94,30 @@
       "status": "pending",
       "attemptedSources": [
         "www.mouradpharmacy.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [],
+        "note": "Arabic and Alveonil search yielded no exact confirmed pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 392,
       "name": "الكانازول2-50ك",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "altibbi.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://altibbi.com/الأدوية/الكانازول"
+        ],
+        "note": "Alkanazole listed as fluconazole 50 or 150 mg capsules; catalog shorthand 2-50ك does not establish exact pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 393,
@@ -117,8 +132,19 @@
       "name": "اواديست500 جم بديل دوليبران",
       "status": "pending",
       "attemptedSources": [
-        "mir-s3-cdn-cf.behance.net"
-      ]
+        "mir-s3-cdn-cf.behance.net",
+        "pharonline.com",
+        "drug-zoom.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://pharonline.com/dawa/awadist-500-mg-7",
+          "https://drug-zoom.com/drug/88540/awadist-tablets-500-mg-box-of-20"
+        ],
+        "note": "Awadist 500 mg tablets confirmed; catalog says 500 gm and does not specify pack count; no visually verified image.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 797,
