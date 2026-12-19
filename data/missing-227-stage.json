@@ -9,24 +9,59 @@
       "status": "pending",
       "attemptedSources": [
         "pharmacareonline.qa",
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "mahmagha.github.io",
+        "altibbi.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://mahmagha.github.io/eda-viewer/medicines/azgoflox-7920.html",
+          "https://altibbi.com/الأدوية/ادفانكريب"
+        ],
+        "note": "Advancrib listed as 400 mg film coated tablets, catalog says capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 140,
       "name": "ادويفلسار كو12.5/160م30ق",
       "status": "pending",
       "attemptedSources": [
-        "media.myaster.com"
-      ]
+        "media.myaster.com",
+        "pharonline.com",
+        "rxmisr.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://pharonline.com/dawa/adwivalsar-co-160-12-5-mg-8475",
+          "https://rxmisr.com/ar/drug/adwivalsar-co-160-12-5mg-10-scored-f-c-tab-13557"
+        ],
+        "note": "Registration description permits 1–3 strips of 10; current listing 10 tablets; exact 30 tablet pack photo not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 200,
       "name": "ازجوفلوكس400 مل لاغى",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "agpharmacies.com",
+        "biomed-egy.net",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-19",
+        "sources": [
+          "https://agpharmacies.com/product/azgoflox-400-mg-10-f-c-tabs--1591",
+          "https://biomed-egy.net/wp-content/uploads/2024/10/Company-Profile-Edit-Small.pdf#page=33",
+          "https://pharonline.com/dawa/azgoflox-7031"
+        ],
+        "note": "Manufacturer shows 400 mg 10 tablets; 5 and 10 tablet variants exist; catalog says 400 ml and discontinued, exact pack unclear.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 313,
