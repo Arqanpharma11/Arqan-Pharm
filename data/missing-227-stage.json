@@ -359,32 +359,68 @@
       "name": "بروستالتى اقراص",
       "status": "pending",
       "attemptedSources": [
-        "waelsamirpharma.com"
-      ]
+        "waelsamirpharma.com",
+        "egapteka.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://egapteka.com/product/prostality-20-capsules-6024"
+        ],
+        "note": "20 capsules; catalog tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1004,
       "name": "بروفير اكسترا قرص",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://agpharmacies.com/product/profer-extra-30-chewable-tablets--d8edc3ec-1acb-4d9b-b7f7-6d3ecd919861"
+        ],
+        "note": "30 chewable tablets; catalog tablet matches broadly, pack count and visual not independently confirmed",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1018,
       "name": "بروليا60مل امبول",
       "status": "pending",
       "attemptedSources": [
-        "ecombe.nahdionline.com"
-      ]
+        "ecombe.nahdionline.com",
+        "shop.omranpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://shop.omranpharmacies.com/collections/bone-diseases/products/prolia-60mg-1-prefilled-syringe-refrigerated"
+        ],
+        "note": "60 mg prefilled syringe, catalog 60 ml ampoule; mismatch",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1048,
       "name": "بريجنافيكس كبسول س ج",
       "status": "pending",
       "attemptedSources": [
-        "images-na.ssl-images-amazon.com"
-      ]
+        "images-na.ssl-images-amazon.com",
+        "www.lotusonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.lotusonline.com/ar/products/pregnavix-30-film-coated-tablet"
+        ],
+        "note": "30 film coated tablets; catalog capsules",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1074,
