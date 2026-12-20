@@ -542,16 +542,34 @@
       "name": "بيبزول40 مجم 14 قرص",
       "status": "pending",
       "attemptedSources": [
-        "re3ayapharmacy.com"
-      ]
+        "re3ayapharmacy.com",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://agpharmacies.com/product/pepzol-40mg-14-caps--50624b77-1dbb-4fe6-86e8-250585af5f5b"
+        ],
+        "note": "14 capsules, catalog tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1169,
       "name": "بيبزول40مجم 7 قرص س ج",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "greendol.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://greendol.com/drug/بيبزول-٤٠-مجم-٧-كبسولات/"
+        ],
+        "note": "7 capsules, catalog tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1189,
@@ -583,8 +601,17 @@
       "name": "بيردوفينكس30 قرص",
       "status": "pending",
       "attemptedSources": [
-        "www.multicare-eg.com"
-      ]
+        "www.multicare-eg.com",
+        "www.lotusonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.lotusonline.com/ar/products/perdofenex-267mg-30-capsule"
+        ],
+        "note": "267 mg 30 capsules, catalog tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1235,
@@ -625,8 +652,17 @@
       "name": "بيورازو40 مج اقراص",
       "status": "pending",
       "attemptedSources": [
-        "dkud4u09qff41.cloudfront.net"
-      ]
+        "dkud4u09qff41.cloudfront.net",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://agpharmacies.com/product/biorazo-40-mg-14-caps--2086"
+        ],
+        "note": "40 mg 14 capsules, catalog tablets; pack count unspecified",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1295,
