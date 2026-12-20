@@ -760,24 +760,57 @@
       "name": "تينيفلوكساسين كبسول",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "chefaa.com",
+        "www.drugs.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://chefaa.com/blog/تنيفلوكساسين-tinifloxacin/",
+          "https://www.drugs.com/international/tinifloxacin.html"
+        ],
+        "note": "Egyptian product described as tablets, catalog capsules; exact pack not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1502,
       "name": "ثرومبونورم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "seif-online.com",
+        "www.vezeeta.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://seif-online.com/ar/thrombonorm-05-mg-100-cap",
+          "https://www.vezeeta.com/en-eg/pharmacy/thrombonorm-0-5-mg-100-capsules"
+        ],
+        "note": "0.5 mg 100 capsules, catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1503,
       "name": "ثرى دروب600 مل",
       "status": "pending",
       "attemptedSources": [
-        "drugpharmaeg.com"
-      ]
+        "drugpharmaeg.com",
+        "ebrampharmacies.com",
+        "drugs.doseshq.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://ebrampharmacies.com/product/ثري-600-30-مل/",
+          "https://drugs.doseshq.com/ar/drugs/be16db39-ad95-4cd4-9b72-56184a894a73/ثري-دروبس-600-وحدة-دولية-0-5مل-30-مل-قطارة"
+        ],
+        "note": "600 IU/0.5 ml, 30 ml drops; catalog 600 ml, exact pack not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1509,
@@ -792,8 +825,19 @@
       "name": "جاباليبسى300م اقراص سعر135ج",
       "status": "pending",
       "attemptedSources": [
-        "dwaprices.com"
-      ]
+        "dwaprices.com",
+        "abdinpharmacies.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://abdinpharmacies.com/shop/102713-gabalepsy-300-mg-cap-3-strip-30-cap-9844",
+          "https://pharonline.com/dawa/gabalepsy-300mg-9402"
+        ],
+        "note": "300 mg capsules, 30 capsules at 135 EGP listed; catalog tablets. Conflicting retailer tablet listing does not establish pack identity.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1534,
