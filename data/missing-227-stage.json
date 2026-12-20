@@ -238,16 +238,38 @@
       "name": "باى بروفينيد كبسول س ج",
       "status": "pending",
       "attemptedSources": [
-        "re3ayapharmacy.com"
-      ]
+        "re3ayapharmacy.com",
+        "seif-online.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://seif-online.com/ar/bi-profenid-150-mg-20-tab",
+          "https://pharonline.com/dawa/bi-profenid-10366"
+        ],
+        "note": "150 mg 20 tablets confirmed; catalog says capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 966,
       "name": "برايم روز اى اقراص",
       "status": "pending",
       "attemptedSources": [
-        "www.allam-pharmacy-shop.com"
-      ]
+        "www.allam-pharmacy-shop.com",
+        "rovymedx.net",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://rovymedx.net/product/primerose_e/",
+          "https://pharonline.com/dawa/primrose-e-13459"
+        ],
+        "note": "30 softgel capsules confirmed; catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 969,
@@ -274,7 +296,13 @@
       "status": "pending",
       "attemptedSources": [
         "f.nooncdn.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [],
+        "note": "Search for Probabiotics 360 mg and Arabic name did not establish exact product.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1001,
