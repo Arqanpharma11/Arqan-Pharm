@@ -157,21 +157,30 @@
     {
       "id": 393,
       "name": "الكسوبرين اطفال عادى",
-      "status": "pending",
+      "status": "approved",
       "attemptedSources": [
         "st5.depositphotos.com",
         "altibbi.com",
         "www.almazeyd.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
+        "decision": "Approved for staging only. Visual pack and Egyptian listing match. No barcode check.",
         "sources": [
-          "https://altibbi.com/الأدوية/اليكسوبرين",
-          "https://www.almazeyd.com/الكسوبرين-فورت-alexoprine-forte.html"
+          "https://www.rosheta.com/upload/db828c59e01043da4a89301bc5e9a129c08461779929ba68c700b629ee6d1383.webp",
+          "https://www.mouradpharmacy.com/shop/category/active-ingredients-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D9%81%D8%B9%D8%A7%D9%84%D8%A9-aluminium-aspirin-12271"
         ],
-        "note": "75 mg regular and 300 mg forte documented; exact regular pack image and count not confirmed.",
-        "decision": "held; no image stored"
-      }
+        "note": "Alexoprine 75 mg 50 chewable tablets"
+      },
+      "width": 640,
+      "height": 323,
+      "bytes": 19362,
+      "sha256": "a0c280343cbb8a7a4ef45b1a2af45b5f20d8fcad76bec7b7f2a4da0f8968bcaf",
+      "file": "assets/missing-227/393.svg",
+      "source": "https://www.rosheta.com/upload/db828c59e01043da4a89301bc5e9a129c08461779929ba68c700b629ee6d1383.webp",
+      "observed": "Alexoprine 75 mg 50 chewable tablets",
+      "visualMatch": true,
+      "packConfirmed": true
     },
     {
       "id": 585,
@@ -1103,10 +1112,28 @@
     {
       "id": 2520,
       "name": "سيزار ليس شراب",
-      "status": "pending",
+      "status": "approved",
       "attemptedSources": [
         "aptekavhurgade.com"
-      ]
+      ],
+      "width": 541,
+      "height": 640,
+      "bytes": 20468,
+      "sha256": "089488c99e9195803121dd05267052509e624671e2b7dcd84e7b3c7a9d6e2156",
+      "file": "assets/missing-227/2520.svg",
+      "source": "https://4eshopping.com/assets/images/products/bbdo2HrI1674132632.webp",
+      "observed": "Seizurless oral solution 100 mg/ml 120 ml",
+      "visualMatch": true,
+      "packConfirmed": true,
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "decision": "Approved for staging only. Visual pack and Egyptian listing match. No barcode check.",
+        "sources": [
+          "https://4eshopping.com/assets/images/products/bbdo2HrI1674132632.webp",
+          "https://abdinpharmacies.com/en/shop/73830-seizurless-oral-sol-120-ml-1-box-15075"
+        ],
+        "note": "Seizurless oral solution 100 mg/ml 120 ml"
+      }
     },
     {
       "id": 2521,
@@ -1219,10 +1246,28 @@
     {
       "id": 2844,
       "name": "فوربيدوس بخاخة",
-      "status": "pending",
+      "status": "approved",
       "attemptedSources": [
         "www.mouradpharmacy.com"
-      ]
+      ],
+      "width": 640,
+      "height": 508,
+      "bytes": 22384,
+      "sha256": "76b80fa21587595f455ef61efb3324b43bb02920fea3978ebd1247a73d72e58b",
+      "file": "assets/missing-227/2844.svg",
+      "source": "https://delmar-test.linkedgates.com/images/items/133542-v1.JPEG",
+      "observed": "Forbudes 12/400 mcg inhaler + 60 capsules",
+      "visualMatch": true,
+      "packConfirmed": true,
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "decision": "Approved for staging only. Visual pack and Egyptian listing match. No barcode check.",
+        "sources": [
+          "https://delmar-test.linkedgates.com/images/items/133542-v1.JPEG",
+          "https://dawaeg.com/store/products/barcode-6221076021711"
+        ],
+        "note": "Forbudes 12/400 mcg inhaler + 60 capsules"
+      }
     },
     {
       "id": 2904,
@@ -2072,10 +2117,28 @@
     {
       "id": 230542,
       "name": "هاى بوتنسى 3شريط",
-      "status": "pending",
+      "status": "approved",
       "attemptedSources": [
         "eldawaelmasry.com"
-      ]
+      ],
+      "width": 638,
+      "height": 469,
+      "bytes": 33388,
+      "sha256": "0a783e1f972ac74921e280cf8bfdcbd8f92c1ea43bef450ddd9b189ced304d6b",
+      "file": "assets/missing-227/230542.svg",
+      "source": "https://eldawaelmasry.com/wp-content/uploads/2024/09/%D9%87%D8%A7%D9%89-%D8%A8%D9%88%D8%AA%D9%86%D8%B3-%D9%81%D9%88%D8%B1%D9%85%D9%8A%D9%88%D9%84%D8%A7-1.png",
+      "observed": "Hi-Potency Formula 30 tablets, 3 strips",
+      "visualMatch": true,
+      "packConfirmed": true,
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "decision": "Approved for staging only. Visual pack and Egyptian listing match. No barcode check.",
+        "sources": [
+          "https://eldawaelmasry.com/wp-content/uploads/2024/09/%D9%87%D8%A7%D9%89-%D8%A8%D9%88%D8%AA%D9%86%D8%B3-%D9%81%D9%88%D8%B1%D9%85%D9%8A%D9%88%D9%84%D8%A7-1.png",
+          "https://magdyelhaddad.com/en/products/hi-potency-formula30tab-54303"
+        ],
+        "note": "Hi-Potency Formula 30 tablets, 3 strips"
+      }
     },
     {
       "id": 230549,
@@ -2093,5 +2156,6 @@
         "www.lotusonline.com"
       ]
     }
-  ]
+  ],
+  "workbookReview": "data/workbook-01360a2e-review.json"
 }
