@@ -509,16 +509,38 @@
       "name": "بون كير5 مج س ج",
       "status": "pending",
       "attemptedSources": [
-        "media.zid.store"
-      ]
+        "media.zid.store",
+        "www.cphi-online.com",
+        "chefaa.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.cphi-online.com/brochure/product-list-88/file.pdf#page=1",
+          "https://chefaa.com/eg-ar/nowProduct/bonecare-05-mcg-30-capsules"
+        ],
+        "note": "Manufacturer lists 0.5 mcg, not 5 mg; exact catalog strength unresolved.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1147,
       "name": "بون كير1 مج",
       "status": "pending",
       "attemptedSources": [
-        "www.multicare-eg.com"
-      ]
+        "www.multicare-eg.com",
+        "www.cphi-online.com",
+        "almasrypharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.cphi-online.com/brochure/product-list-88/file.pdf#page=1",
+          "https://almasrypharmacy.com/arabic/bone-care-1-mcg.html"
+        ],
+        "note": "Manufacturer and pharmacy confirm 1 mcg 30 capsules, catalog says 1 mg; no approval.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1165,
