@@ -120,8 +120,19 @@
       "name": "الفافيم300مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "delmar-test.linkedgates.com"
-      ]
+        "delmar-test.linkedgates.com",
+        "seif-online.com",
+        "drsamerpharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://seif-online.com/ar/alphavim-300-mg-20-cap-400607-new",
+          "https://drsamerpharmacy.com/ar/product/diabetes/alphavim-300-dietary-supplement-20-capsules"
+        ],
+        "note": "300 mg 20 capsules, catalog says tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 383,
@@ -206,22 +217,52 @@
       "name": "ايزوميبرازول20 مل اقراص /باكت 30",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "edaegypt.gov.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://edaegypt.gov.eg/media/pdzgaksr/otc-list-11-3-2026.pdf#page=4"
+        ],
+        "note": "Eva Pharma 20 mg registered pack 10 tablets; catalog says 30 and unit ml; exact brand and pack not established",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 847,
       "name": "ايكسيدوليب1 مج س ج",
       "status": "pending",
       "attemptedSources": [
-        "www.mouradpharmacy.com"
-      ]
+        "www.mouradpharmacy.com",
+        "seif-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://seif-online.com/ar/exeedolip-1-gm-30-cap-2"
+        ],
+        "note": "1 g 30 capsules, catalog says 1 mg",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 851,
       "name": "ايكوزاليب اقراص س ق276 ج",
       "status": "pending",
-      "attemptedSources": []
+      "attemptedSources": [
+        "almasrypharmacy.com",
+        "www.dawaagate.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://almasrypharmacy.com/arabic/icosalip-1-gm-20-caps.html",
+          "https://www.dawaagate.com/medicine/icosalip-1-gm-20-capsules"
+        ],
+        "note": "1 g 20 capsules, catalog says tablets; price reference alone insufficient",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 887,
