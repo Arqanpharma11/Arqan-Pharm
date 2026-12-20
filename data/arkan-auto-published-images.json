@@ -40354,6 +40354,22 @@
       "matchReason": "manual_visible_pack_and_product_source_match",
       "sha256": "0f128aba383b8a9ac335be31cb3c9f70b4887e76d82772c0911d053af61c92af"
     },
+    "4049": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/4049.webp",
+      "source": "dwaprices.com",
+      "sourcePage": "https://dwaprices.com/med.php?id=23385",
+      "originalImageUrl": "https://dwaprices.com/upload/1783524684.png",
+      "catalogName": "نيوميكسيدين قطره",
+      "englishName": "",
+      "title": "نيوميكسيدين قطره",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "cef8d207045275037ed935c9e6ab1d5f1d1f7e55b5fdf5b3b2a874bedf7d546e",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "4050": {
       "catalogName": "هارفى كريم",
       "englishName": "Harvy Cream",
