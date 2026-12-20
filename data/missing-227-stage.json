@@ -427,16 +427,36 @@
       "name": "بريموفﻼم قطره//اوركيديا لاغى",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "www.sallypharmacies.com",
+        "dawasyr.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.sallypharmacies.com/ar/bromoflam-eye-drops-5ml",
+          "https://dawasyr.com/eg/drug/bromoflam-0-09-eye-drops/"
+        ],
+        "note": "Bromoflam Orchidia 0.09% 5 ml found; catalog spelling and discontinued status not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1082,
       "name": "بكر باركود",
       "status": "pending",
       "attemptedSources": [
-        "www.farmakeutikoskosmos.gr"
-      ]
+        "www.farmakeutikoskosmos.gr",
+        "www.zerzar.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.zerzar.com/%D8%A8%D9%83%D8%B1-%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%AF-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B3%D8%A7%D8%AA/"
+        ],
+        "note": "Generic barcode rolls in multiple sizes; catalog lacks dimensions and brand.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1083,
@@ -452,8 +472,19 @@
       "name": "بنجرايد30 قرص س ج",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "www.alserafy.com",
+        "rxmisr.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.alserafy.com/products/bengiride-05-mg-30-capsules",
+          "https://rxmisr.com/ar/drug/bengiride-0-5-mg-30-caps-15070"
+        ],
+        "note": "30 capsules, catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1141,
