@@ -492,8 +492,17 @@
       "status": "pending",
       "attemptedSources": [
         "www.lotusonline.com",
-        "4eshopping.com"
-      ]
+        "4eshopping.com",
+        "seif-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://seif-online.com/ar/polymart-25-gm-gel"
+        ],
+        "note": "25 g vs catalog 25 ml",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1146,
@@ -516,8 +525,17 @@
       "name": "بيبتك كير كبسول س ج",
       "status": "pending",
       "attemptedSources": [
-        "dkud4u09qff41.cloudfront.net"
-      ]
+        "dkud4u09qff41.cloudfront.net",
+        "www.multicare-eg.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.multicare-eg.com/product/4"
+        ],
+        "note": "Manufacturer confirms enteric coated tablets, catalog capsules",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1168,
@@ -548,8 +566,17 @@
       "name": "بيدرامين50 مل كبسول",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "dinapharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://dinapharmacy.com/product/bedremin-50-mg-30-tab/"
+        ],
+        "note": "50 mg 30 tablets vs catalog 50 ml capsules",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1217,
@@ -563,7 +590,17 @@
       "id": 1235,
       "name": "بيريدوفيرت اقراص بديل ميلجا ادفانس",
       "status": "pending",
-      "attemptedSources": []
+      "attemptedSources": [
+        "seif-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://seif-online.com/ar/pyridovit-30-cap"
+        ],
+        "note": "Similar name Pyridovit 30 capsules, exact identity and tablet form not confirmed",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1250,
