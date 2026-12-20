@@ -839,8 +839,19 @@
       "name": "ثيوبنتال1-1000حقنه",
       "status": "pending",
       "attemptedSources": [
-        "egyptdwa.com"
-      ]
+        "egyptdwa.com",
+        "pharonline.com",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://pharonline.com/dawa/thiopental-injection-bp-2022-11907",
+          "https://mahmagha.github.io/eda-viewer/medicines/thiopental-sodium-1gm-iv-vial-u-s-p-23-10391.html"
+        ],
+        "note": "Two Egyptian 1 g registrations, EIPICO and UP Pharma; manufacturer and exact visual pack unresolved.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1517,
@@ -866,8 +877,17 @@
       "name": "جاسترولوك اقراص",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "elshatoury.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://elshatoury.com/shop/39290"
+        ],
+        "note": "40 mg 20 capsules, catalog tablets and no strength.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1553,
@@ -882,16 +902,36 @@
       "name": "جريبيكسون ادفانس اقراص",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "e-hpg.com",
+        "www.mohieldeenpharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://e-hpg.com/ar/products/grapexon-advance",
+          "https://www.mohieldeenpharmacy.com/ar/shop/30-15032?category=110&order=list_price+asc"
+        ],
+        "note": "30 capsules, catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1667,
       "name": "جيزوميزول40مجم 14قرص",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://agpharmacies.com/product/gesomezol-40-mg-14-delayed-release-capsules-esomeprazole--76325"
+        ],
+        "note": "40 mg 14 delayed-release capsules, catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1668,
