@@ -576,8 +576,17 @@
       "name": "بيتاسى كحول",
       "status": "pending",
       "attemptedSources": [
-        "images-na.ssl-images-amazon.com"
-      ]
+        "images-na.ssl-images-amazon.com",
+        "www.dawaagate.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://www.dawaagate.com/medicine/beta-sea-sanitizer-spray-100-ml"
+        ],
+        "note": "Beta Sea sanitizer spray 100 ml found; catalog lacks volume and concentration; exact pack not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1207,
@@ -697,8 +706,19 @@
       "name": "% تريكزيمس3 مرهم",
       "status": "pending",
       "attemptedSources": [
-        "delmar-test.linkedgates.com"
-      ]
+        "delmar-test.linkedgates.com",
+        "drsamerpharmacy.com",
+        "spindermatology.org"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-20",
+        "sources": [
+          "https://drsamerpharmacy.com/ar/product/healthy-lifestyle/treczimus-003-topical-ointment-20-g",
+          "https://www.spindermatology.org/files/Program-Egypt-Pso-Society_2022.pdf#page=7"
+        ],
+        "note": "Marcyrl advertisement confirms 0.03% 20 g and 0.1% 30 g; catalog says 3%, cannot confirm strength or pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1415,
