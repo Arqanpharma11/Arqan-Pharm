@@ -720,8 +720,19 @@
       "name": "تريب جولد اقراص",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "www.bloompharmacy.com",
+        "drsamerpharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://www.bloompharmacy.com/ar/products/trib-gold-250-mg-30-capsules",
+          "https://drsamerpharmacy.com/ar/product/healthy-lifestyle/trib-gold-30-capsules"
+        ],
+        "note": "250 mg 30 capsules; catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1389,
@@ -1058,16 +1069,36 @@
       "name": "دى ديب2500 نقط",
       "status": "pending",
       "attemptedSources": [
-        "cdn.shopify.com"
-      ]
+        "cdn.shopify.com",
+        "shop.omranpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://shop.omranpharmacies.com/ar/products/d-dep-2500iu-oral-drops-10ml"
+        ],
+        "note": "2500 IU oral drops 10 ml; catalog does not specify volume; visual and pack verification outstanding.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1850,
       "name": "دى ديب4000 اقراص",
       "status": "pending",
       "attemptedSources": [
-        "cdn.shopify.com"
-      ]
+        "cdn.shopify.com",
+        "taypharmacies.com",
+        "shop.omranpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://taypharmacies.com/product/1299257/d-dep-4000iu-30cap",
+          "https://shop.omranpharmacies.com/collections/vitamins-a-to-z/products/d-dep-4000-iu-30-capsules"
+        ],
+        "note": "4000 IU 30 capsules; catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1887,
