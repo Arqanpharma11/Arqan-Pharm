@@ -973,8 +973,17 @@
       "name": "دانست4مل 6مبول",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "chefaa.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://chefaa.com/blog/دانست-danset/"
+        ],
+        "note": "4 mg/2 ml, 1 or 3 ampoules; catalog 4 ml 6 ampoules not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1742,
@@ -982,8 +991,19 @@
       "status": "pending",
       "attemptedSources": [
         "aminpharmacyeg.com",
-        "egyptdwa.com"
-      ]
+        "egyptdwa.com",
+        "agpharmacies.com",
+        "www.edaegypt.gov.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://agpharmacies.com/product/danset-8-mg-4-ml-6-ampoules--a3cf9261-87ca-404e-adc2-2d6373300b2d",
+          "https://www.edaegypt.gov.eg/media/5gvbs3mc/غش-تجاري-danset.pdf"
+        ],
+        "note": "6 ampoule listing 8 mg/4 ml; catalog says 8 ml. EDA counterfeit alert requires genuine pack visual confirmation.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1767,
@@ -1325,16 +1345,36 @@
       "name": "رويالنوكس شراب ملكات النحل",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "plasmapharm-eg.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://plasmapharm-eg.com/royalnox"
+        ],
+        "note": "Manufacturer confirms royal jelly 250 mg/ml and honey, 30 ml syrup; catalog lacks volume; visual not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2062,
       "name": "ريجيماكس اقراص",
       "status": "pending",
       "attemptedSources": [
-        "tdawi.com"
-      ]
+        "tdawi.com",
+        "mahmagha.github.io",
+        "drsamerpharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://mahmagha.github.io/eda-viewer/medicines/regimax-10741.html",
+          "https://drsamerpharmacy.com/ar/product/healthy-lifestyle/regimax-120-mg-30-capsules"
+        ],
+        "note": "120 mg capsules, catalog tablets; pack variants not resolved.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2092,
