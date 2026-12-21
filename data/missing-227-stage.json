@@ -1176,8 +1176,19 @@
       "name": "ديجريزيان1 مجم",
       "status": "pending",
       "attemptedSources": [
-        "doctormpharmacy.com"
-      ]
+        "doctormpharmacy.com",
+        "dinapharmacy.com",
+        "www.dawaagate.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://dinapharmacy.com/product/degreasian-1gm-28-caps/",
+          "https://www.dawaagate.com/medicine/degreasian-1-gm-28-sg-caps"
+        ],
+        "note": "1 g 28 capsules, catalog 1 mg; barcode candidate 6221025047038, not confirmed against catalog",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1900,
@@ -1218,8 +1229,19 @@
       "name": "ديلبي6 قرص",
       "status": "pending",
       "attemptedSources": [
-        "alfouadpharmacies.com"
-      ]
+        "alfouadpharmacies.com",
+        "shop.omranpharmacies.com",
+        "el-naggar.store.ng-pharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://shop.omranpharmacies.com/ar/collections/premature-ejaculation/products/delepe-60mg-6-film-coated-tablets",
+          "https://el-naggar.store.ng-pharmacy.com/ar/products/18296-delepe-60mg-film-coated-tablets-6-tablets"
+        ],
+        "note": "60 mg 6 tablets found; catalog lacks strength; visual not verified",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1953,
@@ -1244,7 +1266,13 @@
       "status": "pending",
       "attemptedSources": [
         "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [],
+        "note": "Fresh Arabic search did not identify exact brand and ampoule; no confirmed candidate",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1966,
@@ -1270,8 +1298,19 @@
       "name": "ديوكسنورزت30 مجم 30 قرص",
       "status": "pending",
       "attemptedSources": [
-        "media.licdn.com"
-      ]
+        "media.licdn.com",
+        "zetapharma.net",
+        "taypharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://zetapharma.net/zeta-products/duxnorzet-delayed-release-hard-gelatin-capsules/",
+          "https://taypharmacies.com/product/1272377/duxnorzet-30mg-30hard-gelatin-capsules"
+        ],
+        "note": "Manufacturer confirms capsules, 30 mg 30 capsules per pharmacy; catalog tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1999,
