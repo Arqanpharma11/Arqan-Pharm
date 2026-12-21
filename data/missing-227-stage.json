@@ -1755,8 +1755,19 @@
       "name": "سوبراكس400 مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "re3ayapharmacy.com"
-      ]
+        "re3ayapharmacy.com",
+        "pharonline.com",
+        "dinapharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://pharonline.com/dawa/suprax-400-mg-11454",
+          "https://dinapharmacy.com/product/suprax-400-mg-5-cap/"
+        ],
+        "note": "Egyptian listings specify 5 hard gelatin capsules, catalog tablets; held.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2401,
@@ -1764,7 +1775,13 @@
       "status": "pending",
       "attemptedSources": [
         "expert-pharma.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [],
+        "note": "Arabic and English Solosept solution search did not return a confirmed exact product.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2405,
@@ -1787,8 +1804,21 @@
       "name": "سيدوفاج60 ق 96 ج",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "agpharmacies.com",
+        "egyptdwa.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://agpharmacies.com/product/cidophage-850mg-60-f-c-tabs--8c3c7434-5e33-41a3-8e60-527adc0903f3",
+          "https://egyptdwa.com/m/2579",
+          "https://pharonline.com/dawa/cidophage-850-mg-11242"
+        ],
+        "note": "850 mg 60 tablets at 96 EGP corroborated; conflicting retard vs film-coated descriptions, same GTIN reported; exact visual pack not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2493,
