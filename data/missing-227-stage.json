@@ -977,8 +977,17 @@
       "name": "داباجليفلوزين5 مل",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "edaegypt.gov.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://edaegypt.gov.eg/media/uxpkbe1b/2-new-code-cardiovascular-egyptian-national-formulary_c.pdf#page=222"
+        ],
+        "note": "EDA lists dapagliflozin 5 mg tablets; catalog says 5 ml and does not establish brand or pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1724,
@@ -1526,8 +1535,19 @@
       "name": "زنكترون اقراص",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "www.bloompharmacy.com",
+        "chefaa.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.bloompharmacy.com/products/zinctron-30-capsules",
+          "https://chefaa.com/eg-ar/products/zinctron-capsules"
+        ],
+        "note": "Two Egyptian listings confirm 30 capsules, catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2154,
@@ -1568,8 +1588,19 @@
       "name": "زيثروماكس500 مجم كبسول",
       "status": "pending",
       "attemptedSources": [
-        "files.easy-orders.net"
-      ]
+        "files.easy-orders.net",
+        "eservices.edaegypt.gov.eg",
+        "seif-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://eservices.edaegypt.gov.eg/dicomstorage/Attachments/35263181184_2791257282022146.pdf#page=2",
+          "https://seif-online.com/ar/zithromax-500-mg-3-tab-2"
+        ],
+        "note": "EDA confirms 500 mg film-coated tablets; local listing 3 tablets; catalog says capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2174,
@@ -1644,7 +1675,13 @@
       "status": "pending",
       "attemptedSources": [
         "st5.depositphotos.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [],
+        "note": "New search did not establish exact 24-unit syrup wholesale pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2279,
