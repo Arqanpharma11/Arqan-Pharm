@@ -1081,15 +1081,32 @@
       "status": "pending",
       "attemptedSources": [
         "images.matjrah.online"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [],
+        "note": "No exact product established from Arabic and Latin spelling search.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1842,
       "name": "دى3 +كى 1000/2 وحده نقط كبار",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "agpharmacies.com",
+        "herostore.com.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://agpharmacies.com/product/compa-d3-k2-oral-drops-30-ml--515356ac-d8fe-4140-af04-ad4c5c7cd99b",
+          "https://herostore.com.eg/en/product/hero-d3k2-vitamin/"
+        ],
+        "note": "Multiple D3/K2 drops brands; adult 1000 IU exact brand and pack not established.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1844,
@@ -1140,8 +1157,19 @@
       "name": "ديبوكايين امبول",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "pharonline.com",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://pharonline.com/dawa/debocaine-hcl-10404",
+          "https://mahmagha.github.io/eda-viewer/medicines/debocaine-hcl-2942.html"
+        ],
+        "note": "5 ml ampoule listed alongside 50 ml vial; exact ampoule photo not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1888,
@@ -1156,8 +1184,19 @@
       "name": "ديزموجاست01",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "agpharmacies.com",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://agpharmacies.com/product/desmodjust-0-1-mg-30-tab--82978",
+          "https://mahmagha.github.io/eda-viewer/medicines/desmodjust-0-1-mg-10196.html"
+        ],
+        "note": "Desmodjust 0.1 mg tablets likely; 30 tablet box versus 10 tablet strip listing; exact pack and spelling not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1918,
