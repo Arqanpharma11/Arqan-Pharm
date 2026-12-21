@@ -1006,8 +1006,21 @@
       "name": "دوزوفا كيو10 مجم كيو انزايم",
       "status": "pending",
       "attemptedSources": [
-        "bazaaregy.com"
-      ]
+        "bazaaregy.com",
+        "zetapharma.net",
+        "dozova.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://zetapharma.net/ar/zeta-products/dozova-q10-coenzyme-ubiquinol/",
+          "https://dozova.com/product/dozova-coenzyme-q10-ubiquinol/",
+          "https://pharonline.com/dawa/dozova-q10-13387"
+        ],
+        "note": "Manufacturer confirms 200 mg 30 capsules; another listing describes 10 sachets. Catalog shorthand Q10 mg does not establish strength, dosage form or pack size.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1795,
