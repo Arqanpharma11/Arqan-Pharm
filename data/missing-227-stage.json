@@ -1188,8 +1188,17 @@
       "name": "دى جى لونج",
       "status": "pending",
       "attemptedSources": [
-        "img.youm7.com"
-      ]
+        "img.youm7.com",
+        "www.vezeeta.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://www.vezeeta.com/en-eg/pharmacy/dg-long-tooth-paste-80-gm"
+        ],
+        "note": "DG-Long toothpaste 80 g identified; catalog omits size; visual pack not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1849,
@@ -1643,7 +1652,13 @@
       "status": "pending",
       "attemptedSources": [
         "assets.kenzz.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [],
+        "note": "Arabic/English Staro gel search did not establish exact pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2280,
@@ -1651,7 +1666,13 @@
       "status": "pending",
       "attemptedSources": [
         "www.a.ubuy.com.kw"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [],
+        "note": "Arabic/English Staro cream search did not establish exact pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2281,
@@ -1673,8 +1694,19 @@
       "name": "ستوميجاز20 مل ج",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "chefaa.com",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://chefaa.com/eg-ar/nowProduct/stomigas-20-mg-1100-mg-20-cap-k3e0",
+          "https://agpharmacies.com/product/stomigas-20-1100-mg-20-capsules--14645"
+        ],
+        "note": "20/1100 mg 20 capsules found; catalog unit ml and form unspecified; capsule and sachet variants exist.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2324,
@@ -1689,8 +1721,19 @@
       "name": "سكر ستيفيا48 كيس",
       "status": "pending",
       "attemptedSources": [
-        "m.media-amazon.com"
-      ]
+        "m.media-amazon.com",
+        "www.carrefouregypt.com",
+        "abdinpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://www.carrefouregypt.com/mafegy/ar/sugar-substitute/mozn-stevia-sugar-48s/p/636285",
+          "https://abdinpharmacies.com/shop/113943-sukker-stevia-48-sachets-1-box-17511"
+        ],
+        "note": "Mozn Sukker 48 sachets candidate; catalog lacks brand and sachet weight.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2361,
