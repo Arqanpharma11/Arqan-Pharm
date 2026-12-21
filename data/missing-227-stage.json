@@ -1060,8 +1060,19 @@
       "name": "دكتور اكسجين كرانبيرى قرص",
       "status": "pending",
       "attemptedSources": [
-        "droxygen.net"
-      ]
+        "droxygen.net",
+        "taypharmacies.com",
+        "www.delmar-attalla.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://taypharmacies.com/product/1287589/cranberry-oxygen-30-hard-gelatin-capsules",
+          "https://www.delmar-attalla.com/en-US/product/medicine/urinary-tract/dr-oxygen-cranberry-30-cap"
+        ],
+        "note": "30 capsules, catalog tablets; no exact match.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1793,
@@ -1104,8 +1115,21 @@
       "name": "دوكسيرازول60مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "tdawi.com"
-      ]
+        "tdawi.com",
+        "www.vezeeta.com",
+        "golfpharmacy.org",
+        "dinapharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://www.vezeeta.com/en-eg/pharmacy/doxirazol-60-mg-14-capsules",
+          "https://golfpharmacy.org/shop/medications/doxirazol-60-mg-14-cap/",
+          "https://dinapharmacy.com/product/doxirazol-60-mg-14-tab/"
+        ],
+        "note": "Two sources identify 14 capsules; conflicting Dina listing says tablets. No visual confirmation of tablet pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1828,
@@ -1538,7 +1562,13 @@
       "id": 2212,
       "name": "سالبين1.5 مل امبول",
       "status": "pending",
-      "attemptedSources": []
+      "attemptedSources": [],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [],
+        "note": "Arabic and Salpin 1.5 ml ampoule search did not establish exact product.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2215,
