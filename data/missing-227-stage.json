@@ -1834,7 +1834,13 @@
       "status": "pending",
       "attemptedSources": [
         "cdn.salla.sa"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [],
+        "note": "Search for C-Val 1 g tablets in Egypt did not establish exact brand or pack.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2482,
@@ -1862,8 +1868,21 @@
       "name": "سيرفيتولكا500 مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "doctormpharmacy.com"
-      ]
+        "doctormpharmacy.com",
+        "tdawi.com",
+        "agpharmacies.com",
+        "quaniny.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://tdawi.com/ar_eg/cervetolka-500-mg-20-capsules",
+          "https://agpharmacies.com/product/cervetolka-500-mg-tablets--372a35f2-1c02-418e-a9e7-5d95ddc7ad7c",
+          "https://quaniny.com/products/cervetolka-500mg-20-cap"
+        ],
+        "note": "Conflicting listings: 20 hard gelatin capsules vs tablets in catalog and AG listing. No exact visual match.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2498,
@@ -1878,8 +1897,19 @@
       "name": "سيريتيد100/50مجم 120جرعه",
       "status": "pending",
       "attemptedSources": [
-        "stgprevapi.al-dawaa.com"
-      ]
+        "stgprevapi.al-dawaa.com",
+        "agpharmacies.com",
+        "seif-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://agpharmacies.com/product/seretide-diskus-100-50-mcg-60-doses-inhalation-powder--13919",
+          "https://seif-online.com/ar/seretide-50-25-mcg-120-doses-evohaler"
+        ],
+        "note": "100/50 mcg Diskus is 60 doses; 120-dose Evohaler listing is 50/25 mcg. Catalog says mg and 120 doses. Held.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2520,
@@ -1934,8 +1964,19 @@
       "name": "سيناكالسيت90مجم30قــــرص----جديد",
       "status": "pending",
       "attemptedSources": [
-        "delmar-test.linkedgates.com"
-      ]
+        "delmar-test.linkedgates.com",
+        "seif-online.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://seif-online.com/ar/cinacalcet-90-mg-10-tab",
+          "https://pharonline.com/active-ingredient/cinacalcet"
+        ],
+        "note": "Egyptian 90 mg listing is 10 tablets; 30 tablet pack not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2650,
