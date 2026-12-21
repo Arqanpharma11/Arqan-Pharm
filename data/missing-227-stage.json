@@ -990,8 +990,19 @@
       "name": "دكتور اكسجين ترينوتركس قرص",
       "status": "pending",
       "attemptedSources": [
-        "www.utopiapharma.com"
-      ]
+        "www.utopiapharma.com",
+        "abdinpharmacies.com",
+        "www.vezeeta.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://abdinpharmacies.com/shop/117585-dr-oxygen-trinutrex-cap-1-box-30-cap-47013",
+          "https://www.vezeeta.com/en-eg/pharmacy/trinutrex-20-capsules"
+        ],
+        "note": "20 and 30 capsule variants; catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1770,
@@ -1050,8 +1061,19 @@
       "name": "دولوكسيفيوتال60مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "media.licdn.com"
-      ]
+        "media.licdn.com",
+        "pharonline.com",
+        "dev.edaegypt.gov.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://pharonline.com/dawa/duloxifutal-60-mg-2194",
+          "https://dev.edaegypt.gov.eg/media/akqmrnq5/قائمة-المستحضرات-المحلية-التي-تم-توطين-مثائل-لها-بعد-إلغاء-تسجيلها-يناير-2026.pdf#page=4"
+        ],
+        "note": "Duloxifutal 60 mg delayed release capsules, catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1834,
@@ -1165,8 +1187,17 @@
       "name": "ديليكار جيل50 مل",
       "status": "pending",
       "attemptedSources": [
-        "admin.cirashop.net"
-      ]
+        "admin.cirashop.net",
+        "sourcebeauty.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://sourcebeauty.com/products/cira-delecar-gel"
+        ],
+        "note": "Cira Delecar gel 50 g, catalog 50 ml; exact pack not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1956,
@@ -1181,8 +1212,19 @@
       "name": "ديورجوى كبسول",
       "status": "pending",
       "attemptedSources": [
-        "www.bloompharmacy.com"
-      ]
+        "www.bloompharmacy.com",
+        "drahmedelezaby.com",
+        "www.rosheta.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://drahmedelezaby.com/product/durjoy-60-mg/",
+          "https://www.rosheta.com/ar-eg/9024/ديورجوي"
+        ],
+        "note": "30 and 60 mg tablets, catalog capsules with no strength.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1974,
