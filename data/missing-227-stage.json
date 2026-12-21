@@ -905,8 +905,19 @@
       "name": "جاوريست5.0 مجم /كولشيسين اقراص",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "almasrypharmacy.com",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://almasrypharmacy.com/arabic/gouryst-0-5-mg-100-tab.html",
+          "https://mahmagha.github.io/eda-viewer/medicines/gouryst-12133.html"
+        ],
+        "note": "Gouryst 0.5 mg colchicine tablets confirmed; retail 100 tablets, register lists strip of 10; catalog pack unspecified, visual not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1567,
@@ -949,8 +960,17 @@
       "name": "جيستاميفام30 قرص 10/20 مجم",
       "status": "pending",
       "attemptedSources": [
-        "delmar-test.linkedgates.com"
-      ]
+        "delmar-test.linkedgates.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://pharonline.com/dawa/jestamivam-10-20-mg-1735"
+        ],
+        "note": "Jestamivam 10/20 mg tablets confirmed; source lists strip of 10, not exact 30 tablet box.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1712,
@@ -965,8 +985,19 @@
       "name": "دافاليندى20000 حقن بديل ديفارول",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "seif-online.com",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://seif-online.com/ar/davalindi-200000-iu-1-ml-2-amp-604952",
+          "https://mahmagha.github.io/eda-viewer/medicines/davalindi-3461.html"
+        ],
+        "note": "Davalindi 200000 IU/ml, 1 or 2 ampoules; catalog says 20000, strength mismatch.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1741,
