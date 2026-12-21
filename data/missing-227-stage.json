@@ -1481,16 +1481,36 @@
       "name": "زنك اوليف كريم ايه ثرى ايه",
       "status": "pending",
       "attemptedSources": [
-        "re3ayapharmacy.com"
-      ]
+        "re3ayapharmacy.com",
+        "chefaa.com",
+        "www.hanna-boshra-pharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://chefaa.com/eg-ar/products/zinc-olive-skin-soothing-cream-nfnq",
+          "https://www.hanna-boshra-pharmacy.com/products/zinc-olive-cream-aug-derma"
+        ],
+        "note": "AUG Pharma 50 g candidate; catalog A3A abbreviation and exact pack not established.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2133,
       "name": "زنك اوليف كريم بليمباب",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "sallypharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://sallypharmacies.com/ar/بليمباب-بيبي-زنك-أوليف-كريم-75-جرام"
+        ],
+        "note": "Named Blimbab Baby Zinc Olive 75 g candidate; catalog lacks pack size and visual inspection not completed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2136,
@@ -1547,16 +1567,38 @@
       "name": "/زيرودوكس بﻼس كبسول باكت138",
       "status": "pending",
       "attemptedSources": [
-        "dkud4u09qff41.cloudfront.net"
-      ]
+        "dkud4u09qff41.cloudfront.net",
+        "seif-online.com",
+        "www.dawaagate.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://seif-online.com/en/xerodox-plus-30-cap",
+          "https://www.dawaagate.com/medicine/xerodox-plus-30-caps"
+        ],
+        "note": "30 capsules confirmed, workbook also notes 30 capsules for comparison only; catalog pack shorthand 138 and visual match unresolved.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2175,
       "name": "زيرودوكس كبسول عااادى باكت90",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "seif-online.com",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://seif-online.com/en/xerodox-30-sublingual-tab",
+          "https://agpharmacies.com/product/xerodox-methylcobalamin-1-mg-folic-acid-0-4-mg-vitamin-b6-1-mg-30-sublingual-tab--72100"
+        ],
+        "note": "Regular Xerodox 30 sublingual tablets, not capsules as catalog states.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2212,
@@ -1575,8 +1617,17 @@
       "name": "سالميتوكورت50/25 كبسول",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-21",
+        "sources": [
+          "https://mahmagha.github.io/eda-viewer/medicines/salmetocort-50-250-mcg-3397.html"
+        ],
+        "note": "Unofficial register mirror lists 50/250 mcg inhalation capsules, not literal 50/25; exact strength unresolved.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2255,
