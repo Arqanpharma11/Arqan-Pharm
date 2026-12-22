@@ -2534,8 +2534,19 @@
       "name": "كورتيبلكس فيال كبار",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "www.globalnapi.com",
+        "www.lotusonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.globalnapi.com/gpg/Product/cortiplex-adult/Professional",
+          "https://www.lotusonline.com/products/cortiplex-b6-adult-100cdu-ml-ampoule-3x1ml"
+        ],
+        "note": "Manufacturer confirms adult 3 ampoules, not vial.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3317,
@@ -2610,8 +2621,21 @@
       "name": "كيما جيل صغير15 مجم",
       "status": "pending",
       "attemptedSources": [
-        "kemagel-eg.com"
-      ]
+        "kemagel-eg.com",
+        "chefaa.com",
+        "pharmaplast-online.net",
+        "www.vezeeta.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://chefaa.com/eg-ar/products/kemagel-silicone-gel-15gm-zgdu",
+          "https://pharmaplast-online.net/ar/product/kemagel-amorphous/",
+          "https://www.vezeeta.com/en-eg/pharmacy/kemagel-silicone-gel-15-gm"
+        ],
+        "note": "15 g rather than 15 mg; silicone and amorphous wound gel variants exist; exact variant not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3475,
@@ -2619,8 +2643,17 @@
       "status": "pending",
       "attemptedSources": [
         "f.nooncdn.com",
-        "www.sikalias.gr"
-      ]
+        "www.sikalias.gr",
+        "thymuspharma.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://thymuspharma.com/products/lanomora-immunity-30ml/?slug=lanomora-immunity-30ml"
+        ],
+        "note": "Manufacturer confirms Immunity 30 ml oral drops; promising exact-name candidate; image bytes, visual pack and current catalog mapping not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3521,
@@ -2647,7 +2680,13 @@
       "status": "pending",
       "attemptedSources": [
         "www.lotusonline.com"
-      ]
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [],
+        "note": "Search for Lidotrypsin 600 and Arabic spelling returned no confirmed exact product.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3634,
