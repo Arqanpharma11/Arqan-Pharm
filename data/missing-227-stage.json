@@ -2875,32 +2875,75 @@
       "name": "فلابو 400مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "media.gemini.media"
-      ]
+        "media.gemini.media",
+        "www.edaegypt.gov.eg",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.edaegypt.gov.eg/media/xbbf30aj/otc-list-5-1-2026.pdf#page=15",
+          "https://mahmagha.github.io/eda-viewer/medicines/flabu-400-mg-421.html"
+        ],
+        "note": "Flabu 400 mg film coated tablets confirmed; EDA permits 10 or 20 tablets, exact catalog pack unspecified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 230386,
       "name": "فلوموكس كبسول 1جرام جديد",
       "status": "pending",
       "attemptedSources": [
-        "www.bloompharmacy.com"
-      ]
+        "www.bloompharmacy.com",
+        "www.eipico.com.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.eipico.com.eg/PRDS2Details.aspx?id=379",
+          "https://www.eipico.com.eg/DataImages/HTML/File813.pdf#page=4"
+        ],
+        "note": "Manufacturer confirms 1 g tablets, not capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 230388,
       "name": "فليكسولايت محلول تفاح",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "seif-online.com",
+        "www.kempetro.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://seif-online.com/ar/flexolyte-oral-solution-240-ml-apple",
+          "https://www.kempetro.com/ar/product/flexolyte-oral-rehydration-solution/"
+        ],
+        "note": "Apple oral solution 240 ml listed; manufacturer product identity supported, exact pack photo not visually verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 230389,
       "name": "فليكسيلاكس كبسول",
       "status": "pending",
       "attemptedSources": [
-        "re3ayapharmacy.com"
-      ]
+        "re3ayapharmacy.com",
+        "seif-online.com",
+        "altibbi.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://seif-online.com/ar/flexilax-30-tab-2",
+          "https://altibbi.com/الأدوية/فليكسيلاكس"
+        ],
+        "note": "50/500 mg 30 tablets listed; catalog says capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 230392,
