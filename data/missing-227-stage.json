@@ -2279,16 +2279,36 @@
       "name": "فيجوتون بلس اقراص",
       "status": "pending",
       "attemptedSources": [
-        "taypharmacies.com"
-      ]
+        "taypharmacies.com",
+        "octabiotic.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://octabiotic.com/product/vigoton-plus/"
+        ],
+        "note": "Manufacturer confirms 30 capsules; 20 capsule version also exists. Catalog tablets; pack count unspecified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2942,
       "name": "فيروبولين اقراص حديد",
       "status": "pending",
       "attemptedSources": [
-        "doctormpharmacy.com"
-      ]
+        "doctormpharmacy.com",
+        "chefaa.com",
+        "www.almasrypharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://chefaa.com/eg-ar/products/ferrobolin-30-capsules-iron-s-new-9lxp",
+          "https://www.almasrypharmacy.com/arabic/ferropolyn-30-hard-gelatin-capsules.html"
+        ],
+        "note": "30 hard gelatin capsules, catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2955,
@@ -2319,16 +2339,38 @@
       "name": "كاليمابيكس10 مجم 30 قرص",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "agpharmacies.com",
+        "www.dawaagate.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://agpharmacies.com/product/kalemapex-10-meq-1080-mg-30-extended-release-tablets--81586",
+          "https://www.dawaagate.com/medicine/kalemapex-10-meq-1080-mg-30-xr-tabs"
+        ],
+        "note": "10 mEq equals 1080 mg, not catalog 10 mg; 30 XR tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3134,
       "name": "كاليمابيكس15مجم30 قرص",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "eldawaelmasry.com",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://eldawaelmasry.com/product/كاليمابيكس-15-meq-1620-مجم-30-قرص/",
+          "https://agpharmacies.com/product/kalemapex-15-meq-1620-mg-30-xr-tabs--b6414f5b-e152-4207-9c5f-b9c04ee3dbb4"
+        ],
+        "note": "15 mEq equals 1620 mg, not catalog 15 mg; 30 XR tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3160,
