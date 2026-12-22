@@ -2515,8 +2515,19 @@
       "name": "كوباد10000 مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "copadpharma.com"
-      ]
+        "copadpharma.com",
+        "chefaa.com",
+        "agpharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://chefaa.com/eg-ar/products/copad-10000-iu-30-caps-gwyr",
+          "https://agpharmacies.com/product/copad-10-000-i-u-30-caps--a0b9fc2a-a639-4416-8a08-0ffada701b21"
+        ],
+        "note": "10000 IU 30 capsules, catalog 10000 mg tablets; mismatch.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3252,
@@ -2616,8 +2627,19 @@
       "name": "ليبوزوم1000بى 12 كبسول",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "pharonline.com",
+        "elrehabpharma.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://pharonline.com/drugs/a-z/L?nav=AAQrw1-VI6k1SOmH",
+          "https://elrehabpharma.com/products?page=8"
+        ],
+        "note": "Listings show liquid or tablets, not confirmed 1000 B12 capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3545,
