@@ -2477,8 +2477,19 @@
       "name": "كلوفاتيل كبسول",
       "status": "pending",
       "attemptedSources": [
-        "img.fekratonia.com"
-      ]
+        "img.fekratonia.com",
+        "almasrypharmacy.com",
+        "taypharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://almasrypharmacy.com/arabic/colovatil-30-tab.html",
+          "https://taypharmacies.com/product/832485/colovatil-30-tab"
+        ],
+        "note": "30 film coated tablets, catalog capsules",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3219,
@@ -2520,32 +2531,68 @@
       "name": "كوليتركس1000 نقط كبار 20مل",
       "status": "pending",
       "attemptedSources": [
-        "www.mouradpharmacy.com"
-      ]
+        "www.mouradpharmacy.com",
+        "elrehabpharma.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://elrehabpharma.com/products?page=8"
+        ],
+        "note": "1000 IU drops listed; 20 ml pack not established",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3320,
       "name": "كوليتركس د400 3 وحده 20 مل",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "elrehabpharma.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://elrehabpharma.com/products?page=8"
+        ],
+        "note": "400 IU drops listed in two sizes; exact 20 ml pack photo not verified",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3369,
       "name": "كويك سلم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "www.bloompharmacy.com"
-      ]
+        "www.bloompharmacy.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://pharonline.com/dawa/quick-slim-13454"
+        ],
+        "note": "120 mg hard gelatin capsules, catalog tablets",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3406,
       "name": "كيفيورك5/500 ج 2 شريططط",
       "status": "pending",
       "attemptedSources": [
-        "www.lotusonline.com"
-      ]
+        "www.lotusonline.com",
+        "www.mouradpharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.mouradpharmacy.com/shop/kevork-500mg-5-tab-%D9%83%D9%8A%D9%81%D9%88%D8%B1%D9%83-500%D9%85%D8%AC%D9%85-5-%D8%A7%D9%82%D8%B1%D8%A7%D8%B5-472792"
+        ],
+        "note": "500 mg 5 tablets listing; two-strip pack not confirmed",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3410,
