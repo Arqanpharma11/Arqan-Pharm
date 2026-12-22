@@ -1968,8 +1968,17 @@
       "name": "سيلدين اسبراى",
       "status": "pending",
       "attemptedSources": [
-        "cdn.pixelbin.io"
-      ]
+        "cdn.pixelbin.io",
+        "drsamerpharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://drsamerpharmacy.com/product/healthy-lifestyle/egy-selden-deodorant-spray-liquid-30-ml"
+        ],
+        "note": "Possible Egy Selden 30 ml deodorant spray; catalog lacks volume and exact brand confirmation.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2615,
@@ -2064,7 +2073,13 @@
       "id": 2745,
       "name": "فاليو دال اقراص عرض",
       "status": "pending",
-      "attemptedSources": []
+      "attemptedSources": [],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [],
+        "note": "Search for Value Dal tablets in Egypt did not establish exact product.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2770,
@@ -2128,8 +2143,17 @@
       "name": "فيتاترايد30مل نقط",
       "status": "pending",
       "attemptedSources": [
-        "cdn.taw9eel.com"
-      ]
+        "cdn.taw9eel.com",
+        "www.bwell-pharm.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.bwell-pharm.com/api/brochures/vitatrid#page=2"
+        ],
+        "note": "Manufacturer brochure confirms Vitatrid oral drops 30 ml; pack image not visually verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2913,
@@ -2152,8 +2176,19 @@
       "name": "فيجوتون بلس20 قرص برطمان",
       "status": "pending",
       "attemptedSources": [
-        "api.cezma.cloud"
-      ]
+        "api.cezma.cloud",
+        "octabiotic.com",
+        "www.dawaagate.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://octabiotic.com/product/%D9%81%D9%8A%D8%AC%D9%88%D8%AA%D9%88%D9%86-%D8%A8%D9%84%D8%B3/",
+          "https://www.dawaagate.com/medicine/vigoton-plus-20-caps-jar"
+        ],
+        "note": "Manufacturer and Dawaagate confirm 20 capsules jar; catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2925,
