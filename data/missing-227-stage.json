@@ -2701,24 +2701,56 @@
       "name": "ماتيو دى30 3 قرص س ج",
       "status": "pending",
       "attemptedSources": [
-        "ibnrushdonline.com"
-      ]
+        "ibnrushdonline.com",
+        "www.sallypharmacies.com",
+        "quaniny.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.sallypharmacies.com/ar/matio-d3-30-film-coated-tablets",
+          "https://quaniny.com/products/matio-d3-2500iu-30-tab"
+        ],
+        "note": "Matio D3 2500 IU 30 tablets found; catalog shorthand does not confirm strength; visual pack not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3639,
       "name": "ماجنا توب كالسيوم كبسول س.ج",
       "status": "pending",
       "attemptedSources": [
-        "ibmpharmaegypt.com"
-      ]
+        "ibmpharmaegypt.com",
+        "www.vezeeta.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.vezeeta.com/ar-eg/pharmacy/ماجناتوب-24-قرص",
+          "https://ibmpharmaegypt.com/en/product/magnatob/"
+        ],
+        "note": "Manufacturer confirms tablets; catalog says capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3653,
       "name": "مارياجون10ق",
       "status": "pending",
       "attemptedSources": [
-        "www.rosheta.com"
-      ]
+        "www.rosheta.com",
+        "www.alfacure.com",
+        "chefaa.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.alfacure.com/PDF/Mariagon_E.pdf",
+          "https://chefaa.com/eg-ar/products/mariagon-140-mg-30-cap-wepj"
+        ],
+        "note": "Manufacturer confirms hard gelatin capsules, 1–3 strips of 10; catalog says 10 tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3656,
@@ -2742,8 +2774,17 @@
       "name": "مايليزيكس شراب بديل ماكسيﻼز",
       "status": "pending",
       "attemptedSources": [
-        "aptekavhurgade.com"
-      ]
+        "aptekavhurgade.com",
+        "mtalaatpharmacy.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://mtalaatpharmacy.com/ar/products/33977/maylyzks-shrb-100ml"
+        ],
+        "note": "Mylaizex syrup 100 ml candidate; catalog does not specify volume; visual pack not verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3698,
