@@ -1845,8 +1845,17 @@
       "name": "سوماتروبين امبول",
       "status": "pending",
       "attemptedSources": [
-        "www.mouradpharmacy.com"
-      ]
+        "www.mouradpharmacy.com",
+        "www.sedicopharma.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.sedicopharma.com/products/somatropin-4-iu"
+        ],
+        "note": "SEDICO lists 4 IU vial; catalog ampoule without strength, exact pack not established.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2419,
@@ -2046,8 +2055,19 @@
       "name": "شارنوزام اقراص",
       "status": "pending",
       "attemptedSources": [
-        "www.mouradpharmacy.com"
-      ]
+        "www.mouradpharmacy.com",
+        "organix-eg.com",
+        "www.hayahpharma.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://organix-eg.com/p/ar/charnozam.html",
+          "https://www.hayahpharma.com/store/charnozam"
+        ],
+        "note": "Contract manufacturer and brand confirm hard gelatin capsules, 30 count; catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2680,
@@ -2128,16 +2148,38 @@
       "name": "% فرانكوتريتينوين5 جيل 60 جرام",
       "status": "pending",
       "attemptedSources": [
-        "albayrouni-pharmacy.com.kw"
-      ]
+        "albayrouni-pharmacy.com.kw",
+        "www.sallypharmacies.com",
+        "mahmagha.github.io"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.sallypharmacies.com/ar/فرانكوتريتينوين-جل-علاج-حب-الشباب",
+          "https://mahmagha.github.io/eda-viewer/medicines/francotretinoin-4462.html"
+        ],
+        "note": "60 g topical gel confirmed, pharmacy lists 0.05% rather than catalog 5%; hold.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2824,
       "name": "فليكسوتيد50مجم ج",
       "status": "pending",
       "attemptedSources": [
-        "www.bloompharmacy.com"
-      ]
+        "www.bloompharmacy.com",
+        "agpharmacies.com",
+        "chefaa.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://agpharmacies.com/product/flixotide-evohaler-50-mcg-120-metered-actuations--5994",
+          "https://chefaa.com/eg-ar/products/flixotide-diskus-50mcgdose-accuhaler-ygca"
+        ],
+        "note": "50 micrograms per dose, not 50 mg; distinct 60-dose Diskus and 120-dose Evohaler, exact variant unclear.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2828,
