@@ -2424,24 +2424,53 @@
       "name": "كروميترون اقراص",
       "status": "pending",
       "attemptedSources": [
-        "almawaridpharma.com"
-      ]
+        "almawaridpharma.com",
+        "www.almasrypharmacy.com",
+        "greenpharmacies-sharm.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.almasrypharmacy.com/default/chromitron-cap.html",
+          "https://greenpharmacies-sharm.com/ar/p/chromitron-capsules"
+        ],
+        "note": "30 capsules, catalog tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3199,
       "name": "كﻼفيموكس1 جم كبسول",
       "status": "pending",
       "attemptedSources": [
-        "dwaprices.com"
-      ]
+        "dwaprices.com",
+        "med.tanta.edu.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://med.tanta.edu.eg/depart_nose/files/23/Program%20Tanta%20ORL%202023.pdf#page=23"
+        ],
+        "note": "Pharco advertisement confirms 1 g tablets, catalog capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3202,
       "name": "كﻼفيموكس228مجم شراب باكو 25",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "med.tanta.edu.eg"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://med.tanta.edu.eg/depart_nose/files/23/Program%20Tanta%20ORL%202023.pdf#page=23"
+        ],
+        "note": "228.5 mg suspension listed; exact 25 pack and image not confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3209,
@@ -2456,8 +2485,19 @@
       "name": "كليندام300 مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "doctormpharmacy.com"
-      ]
+        "doctormpharmacy.com",
+        "ajapharma.com",
+        "www.cphi-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://ajapharma.com/wp-content/uploads/2021/04/Klendam-Insert.pdf#page=2",
+          "https://www.cphi-online.com/46/resourcefile/09/71/92/AJA%20Company%20Profile%202024.pdf#page=35"
+        ],
+        "note": "AJA Klendam 300 mg 16 capsules, catalog tablets; Egyptian pack identity not established.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3229,
