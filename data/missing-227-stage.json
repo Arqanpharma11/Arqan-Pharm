@@ -464,8 +464,17 @@
       "status": "pending",
       "attemptedSources": [
         "www.rosheta.com",
-        "shop.ezorder.com.sa"
-      ]
+        "shop.ezorder.com.sa",
+        "pardi.co"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://pardi.co/product/كرتونه-بكر-7-9-40-متر-48/"
+        ],
+        "note": "40 m rolls exist, but width and brand unspecified in catalog.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 1119,
@@ -1750,8 +1759,19 @@
       "name": "سرنجات3 سم كبار اسبانى 300 سرنجه",
       "status": "pending",
       "attemptedSources": [
-        "dentaldoktor.com"
-      ]
+        "dentaldoktor.com",
+        "www.ultrateb.com",
+        "www.sallypharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.ultrateb.com/products/syringe-3cm-sas-8e90",
+          "https://www.sallypharmacies.com/ar/syringe-for-adult-3-cm"
+        ],
+        "note": "3 ml 300 units found, Spanish origin not established.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2336,
@@ -1889,8 +1909,19 @@
       "name": "سيرليفت3 100 شريط لاغى",
       "status": "pending",
       "attemptedSources": [
-        "dkud4u09qff41.cloudfront.net"
-      ]
+        "dkud4u09qff41.cloudfront.net",
+        "mahmagha.github.io",
+        "taypharmacies.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://mahmagha.github.io/eda-viewer/medicines/serlift-11370.html",
+          "https://taypharmacies.com/product/1360468/serlift-100mg-30-tab"
+        ],
+        "note": "100 mg 10 and 30 tablet listings; catalog shorthand and discontinued variant not resolved.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2506,
@@ -1960,8 +1991,19 @@
       "name": "سيفالوترايجنكس200 مل بديل زيسروسين",
       "status": "pending",
       "attemptedSources": [
-        "www.thebloompharma.com"
-      ]
+        "www.thebloompharma.com",
+        "mahmagha.github.io",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://mahmagha.github.io/eda-viewer/medicines/cefalotrigenex-3717.html",
+          "https://pharonline.com/dawa/cefalotrigenex-6449"
+        ],
+        "note": "200 mg 8 film-coated tablets, catalog says 200 ml; identity not approved.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2582,
