@@ -1941,7 +1941,19 @@
       "id": 2521,
       "name": "سيزارلس500مج كبسول",
       "status": "pending",
-      "attemptedSources": []
+      "attemptedSources": [
+        "www.rosheta.com",
+        "altibbi.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.rosheta.com/ar/8469/سييزورليسس",
+          "https://altibbi.com/الادوية/سيزرلس"
+        ],
+        "note": "Seizurless 500 mg 30 tablets; catalog says capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2533,
@@ -1992,16 +2004,34 @@
       "status": "pending",
       "attemptedSources": [
         "doctormpharmacy.com",
-        "pharmazone.com"
-      ]
+        "pharmazone.com",
+        "www.bwell-pharm.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://www.bwell-pharm.com/api/brochures/teflypro-drops#page=2"
+        ],
+        "note": "Manufacturer brochure confirms Teflypro oral drops 30 ml; exact pack photo not visually verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2681,
       "name": "طفليبرو10اكياس",
       "status": "pending",
       "attemptedSources": [
-        "www.shoppingnature.com"
-      ]
+        "www.shoppingnature.com",
+        "seif-online.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://seif-online.com/en/topro-10-sachets"
+        ],
+        "note": "Search returned Topro 10 sachets, not confirmed Teflypro; do not assign.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2682,
@@ -2016,8 +2046,19 @@
       "name": "فاركوتيليام اقراص",
       "status": "pending",
       "attemptedSources": [
-        "dkud4u09qff41.cloudfront.net"
-      ]
+        "dkud4u09qff41.cloudfront.net",
+        "tdawi.com",
+        "pharonline.com"
+      ],
+      "latestEvidence": {
+        "date": "2026-12-22",
+        "sources": [
+          "https://tdawi.com/ar_eg/farcotilium-10-mg-24-capsules",
+          "https://pharonline.com/dawa/farcotilium-10562"
+        ],
+        "note": "Farcotilium 10 mg 24 soft capsules; catalog says tablets.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 2745,
