@@ -48319,6 +48319,22 @@
       "sha256": "813c202fa2b3fcc4385f10d54ecc9a7b97e59ccf4aed196bfe7127a085775bfa",
       "matchReason": "catalog_name_and_pack_details_checked_against_retailer_listing_and_image_ocr"
     },
+    "230493": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/230493.webp",
+      "source": "cdn-v2.makane.com",
+      "sourcePage": "https://helen-cosmetics.com/products/كريم-دكتور-ميلاكسين-تي-إكس-50-غرام-dr-melaxin-tx-cream-50-g-34790918",
+      "originalImageUrl": "https://cdn-v2.makane.com/20220823-store-8r1j/products/34790918/Unnamed-Product-rand-2871-2671-64291001.jpg",
+      "catalogName": "ماكسين كريم س ج",
+      "englishName": "",
+      "title": "ماكسين كريم س ج",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "multi_source_2",
+      "sha256": "67f763ed4ccf6d37884435689ce8e1bce99695c1dfd1035d35c3441a97b4fc34",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "230494": {
       "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/230494.webp",
       "source": "eldawaelmasry.com",
