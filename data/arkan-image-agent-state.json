@@ -1,5 +1,5 @@
 {
-  "cursor": 543,
+  "cursor": 573,
   "searchCursor": 0,
   "checks": {
     "28": {
@@ -3540,62 +3540,62 @@
     "2948": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.110Z"
+      "checkedAt": "2026-12-24T22:13:32.851Z"
     },
     "2949": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.154Z"
+      "checkedAt": "2026-12-24T22:13:33.089Z"
     },
     "2950": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.206Z"
+      "checkedAt": "2026-12-24T22:13:33.434Z"
     },
     "2956": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.265Z"
+      "checkedAt": "2026-12-24T22:13:33.633Z"
     },
     "2963": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.314Z"
+      "checkedAt": "2026-12-24T22:13:33.897Z"
     },
     "2968": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.361Z"
+      "checkedAt": "2026-12-24T22:13:34.040Z"
     },
     "2971": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.417Z"
+      "checkedAt": "2026-12-24T22:13:34.274Z"
     },
     "2974": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.458Z"
+      "checkedAt": "2026-12-24T22:13:34.515Z"
     },
     "2977": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.523Z"
+      "checkedAt": "2026-12-24T22:13:34.725Z"
     },
     "2982": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.577Z"
+      "checkedAt": "2026-12-24T22:13:34.999Z"
     },
     "2984": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.619Z"
+      "checkedAt": "2026-12-24T22:13:35.255Z"
     },
     "2986": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.653Z"
+      "checkedAt": "2026-12-24T22:13:35.503Z"
     },
     "2991": {
       "failures": 0,
@@ -3605,92 +3605,92 @@
     "2993": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.698Z"
+      "checkedAt": "2026-12-24T22:13:35.827Z"
     },
     "2994": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.774Z"
+      "checkedAt": "2026-12-24T22:13:35.941Z"
     },
     "2995": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.827Z"
+      "checkedAt": "2026-12-24T22:13:36.180Z"
     },
     "3002": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:43.991Z"
+      "checkedAt": "2026-12-24T22:13:36.260Z"
     },
     "3008": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T17:47:44.044Z"
+      "checkedAt": "2026-12-24T22:13:36.454Z"
     },
     "3034": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T18:32:57.341Z"
+      "checkedAt": "2026-12-24T22:13:36.726Z"
     },
     "3035": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T18:32:57.397Z"
+      "checkedAt": "2026-12-24T22:13:36.743Z"
     },
     "3037": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T18:32:57.837Z"
+      "checkedAt": "2026-12-24T22:13:36.974Z"
     },
     "3049": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T18:32:57.905Z"
+      "checkedAt": "2026-12-24T22:13:37.270Z"
     },
     "3050": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T18:32:57.927Z"
+      "checkedAt": "2026-12-24T22:13:37.491Z"
     },
     "3051": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:23.516Z"
+      "checkedAt": "2026-12-24T22:13:37.721Z"
     },
     "3052": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:23.796Z"
+      "checkedAt": "2026-12-24T22:13:37.970Z"
     },
     "3053": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:24.041Z"
+      "checkedAt": "2026-12-24T22:13:38.230Z"
     },
     "3055": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:24.076Z"
+      "checkedAt": "2026-12-24T22:13:38.467Z"
     },
     "3060": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:24.302Z"
+      "checkedAt": "2026-12-24T22:13:38.722Z"
     },
     "3061": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:24.490Z"
+      "checkedAt": "2026-12-24T22:13:39.069Z"
     },
     "3062": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:24.520Z"
+      "checkedAt": "2026-12-24T22:13:39.307Z"
     },
     "3073": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-18T22:24:24.553Z"
+      "checkedAt": "2026-12-24T22:13:39.665Z"
     },
     "3074": {
       "failures": 0,
@@ -9063,11 +9063,11 @@
       "hits": 0
     },
     "4087": {
-      "at": "2026-12-18T00:47:35.217Z",
+      "at": "2026-12-24T22:13:54.453Z",
       "hits": 0
     },
     "4118": {
-      "at": "2026-12-18T00:47:36.581Z",
+      "at": "2026-12-24T22:13:56.114Z",
       "hits": 0
     },
     "4119": {
@@ -9075,39 +9075,39 @@
       "hits": 0
     },
     "4121": {
-      "at": "2026-12-18T00:47:38.010Z",
+      "at": "2026-12-24T22:13:57.626Z",
       "hits": 0
     },
     "4148": {
-      "at": "2026-12-18T00:47:39.318Z",
+      "at": "2026-12-24T22:13:58.950Z",
       "hits": 0
     },
     "4153": {
-      "at": "2026-12-18T00:47:40.691Z",
+      "at": "2026-12-24T22:14:00.462Z",
       "hits": 0
     },
     "4157": {
-      "at": "2026-12-18T00:47:42.055Z",
+      "at": "2026-12-24T22:14:01.916Z",
       "hits": 0
     },
     "4158": {
-      "at": "2026-12-18T01:44:51.554Z",
+      "at": "2026-12-24T22:14:03.277Z",
       "hits": 0
     },
     "4161": {
-      "at": "2026-12-18T01:44:53.375Z",
+      "at": "2026-12-24T22:14:04.644Z",
       "hits": 0
     },
     "4162": {
-      "at": "2026-12-18T01:44:55.433Z",
+      "at": "2026-12-24T22:14:06.114Z",
       "hits": 0
     },
     "4164": {
-      "at": "2026-12-18T01:44:57.184Z",
+      "at": "2026-12-24T22:14:07.634Z",
       "hits": 0
     },
     "4165": {
-      "at": "2026-12-18T01:44:58.613Z",
+      "at": "2026-12-24T22:14:08.957Z",
       "hits": 0
     },
     "4166": {
@@ -9115,19 +9115,19 @@
       "hits": 0
     },
     "4167": {
-      "at": "2026-12-18T01:45:00.139Z",
+      "at": "2026-12-24T22:14:10.447Z",
       "hits": 0
     },
     "4170": {
-      "at": "2026-12-18T01:45:01.645Z",
+      "at": "2026-12-24T22:14:11.818Z",
       "hits": 0
     },
     "4174": {
-      "at": "2026-12-18T01:45:03.200Z",
+      "at": "2026-12-24T22:14:13.273Z",
       "hits": 0
     },
     "4176": {
-      "at": "2026-12-18T01:45:04.577Z",
+      "at": "2026-12-24T22:14:14.623Z",
       "hits": 0
     },
     "4178": {
@@ -9503,30 +9503,30 @@
       "hits": 0
     }
   },
-  "lastRun": "2026-12-24T17:40:57.028Z",
+  "lastRun": "2026-12-24T22:14:15.790Z",
   "lastCatalogSize": 4489,
   "searchPipeline": {
-    "remainingMissing": 569,
+    "remainingMissing": 559,
     "remainingSuspect": 31,
-    "eligibleThisRun": 600
+    "eligibleThisRun": 590
   },
   "providerHealth": {
     "commons.wikimedia.org": {
       "failures": 1,
-      "retryAt": "2026-12-24T18:00:56.627Z",
-      "lastSuccess": "2026-12-24T17:40:55.506Z",
+      "retryAt": "2026-12-24T22:34:15.389Z",
+      "lastSuccess": "2026-12-24T22:14:14.223Z",
       "lastError": "429"
     },
     "world.openfoodfacts.org": {
-      "failures": 1,
-      "retryAt": "2026-12-24T18:00:44.900Z",
+      "failures": 2,
+      "retryAt": "2026-12-24T22:33:54.453Z",
       "lastSuccess": "2026-12-24T17:40:43.202Z",
       "lastError": "503"
     },
     "eg-drugs-api.mahmoudfalous.workers.dev": {
       "failures": 0,
       "retryAt": null,
-      "lastSuccess": "2026-12-24T17:40:55.193Z"
+      "lastSuccess": "2026-12-24T22:14:12.537Z"
     },
     "world.openbeautyfacts.org": {
       "failures": 0,
@@ -26098,142 +26098,142 @@
     "230444": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:11:46.084Z"
+      "checkedAt": "2026-12-24T22:13:40.427Z"
     },
     "230445": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:11:46.084Z"
+      "checkedAt": "2026-12-24T22:13:40.427Z"
     },
     "230446": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:11:46.258Z"
+      "checkedAt": "2026-12-24T22:13:40.427Z"
     },
     "230447": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:11:46.258Z"
+      "checkedAt": "2026-12-24T22:13:40.427Z"
     },
     "230448": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:11:46.258Z"
+      "checkedAt": "2026-12-24T22:13:40.427Z"
     },
     "230449": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:11:46.258Z"
+      "checkedAt": "2026-12-24T22:13:40.472Z"
     },
     "230450": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:11:46.258Z"
+      "checkedAt": "2026-12-24T22:13:40.472Z"
     },
     "230451": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.256Z"
+      "checkedAt": "2026-12-24T22:13:40.472Z"
     },
     "230452": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.256Z"
+      "checkedAt": "2026-12-24T22:13:40.472Z"
     },
     "230453": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.256Z"
+      "checkedAt": "2026-12-24T22:13:40.472Z"
     },
     "230454": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.256Z"
+      "checkedAt": "2026-12-24T22:13:41.014Z"
     },
     "230455": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.256Z"
+      "checkedAt": "2026-12-24T22:13:41.014Z"
     },
     "230456": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.873Z"
+      "checkedAt": "2026-12-24T22:13:41.014Z"
     },
     "230457": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.873Z"
+      "checkedAt": "2026-12-24T22:13:41.014Z"
     },
     "230458": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.873Z"
+      "checkedAt": "2026-12-24T22:13:41.014Z"
     },
     "230459": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:53.873Z"
+      "checkedAt": "2026-12-24T22:13:41.084Z"
     },
     "230461": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:54:53.873Z"
+      "checkedAt": "2026-12-24T22:13:41.084Z"
     },
     "230462": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:54:54.081Z"
+      "checkedAt": "2026-12-24T22:13:41.084Z"
     },
     "230463": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.081Z"
+      "checkedAt": "2026-12-24T22:13:41.084Z"
     },
     "230464": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.081Z"
+      "checkedAt": "2026-12-24T22:13:41.084Z"
     },
     "230466": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.081Z"
+      "checkedAt": "2026-12-24T22:13:41.657Z"
     },
     "230467": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.081Z"
+      "checkedAt": "2026-12-24T22:13:41.657Z"
     },
     "230469": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.666Z"
+      "checkedAt": "2026-12-24T22:13:41.657Z"
     },
     "230470": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.666Z"
+      "checkedAt": "2026-12-24T22:13:41.657Z"
     },
     "230471": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.666Z"
+      "checkedAt": "2026-12-24T22:13:41.657Z"
     },
     "230473": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.666Z"
+      "checkedAt": "2026-12-24T22:13:41.983Z"
     },
     "230474": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.666Z"
+      "checkedAt": "2026-12-24T22:13:41.983Z"
     },
     "230475": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:54:54.869Z"
+      "checkedAt": "2026-12-24T22:13:41.983Z"
     },
     "230476": {
       "failures": 3,
@@ -26243,157 +26243,162 @@
     "230477": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.869Z"
+      "checkedAt": "2026-12-24T22:13:41.983Z"
     },
     "230479": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.869Z"
+      "checkedAt": "2026-12-24T22:13:41.983Z"
     },
     "230480": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.869Z"
+      "checkedAt": "2026-12-24T22:13:42.223Z"
     },
     "230482": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:54.869Z"
+      "checkedAt": "2026-12-24T22:13:42.223Z"
     },
     "230483": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:54:55.064Z"
+      "checkedAt": "2026-12-24T22:13:42.223Z"
     },
     "230484": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:55.064Z"
+      "checkedAt": "2026-12-24T22:13:42.223Z"
     },
     "230485": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:55.064Z"
+      "checkedAt": "2026-12-24T22:13:42.223Z"
     },
     "230486": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:54:55.064Z"
+      "checkedAt": "2026-12-24T22:13:51.223Z"
     },
     "230487": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:54:55.064Z"
+      "checkedAt": "2026-12-24T22:13:51.223Z"
     },
     "230489": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:55:04.064Z"
+      "checkedAt": "2026-12-24T22:13:51.223Z"
     },
     "230490": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.064Z"
+      "checkedAt": "2026-12-24T22:13:51.223Z"
+    },
+    "230493": {
+      "failures": 0,
+      "lastStatus": "ok",
+      "checkedAt": "2026-12-24T22:13:51.223Z"
     },
     "230494": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.064Z"
+      "checkedAt": "2026-12-24T22:13:51.546Z"
     },
     "230495": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.064Z"
+      "checkedAt": "2026-12-24T22:13:51.546Z"
     },
     "230496": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.064Z"
+      "checkedAt": "2026-12-24T22:13:51.546Z"
     },
     "230497": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.669Z"
+      "checkedAt": "2026-12-24T22:13:51.546Z"
     },
     "230498": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.670Z"
+      "checkedAt": "2026-12-24T22:13:51.546Z"
     },
     "230499": {
       "failures": 0,
       "lastStatus": "unknown",
-      "checkedAt": "2026-12-17T20:55:04.670Z"
+      "checkedAt": "2026-12-24T22:13:52.143Z"
     },
     "230500": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.670Z"
+      "checkedAt": "2026-12-24T22:13:52.143Z"
     },
     "230501": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.670Z"
+      "checkedAt": "2026-12-24T22:13:52.143Z"
     },
     "230502": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.892Z"
+      "checkedAt": "2026-12-24T22:13:52.143Z"
     },
     "230503": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.892Z"
+      "checkedAt": "2026-12-24T22:13:52.143Z"
     },
     "230504": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.892Z"
+      "checkedAt": "2026-12-24T22:13:52.377Z"
     },
     "230505": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.892Z"
+      "checkedAt": "2026-12-24T22:13:52.377Z"
     },
     "230506": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:04.892Z"
+      "checkedAt": "2026-12-24T22:13:52.377Z"
     },
     "230507": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:05.116Z"
+      "checkedAt": "2026-12-24T22:13:52.377Z"
     },
     "230508": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:05.116Z"
+      "checkedAt": "2026-12-24T22:13:52.377Z"
     },
     "230509": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:05.116Z"
+      "checkedAt": "2026-12-24T22:13:52.622Z"
     },
     "230510": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:05.116Z"
+      "checkedAt": "2026-12-24T22:13:52.622Z"
     },
     "230511": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:05.116Z"
+      "checkedAt": "2026-12-24T22:13:52.622Z"
     },
     "230512": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:14.117Z"
+      "checkedAt": "2026-12-24T22:13:52.622Z"
     },
     "230515": {
       "failures": 0,
       "lastStatus": "ok",
-      "checkedAt": "2026-12-17T20:55:14.117Z"
+      "checkedAt": "2026-12-24T22:13:52.622Z"
     },
     "230516": {
       "failures": 0,
@@ -26591,5 +26596,5 @@
       "checkedAt": "2026-12-17T21:31:11.699Z"
     }
   },
-  "publishedCursor": 3269
+  "publishedCursor": 3329
 }
