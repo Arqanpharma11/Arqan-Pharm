@@ -139,12 +139,19 @@
       "name": "الفيونيل اقراص",
       "status": "pending",
       "attemptedSources": [
-        "www.mouradpharmacy.com"
+        "www.mouradpharmacy.com",
+        "falcongroup.life",
+        "www.sallypharmacies.com",
+        "drugs.doseshq.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
-        "sources": [],
-        "note": "Arabic and Alveonil search yielded no exact confirmed pack.",
+        "date": "2026-12-24",
+        "sources": [
+          "https://falcongroup.life/products/alphinwell/",
+          "https://www.sallypharmacies.com/ar/الفينويل-30-قرص",
+          "https://drugs.doseshq.com/ar/drugs/649d3269-7fef-4821-9465-d4db7c7eab54/الفينويل-30-قرص"
+        ],
+        "note": "Manufacturer confirms Alphinwell 30 tablets, NFSA 11519/2025; pharmacy and Dose corroborate. Catalog spelling differs slightly and pack count absent; visual image bytes and canonical identity still need verification.",
         "decision": "held; no image stored"
       }
     },
