@@ -278,15 +278,21 @@
       "attemptedSources": [
         "alainpharmacy-ae.gumlet.io",
         "glow-pharmaceutical.com",
-        "www.altkia.com"
+        "www.altkia.com",
+        "feelbe.net",
+        "taypharmacies.com",
+        "azpharma.ma",
+        "vezeeta.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-25",
         "sources": [
-          "https://glow-pharmaceutical.com/ar/product/valve-index-knuckles/",
-          "https://www.altkia.com/ez-care/"
+          "https://feelbe.net/ar/azo-care-facial-cream.html",
+          "https://taypharmacies.com/product/1288499/azeclear-cream-30-gm",
+          "https://azpharma.ma/wp-content/uploads/2025/03/AZ-CATALOGUE-235-.pdf#page=18",
+          "https://www.vezeeta.com/en-eg/pharmacy/azeclear-20-cream-30-gm"
         ],
-        "note": "Search returned AZEclear cream and EZ Care oral gel, neither establishes AZ Care cream identity.",
+        "note": "Azo Care, AZEclear and Moroccan +CARE are distinct names; no exact AZ Care cream identity or pack confirmed.",
         "decision": "held; no image stored"
       }
     },
