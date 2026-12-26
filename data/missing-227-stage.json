@@ -50,16 +50,20 @@
         "www.lotusonline.com",
         "agpharmacies.com",
         "biomed-egy.net",
-        "pharonline.com"
+        "pharonline.com",
+        "nourpharmacies.com",
+        "adweya.net",
+        "doctormpharmacy.com",
+        "mahmagha.github.io"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-26",
         "sources": [
-          "https://agpharmacies.com/product/azgoflox-400-mg-10-f-c-tabs--1591",
-          "https://biomed-egy.net/wp-content/uploads/2024/10/Company-Profile-Edit-Small.pdf#page=33",
-          "https://pharonline.com/dawa/azgoflox-7031"
+          "https://nourpharmacies.com/products/azgoflox-400mg-10tab",
+          "https://adweya.net/drug/azgoflox-400mg-5-fc-tabs-14804",
+          "https://mahmagha.github.io/eda-viewer/medicines/azgoflox-7920.html"
         ],
-        "note": "Manufacturer shows 400 mg 10 tablets; 5 and 10 tablet variants exist; catalog says 400 ml and discontinued, exact pack unclear.",
+        "note": "New sources corroborate distinct 5 and 10 tablet packs at 400 mg; catalog says 400 ml and discontinued, no pack count. Exact SKU unresolved.",
         "decision": "held; no image stored"
       }
     },
