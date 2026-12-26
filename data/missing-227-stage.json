@@ -113,15 +113,20 @@
       "attemptedSources": [
         "taypharmacies.com",
         "www.dawaagate.com",
-        "www.lotusonline.com"
+        "www.lotusonline.com",
+        "tdawi.com",
+        "pharonline.com",
+        "agpharmacies.com",
+        "www.mouradpharmacy.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-26",
         "sources": [
-          "https://www.dawaagate.com/medicine/ulcezole-30mg-20-del-rel-capsules",
-          "https://www.lotusonline.com/products/ulcezole-30mg-20-capsule"
+          "https://tdawi.com/ar_eg/ulcezole-30-mg-20-capsules",
+          "https://pharonline.com/dawa/ulcezole-30-mg-5129",
+          "https://agpharmacies.com/product/ulcezole-30mg-20-del-rel-capsules--4a576c61-f27a-43fa-aef0-aab6e292064d"
         ],
-        "note": "30 mg 20 delayed-release capsules; catalog says tablets.",
+        "note": "Marcyrl 30 mg delayed-release hard gelatin capsules; 20 capsule listing barcode 6223003571450; registration lists 1–3 strips of 10. Catalog says tablet and no pack count. Exact SKU unresolved.",
         "decision": "held; no image stored"
       }
     },
