@@ -84,15 +84,21 @@
       "attemptedSources": [
         "dkud4u09qff41.cloudfront.net",
         "misr-online.com",
-        "tdawi.com"
+        "tdawi.com",
+        "eldawaelmasry.com",
+        "vezeeta.com",
+        "app.pharmanto.com",
+        "chefaa.com",
+        "www.dawaagate.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-26",
         "sources": [
-          "https://misr-online.com/ar/ultrasolv-10-tablets.html",
-          "https://tdawi.com/ar_eg/ultrasolv-10-tablets"
+          "https://www.dawaagate.com/medicine/ultrasolv-10-fc-tab",
+          "https://chefaa.com/blog/التراسولف-ultrasolv/",
+          "https://app.pharmanto.com/shop/p/التراسولف-كبسول-babecf87"
         ],
-        "note": "Sources identify 10 tablets, catalog says capsules; no exact pack verified.",
+        "note": "Dawaagate identifies Amoun 10 film-coated tablets barcode 6221025017604; Chefaa corroborates tablets and syrup. Pharmanto lists capsules but explicitly says image illustrative. Exact capsule pack not established.",
         "decision": "held; no image stored"
       }
     },
