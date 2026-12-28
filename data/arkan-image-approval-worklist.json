@@ -2,17 +2,17 @@
  "format": "arkan-image-approval-worklist",
  "version": 1,
  "totalCatalogItems": 4218,
- "candidateItemsReviewed": 1332,
- "metadataPassItemCount": 637,
+ "candidateItemsReviewed": 1356,
+ "metadataPassItemCount": 648,
  "status": "metadata_filtered_NOT_VISUALLY_APPROVED",
  "rejectionCounts": {
-  "metadata_pass_needs_visual_review": 637,
+  "metadata_pass_needs_visual_review": 648,
   "modified_release_not_confirmed": 1,
-  "strength_or_stage_not_present_in_catalog": 967,
+  "strength_or_stage_not_present_in_catalog": 1001,
   "strength_stage_or_pack_mismatch": 80,
   "previous_verified_listing_form_mismatch": 4,
-  "dosage_form_mismatch": 12,
-  "commercial_brand_mismatch": 118,
+  "dosage_form_mismatch": 17,
+  "commercial_brand_mismatch": 117,
   "english_trade_name_missing": 65,
   "unconfirmed_trade_variant": 31
  },
@@ -733,6 +733,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Avazir Eye Drops - 10 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Avazir  0.3%  Eye Drops  10 Ml",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -956,6 +961,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Ultracaine 5 % Gel - 30 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Ultracaine  5%  30 Gm  Gel",
      "source": "Azzam Pharmacy",
@@ -1923,17 +1933,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "OROVEX SMOKERS 250ML",
+     "title": "Orovex Delicate Mouth Wash - 250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "OROVEX MOUTH WASH ORANGE 250ML",
+     "title": "Orovex Strawberry Mouth Wash -  250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "OROVEX BANANA MOUTH WASH 250ML",
+     "title": "Orovex H Mouth Wash - 150 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -1948,17 +1958,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "OROVEX SMOKERS 250ML",
+     "title": "Orovex Delicate Mouth Wash - 250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "OROVEX MOUTH WASH ORANGE 250ML",
+     "title": "Orovex Strawberry Mouth Wash -  250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "OROVEX BANANA MOUTH WASH 250ML",
+     "title": "Orovex H Mouth Wash - 150 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -1973,17 +1983,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "OROVEX SMOKERS 250ML",
+     "title": "Orovex Delicate Mouth Wash - 250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "OROVEX MOUTH WASH ORANGE 250ML",
+     "title": "Orovex Strawberry Mouth Wash -  250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "OROVEX BANANA MOUTH WASH 250ML",
+     "title": "Orovex H Mouth Wash - 150 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -2189,6 +2199,11 @@
     {
      "title": "Omnevora 2 ml - 8 Ampoules",
      "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Omnevora 2 ml - 8 Ampoules",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -2528,6 +2543,24 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/610346.webp?v=1786648462",
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/isotretinoin-20-mg-30-cap-76996-27090",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
+   "id": 793,
+   "name": "ايزوجاست40مجم",
+   "englishName": "Ezogast",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Ezogast 40 mg - 14 Capsules",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/ezogast-40-mg-14-capsules-225296.jpg?v=1735267394",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/ezogast-40-mg-14-capsules",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -3173,6 +3206,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "AIG Esomeprazole 40 mg - 14 Capsules",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Aig Esomeprazole  40 Mg  21 Cap  (343628)",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -3465,17 +3503,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Panthenol 2 % Cream - 50 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Panthenol 2 % Cream - 15 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Panthenol  Spectra  30 Gm  Cream",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Panthenol  Plus  Novex  30 Gm  Cream",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Panthenol  Novex  30 Gm  Cream",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -3541,6 +3579,24 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/381789.webp?v=1786649948",
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/panthenol-novex-30-gm-cream-16182",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
+   "id": 938,
+   "name": "بانثينول كريم النيل15جم",
+   "englishName": "Panthenol",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Panthenol 2 % Cream - 15 gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/panthenol-2-cream-15-gm-590700.jpg?v=1735267671",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/panthenol-2-cream-15-gm",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -3726,6 +3782,21 @@
    ]
   },
   {
+   "id": 965,
+   "name": "بران كبسول ميباكو",
+   "englishName": "Bran",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Bran 400 mg - 60 Capsules",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 975,
    "name": "بروبريك10مجم اقراص",
    "englishName": "Probric",
@@ -3851,17 +3922,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Brufen Cold - 20 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Brufen Flu Suspension - 60 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Brufen 600 mg - 30 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Brufen 400 mg - 30 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Brufen Syrup - 150 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -4550,6 +4621,11 @@
      "title": "Potassium M Syrup - 120ml",
      "source": "Bloom Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Potassium M Syrup - 120 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
   },
@@ -4785,6 +4861,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Bebelac 1 Baby Milk Formula - 400 gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/bebelac-1-baby-milk-formula-400-gm-238792.jpg?v=1735267732",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/bebelac-1-baby-milk-formula-400-gm",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Bebelac  - 3 - (Bebejunior  1+)  400 G Milk",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/106653.webp?v=1786657613",
      "sourceName": "Azzam Pharmacy",
@@ -4810,6 +4894,14 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
+    {
+     "title": "Bebelac 2 Baby Milk Formula - 400 gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/bebelac-2-baby-milk-formula-400-gm-601833.jpg?v=1735267363",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/bebelac-2-baby-milk-formula-400-gm",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
     {
      "title": "Bebelac  - 2 -  400 G  Milk",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/3779.webp?v=1786653335",
@@ -5210,6 +5302,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Pystinon 60 mg - 20 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Pystinon  60 Mg  20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -5225,17 +5322,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Pectol Eucalyptus Vtamin C - 8 Lozenges",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Pectol Fresh (Eucalyptus +Vit.c) 8 Tab  نعناع",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Pectol Fresh (Orange + Vit.c) 8 Tab",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Pectol Fresh (Cherry) 8 Tab  كريز",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -5250,17 +5347,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Pectol Eucalyptus Vtamin C - 8 Lozenges",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Pectol Fresh (Eucalyptus +Vit.c) 8 Tab  نعناع",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Pectol Fresh (Orange + Vit.c) 8 Tab",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Pectol Fresh (Cherry) 8 Tab  كريز",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -5348,6 +5445,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Benox 0.4% Eye Drops - 10 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Benox  0.4%  Eye Drops  10 Ml",
      "source": "Azzam Pharmacy",
@@ -5947,11 +6049,6 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "TRI TECT BABY SOAP 100 GM",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Tri Tect 100Gm Baby Soap أطفال",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -5968,11 +6065,6 @@
    "excluded": [
     {
      "title": "TRI TECT Cleansing soap with antiseptic 100gm",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "TRI TECT BABY SOAP 100 GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -6456,6 +6548,21 @@
    "excluded": []
   },
   {
+   "id": 1407,
+   "name": "تمبورال شراب",
+   "englishName": "Temporal",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Temporal Suspension - 60 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 1409,
    "name": "تنسوبليرون50مجم",
    "englishName": "Tensopleron",
@@ -6763,6 +6870,14 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0774/7151/4932/products/tebofortin-80-mg-30-tablets-530726.jpg?v=1707403032",
      "sourceName": "Bloom Pharmacy",
      "productPage": "https://www.bloompharmacy.com/products/tebofortin-80-mg-30-tablets-2",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Tebofortin 80 mg - 30 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/tebofortin-80-mg-30-tablets-530726.jpg?v=1735267515",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/tebofortin-80-mg-30-tablets-2",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     },
@@ -7806,17 +7921,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "جهاز قياس نسبة الأكسجين في الدم (بالمؤشر) من جرانيزا - GRANZIA OXYMETER",
-     "source": "Re3aya Pharmacy",
-     "reason": "english_trade_name_missing"
-    },
-    {
      "title": "جهاز بيورير BM 40 لقياس ضغط الدم للذراع + أدابتور | للاستخدام المنزلي",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     },
     {
      "title": "جهاز قياس ضغط الدم الرقمي بيورير BM 51",
+     "source": "AlFouad Pharmacies",
+     "reason": "english_trade_name_missing"
+    },
+    {
+     "title": "جهاز قياس ضغط الدم ساند كير في البيت",
      "source": "AlFouad Pharmacies",
      "reason": "english_trade_name_missing"
     }
@@ -8239,8 +8354,8 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Folic Acid  5 Mg  20 Tab (Memphis) (431628)",
-     "source": "Azzam Pharmacy",
+     "title": "Folic Acid 5 mg - 20 Tablets",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -9054,6 +9169,21 @@
    ]
   },
   {
+   "id": 1804,
+   "name": "دوفالاك شراب",
+   "englishName": "Duphalac",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Duphalac Syrup - 200 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 1807,
    "name": "دوكسيرازول30مجم",
    "englishName": "Doxirazol",
@@ -9151,10 +9281,36 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Dolcyl 6 mg - 30 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dolcyl-6-mg-30-tablets-189165.jpg?v=1735267507",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/dolcyl-6-mg-30-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Dolcyl  6 Mg  30 Tab  (156837)",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/307505.webp?v=1786654266",
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/dolcyl-6-mg-30-tab-156837-10922",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
+   "id": 1817,
+   "name": "دولفين25 مجم لبوس",
+   "englishName": "Dolphin",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Dolphin Infantile 25 mg - 10 Suppositories",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dolphin-infantile-25-mg-10-suppositories-893943.jpg?v=1735267354",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/dolphin-infantile-25-mg-10-suppositories",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -9173,6 +9329,24 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/70992.webp?v=1786652675",
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/dolphin-k-75-mg-5-supp-4086",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
+   "id": 1819,
+   "name": "دولفين12.5 مجم لبوس",
+   "englishName": "Dolphin",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Dolphin Infantile 12.5 mg - 10 Suppositories",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dolphin-infantile-125-mg-10-suppositories-753560.jpg?v=1735267336",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/dolphin-infantile-12-5-mg-10-suppositories",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -9201,9 +9375,18 @@
    "id": 1822,
    "name": "دولفين50 مجم لبوس",
    "englishName": "Dolphin",
-   "status": "needs_corrected_candidate",
+   "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
-   "reviewCandidates": [],
+   "reviewCandidates": [
+    {
+     "title": "Dolphin 50 mg - 10 Suppositories",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dolphin-50-mg-10-suppositories-908320.jpg?v=1735267335",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/dolphin-50-mg-10-suppositories",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
    "excluded": [
     {
      "title": "Dolphin - K  50 Mg  20 Tab",
@@ -9423,17 +9606,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "DG Wash Fluoride Mouth Wash - 125 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "commercial_brand_mismatch"
+    },
+    {
      "title": "DG Wash Mouth Wash-CLOVE 125 mL",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     },
     {
      "title": "DG Wash Wash fluoride 125ml",
-     "source": "Re3aya Pharmacy",
-     "reason": "commercial_brand_mismatch"
-    },
-    {
-     "title": "DG Wash Fresh Clove Toothpaste 75 g",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -9448,17 +9631,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "DG Wash Fluoride Mouth Wash - 125 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "commercial_brand_mismatch"
+    },
+    {
      "title": "DG Wash Mouth Wash-CLOVE 125 mL",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     },
     {
      "title": "DG Wash Wash fluoride 125ml",
-     "source": "Re3aya Pharmacy",
-     "reason": "commercial_brand_mismatch"
-    },
-    {
-     "title": "DG Wash Fresh Clove Toothpaste 75 g",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -9473,17 +9656,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "DG Wash Fluoride Mouth Wash - 125 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "commercial_brand_mismatch"
+    },
+    {
      "title": "DG Wash Mouth Wash-CLOVE 125 mL",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     },
     {
      "title": "DG Wash Wash fluoride 125ml",
-     "source": "Re3aya Pharmacy",
-     "reason": "commercial_brand_mismatch"
-    },
-    {
-     "title": "DG Wash Fresh Clove Toothpaste 75 g",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -9760,6 +9943,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Dermatin 1% Cream - 14 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Dermatin  1%  14 Gm  Cream",
      "source": "Azzam Pharmacy",
@@ -10417,6 +10605,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Randil 20 mg - 30 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/randil-20-mg-30-tablets-104268.jpg?v=1735267216",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/randil-20-mg-30-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Randil  20 Mg  30 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/181401.webp?v=1786647671",
      "sourceName": "Azzam Pharmacy",
@@ -10557,6 +10753,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Rotahelex - 30 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Rotahelex  25 Mg  30 Tab",
      "source": "Azzam Pharmacy",
@@ -10732,6 +10933,24 @@
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/rheuxicam-8-mg-20-tab-7768",
      "score": 0.86,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
+   "id": 2036,
+   "name": "روماكسيماب90 مجم",
+   "englishName": "Rumaximap",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Rumaximap 90 mg - 30 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/rumaximap-90-mg-30-tablets-351948.jpg?v=1735267520",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/rumaximap-90-mg-30-tablets",
+     "score": 0.76,
      "status": "needs_visual_pack_review"
     }
    ],
@@ -11005,6 +11224,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Rivo Micro 320 mg - 200 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Rivo  75 Mg  Chew  30 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -11063,6 +11287,21 @@
     {
      "title": "Relax  50 Gm  Massage Gel",
      "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
+   "id": 2093,
+   "name": "ريموواكس نقط",
+   "englishName": "Remowax",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Remowax Ear Drops - 15 ml",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -11829,14 +12068,14 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "SANSO C PLUS 900 MG ( VIT. A 450 MCG + VIT. C 900 MG + VIT. D3 1000 IU + VIT. E 15 MG + ZINC  11 MG ) 28 TABLETS",
+     "title": "Sanso C Plus - 14 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Sanso - C  Plus  900 Mg  28 Tab  (393816)",
-     "source": "Azzam Pharmacy",
-     "reason": "commercial_brand_mismatch"
+     "title": "SANSO C PLUS 900 MG ( VIT. A 450 MCG + VIT. C 900 MG + VIT. D3 1000 IU + VIT. E 15 MG + ZINC  11 MG ) 28 TABLETS",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
   },
@@ -11854,12 +12093,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Sanso Zinc 25 mg 30-Tablets",
+     "title": "Sanso C Plus - 14 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Sanso D3 Plus 28-Tablets",
+     "title": "Sanso Zinc 25 mg 30-Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -11981,6 +12220,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Spasmofree 10 mg Syrup - 120 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Spasmofree  10 Mg / 5 Ml Syrup 120 Ml",
      "source": "Azzam Pharmacy",
@@ -12391,6 +12635,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Starkoprex 5 mg - 30 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/starkoprex-5-mg-30-tablets-764955.jpg?v=1735267454",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/starkoprex-5-mg-30-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "STARKOPREX 5 MG 30 TAB",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0935/9550/0847/files/STARKOPREX_1615.webp?v=1795606322",
      "sourceName": "AlFouad Pharmacies",
@@ -12624,17 +12876,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Stopadol 500 mg  - 24 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Stopadol  Joint Xr  650 Mg  30 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Stopadol  Migraine  30 Tab (615309)",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Stopadol  Extra  20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12649,17 +12901,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Stopadol 500 mg  - 24 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Stopadol  Joint Xr  650 Mg  30 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Stopadol  Migraine  30 Tab (615309)",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Stopadol  Extra  20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12674,17 +12926,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Stopadol 500 mg  - 24 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Stopadol  Joint Xr  650 Mg  30 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Stopadol  Migraine  30 Tab (615309)",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Stopadol  Extra  20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12699,17 +12951,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Stopadol 500 mg  - 24 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Stopadol  Joint Xr  650 Mg  30 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Stopadol  Migraine  30 Tab (615309)",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Stopadol  Extra  20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -12739,17 +12991,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Stopadol 500 mg  - 24 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Stopadol  Joint Xr  650 Mg  30 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Stopadol  Migraine  30 Tab (615309)",
-     "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Stopadol  Extra  20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -13126,18 +13378,18 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Women 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum_women.webp?v=1779488589",
+     "title": "Centrum 50+ Silver - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-50-silver-100-tablets-874981.jpg?v=1735267712",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-women-100tab",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-50-silver-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Multivitamins A to Zinc With Lutein 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Centrum-Multivitamins-A-to-Zinc-With-Lutein-100-Tablets-1.webp?v=1779488520",
+     "title": "Centrum - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-100-tablets-260664.jpg?v=1735267785",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-multivitamins-a-to-zinc-with-lutein-100-tablets",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -13210,18 +13462,18 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Women 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum_women.webp?v=1779488589",
+     "title": "Centrum 50+ Silver - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-50-silver-100-tablets-874981.jpg?v=1735267712",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-women-100tab",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-50-silver-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Multivitamins A to Zinc With Lutein 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Centrum-Multivitamins-A-to-Zinc-With-Lutein-100-Tablets-1.webp?v=1779488520",
+     "title": "Centrum - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-100-tablets-260664.jpg?v=1735267785",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-multivitamins-a-to-zinc-with-lutein-100-tablets",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -13278,18 +13530,18 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Women 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum_women.webp?v=1779488589",
+     "title": "Centrum 50+ Silver - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-50-silver-100-tablets-874981.jpg?v=1735267712",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-women-100tab",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-50-silver-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Multivitamins A to Zinc With Lutein 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Centrum-Multivitamins-A-to-Zinc-With-Lutein-100-Tablets-1.webp?v=1779488520",
+     "title": "Centrum - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-100-tablets-260664.jpg?v=1735267785",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-multivitamins-a-to-zinc-with-lutein-100-tablets",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -13346,18 +13598,18 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Women 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum_women.webp?v=1779488589",
+     "title": "Centrum 50+ Silver - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-50-silver-100-tablets-874981.jpg?v=1735267712",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-women-100tab",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-50-silver-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Centrum Multivitamins A to Zinc With Lutein 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Centrum-Multivitamins-A-to-Zinc-With-Lutein-100-Tablets-1.webp?v=1779488520",
+     "title": "Centrum - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/centrum-100-tablets-260664.jpg?v=1735267785",
      "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/centrum-multivitamins-a-to-zinc-with-lutein-100-tablets",
+     "productPage": "https://re3ayapharmacy.com/products/centrum-100-tablets",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -13614,6 +13866,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Solpadol 2.5 mg - 6 Dispersable Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/solpadol-25-mg-6-dispersable-tablets-931919.jpg?v=1735267453",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/solpadol-2-5-mg-6-dispersable-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Solpadol  2.5 Mg  6 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/304358.webp?v=1786652962",
      "sourceName": "Azzam Pharmacy",
@@ -13717,6 +13977,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Sweetal - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-100-tablets-231964.jpg?v=1735267292",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/sweetal-100-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Sweetal - 100 Sachets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-100-sachets-857646.jpg?v=1735257222",
      "sourceName": "Re3aya Pharmacy",
@@ -13731,14 +13999,6 @@
      "productPage": "https://azzampharmacy.com/products/sweetal-stevia-50-sachets-x-2-gm-100-gm-معلقتين-34338",
      "score": 0.76,
      "status": "needs_visual_pack_review"
-    },
-    {
-     "title": "Sweetal  100 Tab  8 Gm",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/235407.webp?v=1786650757",
-     "sourceName": "Azzam Pharmacy",
-     "productPage": "https://azzampharmacy.com/products/sweetal-100-tab-8-gm-8452",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
     }
    ],
    "excluded": []
@@ -13750,6 +14010,14 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
+    {
+     "title": "Sweetal - 100 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-100-tablets-231964.jpg?v=1735267292",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/sweetal-100-tablets",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
     {
      "title": "Sweetal  100 Tab  8 Gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/235407.webp?v=1786650757",
@@ -13768,6 +14036,14 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
+    {
+     "title": "Sweetal - 300 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-300-tablets-550300.jpg?v=1735267313",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/sweetal-300-tablets",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
     {
      "title": "Sweetal  300 Tab  24 Gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/324023.webp?v=1735268316",
@@ -13976,6 +14252,14 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
+    {
+     "title": "SEBACLAR HYDRA MOISTURIZING CREAM 50ML+STRALINE LIP BALM 1+1 OFF25",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/c77f49e6-71b9-409f-8761-b92dc2d2f088.jpg?v=1798449829",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/sebaclar-hydra-moisturizing-cream-50ml-straline-lip-balm-1-1-off25",
+     "score": 0.82,
+     "status": "needs_visual_pack_review"
+    },
     {
      "title": "Sebaclar Hydra Cr. 50Ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/356820.webp?v=1786660226",
@@ -14296,6 +14580,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Cetal 250 mg-5 ml Suspension - 60 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Cetal 100 mg-1 ml Oral Drops - 15 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -14304,9 +14593,19 @@
      "title": "Cetal 120 mg - 5 Suppositories",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
-    },
+    }
+   ]
+  },
+  {
+   "id": 2459,
+   "name": "سيتال شراب",
+   "englishName": "Cetal",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
     {
-     "title": "Cetal 500 mg - 20 Tablets",
+     "title": "Cetal 250 mg-5 ml Suspension - 60 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -14321,17 +14620,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Cetal 250 mg-5 ml Suspension - 60 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Cetal 100 mg-1 ml Oral Drops - 15 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Cetal 120 mg - 5 Suppositories",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Cetal 500 mg - 20 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -14697,6 +14996,21 @@
     }
    ],
    "excluded": []
+  },
+  {
+   "id": 2526,
+   "name": "سيستينول كبسول س ج",
+   "englishName": "Cystinol",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Cystinol 450 mg - 20 Capsules",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
   },
   {
    "id": 2527,
@@ -15107,6 +15421,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Selgon 20 mg - 20 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Selgon  20 Mg  20 Tab #",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -15476,6 +15795,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Sinupret - 50 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Sinupret Forte  50 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -15559,6 +15883,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Sinomarin Mini Natural Nasal Decongestant Spray - 30 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Sinomarin Children Natural Nasal Decongestant Spray - 100 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -15566,11 +15895,6 @@
     {
      "title": "Sinomarin Adult Natural Nasal Decongestant Spray - 125 ml",
      "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Sinomarin  E.n.t.  Nasal Spray  200 Ml",
-     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -15584,6 +15908,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Sinomarin Mini Natural Nasal Decongestant Spray - 30 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Sinomarin Children Natural Nasal Decongestant Spray - 100 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -15592,11 +15921,6 @@
      "title": "SINOMARIN® HYPERTONIC NOSE CARE BABIES 18 SINGLE USE VIAL×5 ML",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
-    },
-    {
-     "title": "Sinomarin Adult Natural Nasal Decongestant Spray - 125 ml",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
   },
@@ -15609,6 +15933,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Sinomarin Mini Natural Nasal Decongestant Spray - 30 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Sinomarin Children Natural Nasal Decongestant Spray - 100 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -15617,11 +15946,6 @@
      "title": "SINOMARIN® HYPERTONIC NOSE CARE BABIES 18 SINGLE USE VIAL×5 ML",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
-    },
-    {
-     "title": "Sinomarin Adult Natural Nasal Decongestant Spray - 125 ml",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
   },
@@ -15633,6 +15957,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Shatoo - 7 Tablets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Shatoo  Cr  50 / 200 Mg  7 Tab",
      "source": "Azzam Pharmacy",
@@ -16044,6 +16373,24 @@
    "excluded": []
   },
   {
+   "id": 2721,
+   "name": "فاستافﻼم50 مجم",
+   "englishName": "Vastaflam",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Vastaflam 50 mg - 20 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/vastaflam-50-mg-20-tablets-127546.jpg?v=1735267461",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/vastaflam-50-mg-20-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
    "id": 2723,
    "name": "فاستل120 مجم",
    "englishName": "Fastel",
@@ -16182,7 +16529,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Sunscreen Cream SPF50+ 60 ml | واقي شمس فاكيشن SPF50+ 60 مل",
+     "title": "VACATION WHITE NIGHT CREAM  60ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16257,7 +16604,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vacation Sunscreen Cream SPF50+ 60 ml | واقي شمس فاكيشن SPF50+ 60 مل",
+     "title": "VACATION WHITE NIGHT CREAM  60ML",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16485,6 +16832,21 @@
    ]
   },
   {
+   "id": 2763,
+   "name": "فاين ديرم كريم",
+   "englishName": "Fine Derm",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Fine Derm Cream - 30 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 2767,
    "name": "فبيوريك80 مجم",
    "englishName": "Feburic",
@@ -16529,6 +16891,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Frost Gel - 100 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Frost  100 Gm  Massage Gel",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -16544,18 +16911,18 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "FROST Macro Max Spray Cooling Spray 200 ml",
+     "title": "Frost Spray - 100 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Frost Act  45 Tab",
-     "source": "Azzam Pharmacy",
+     "title": "Frost Gel - 100 gm",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Frost  Roll On  60 Ml",
-     "source": "Azzam Pharmacy",
+     "title": "FROST Macro Max Spray Cooling Spray 200 ml",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -16571,6 +16938,21 @@
     {
      "title": "Flabu  40 Mg / Ml  Oral Drops  15 Ml",
      "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
+   "id": 2783,
+   "name": "فﻼتيديل اقراص",
+   "englishName": "Flatidyl",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Flatidyl - 30 Chewable Tablets",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -16850,6 +17232,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Flector Gel - 25 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Flector - Ep  1.3%  Tissugel  5 Patches",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -16959,10 +17346,24 @@
    "id": 2865,
    "name": "فولتارين لبوسس كبار100مل",
    "englishName": "Voltaren",
-   "status": "needs_corrected_candidate",
+   "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
-   "reviewCandidates": [],
+   "reviewCandidates": [
+    {
+     "title": "Voltaren 100 mg Adults - 5 Suppositories",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/voltaren-100-mg-adults-5-suppositories-989397.jpg?v=1735267561",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/voltaren-100-mg-adults-5-suppositories",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
    "excluded": [
+    {
+     "title": "Voltaren 1 % Emulgel - 100 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "dosage_form_mismatch"
+    },
     {
      "title": "Voltaren SR 100 mg - 20 Tablets",
      "source": "Re3aya Pharmacy",
@@ -16994,7 +17395,13 @@
      "status": "needs_visual_pack_review"
     }
    ],
-   "excluded": []
+   "excluded": [
+    {
+     "title": "Voltaren 1 % Emulgel - 25 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "dosage_form_mismatch"
+    }
+   ]
   },
   {
    "id": 2867,
@@ -17015,6 +17422,51 @@
    "excluded": []
   },
   {
+   "id": 2869,
+   "name": "فولتارين جل صغير25 جم",
+   "englishName": "Voltaren",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Voltaren 1 % Emulgel - 25 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "dosage_form_mismatch"
+    }
+   ]
+  },
+  {
+   "id": 2870,
+   "name": "فولتارين جل كبير100جم",
+   "englishName": "Voltaren",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Voltaren 1 % Emulgel - 100 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "dosage_form_mismatch"
+    }
+   ]
+  },
+  {
+   "id": 2871,
+   "name": "فولتارين جل وسط50 جم",
+   "englishName": "Voltaren",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Voltaren 1 % Emulgel - 50 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "dosage_form_mismatch"
+    }
+   ]
+  },
+  {
    "id": 2878,
    "name": "فوليك اسيد ميباكو جديد",
    "englishName": "Folic Acid",
@@ -17033,8 +17485,8 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Folic Acid  5 Mg  20 Tab (Memphis) (431628)",
-     "source": "Azzam Pharmacy",
+     "title": "Folic Acid 5 mg - 20 Tablets",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -18598,13 +19050,13 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "CARNITOL PLUS ( L-CARNITINE 1000 MG + ZINC GLUCONATE 50 MG ) 20 FILM-COATED TABLETS",
+     "title": "Carnitol 30% Syrup - 60 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Carnitol  1 Gm / 5 Ml  5 Amp",
-     "source": "Azzam Pharmacy",
+     "title": "CARNITOL PLUS ( L-CARNITINE 1000 MG + ZINC GLUCONATE 50 MG ) 20 FILM-COATED TABLETS",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -18716,6 +19168,21 @@
      "title": "Cal-Mag-Zinc  Plus  Vit. D3  30 Softgels",
      "source": "Azzam Pharmacy",
      "reason": "commercial_brand_mismatch"
+    }
+   ]
+  },
+  {
+   "id": 3104,
+   "name": "كالاميل لوسيون المهن",
+   "englishName": "Calamyl",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Calamyl D Lotion - 100 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
   },
@@ -19590,6 +20057,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Codilar Syrup - 120 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Codilar  Syrup  120 Ml",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -19921,6 +20393,14 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
+    {
+     "title": "Kolagra Roll on Berry 3 in1 promo pack 1+1",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Kolagraroll-on-packberry-ZYNAH_720x_1c244493-061b-4ac5-8078-f2d3eb9f9a18.jpg?v=1798449828",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/kolagra-roll-on-berry-3-in1-promo-pack-1-1",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
     {
      "title": "Kolagra ANTI SHINE FACE TONER 3 IN 1 200ML",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Picture1.webp?v=1779754614",
@@ -20624,6 +21104,21 @@
    "excluded": []
   },
   {
+   "id": 3343,
+   "name": "كونجيستال شراب",
+   "englishName": "Congestal",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Congestal Cold & Cough Syrup - 120ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 3345,
    "name": "كونفيبان100 مجم اقراص",
    "englishName": "Conviban",
@@ -21203,6 +21698,24 @@
    "excluded": []
   },
   {
+   "id": 3423,
+   "name": "كيوريسيف500 كبسول",
+   "englishName": "Curisafe",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Curisafe 500 mg - 8 Capsules",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/curisafe-500-mg-8-capsules-112621.jpg?v=1735267086",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/curisafe-500-mg-8-capsules",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
    "id": 3431,
    "name": "لاريفكس5-500ق",
    "englishName": "Larivex",
@@ -21387,6 +21900,21 @@
    "excluded": []
   },
   {
+   "id": 3464,
+   "name": "لاميفين كريم",
+   "englishName": "Lamifen",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Lamifen Cream -15 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 3466,
    "name": "لاميكتال50 مجم",
    "englishName": "Lamictal",
@@ -21496,6 +22024,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Lignocaine 5 % Cream - 20 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Lignocaine  5%  20 Gm  Cream",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -21571,6 +22104,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Lucidril 250 mg - 20 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/lucidril-250-mg-20-tablets-284427.jpg?v=1735267175",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/lucidril-250-mg-20-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Lucidril  250 Mg  20 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/2753.webp?v=1786649724",
      "sourceName": "Azzam Pharmacy",
@@ -21625,6 +22166,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Lohydran Powder - 10 Sachets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Lohydran  10 Packets",
      "source": "Azzam Pharmacy",
@@ -22104,6 +22650,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Levcet 5 mg-1 ml Oral Drops - 20 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Levcet  5 Mg / Ml  Oral Drops  20 Ml",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -22330,6 +22881,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Lelipel 4 mg - 14 Sachets",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Lelipel  4 Mg  14 Sachets",
      "source": "Azzam Pharmacy",
@@ -22731,6 +23287,24 @@
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/matrix-20-cap-برطمان-8650",
      "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
+   "id": 3638,
+   "name": "ماج وايتس30 قرص",
+   "englishName": "Mag Whites",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "MAG WHITES 30 TAB",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/1777391139581267783.png?v=1798449322",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/mag-whites-30-tab",
+     "score": 0.92,
      "status": "needs_visual_pack_review"
     }
    ],
@@ -23601,6 +24175,21 @@
    "excluded": []
   },
   {
+   "id": 3764,
+   "name": "موندو كريم",
+   "englishName": "Mondo",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Mondo Cream - 50 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 3766,
    "name": "مونوشو اقراص",
    "englishName": "Monosho",
@@ -24260,6 +24849,24 @@
    ]
   },
   {
+   "id": 3893,
+   "name": "ميوكول كريم100 جم",
+   "englishName": "Myocool",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Myocool Cream - 100 gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/myocool-cream-100-gm-814253.jpg?v=1735267329",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/myocool-cream-100-gm",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
    "id": 3895,
    "name": "نابى فيت اقراص",
    "englishName": "Napifit",
@@ -24418,6 +25025,14 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
+    {
+     "title": "Nan 1 Baby Milk Formula - 400 gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/nan-1-baby-milk-formula-400-gm-334195.jpg?v=1735267365",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/nan-1-baby-milk-formula-400-gm",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
     {
      "title": "Nan - ( 1 )  Hmo Optipro 400 Gm  Powder",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/432450.webp?v=1786654737",
@@ -24789,6 +25404,14 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
+     "title": "Novistoric 20 mg - 14 Tablets",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/novistoric-20-mg-14-tablets-983529.jpg?v=1735267479",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/novistoric-20-mg-14-tablets",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
      "title": "Novistoric  20 Mg  14 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/342440.webp?v=1786650744",
      "sourceName": "Azzam Pharmacy",
@@ -24807,6 +25430,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Nolaver Anti Scar Gel 50 gm",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Nolaver  Anti-Scar  25 Gm  Gel",
      "source": "Azzam Pharmacy",
@@ -25324,6 +25952,11 @@
    "reviewCandidates": [],
    "excluded": [
     {
+     "title": "Hiderm Lotion - 100 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
      "title": "Hiderm  Lotion  100 Ml",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -25338,6 +25971,11 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
+    {
+     "title": "Hiderm Lotion - 100 ml",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
     {
      "title": "Hiderm  Lotion  100 Ml",
      "source": "Azzam Pharmacy",
@@ -25989,11 +26627,6 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Herbaland Kids MULTIVITAMIN & MINERALS 60 GUMS",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Herbaland Multi Vitamins Gummies For Adults - 60 Gummies",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -26013,11 +26646,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
-    {
-     "title": "Herbaland Kids MULTIVITAMIN & MINERALS 60 GUMS",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
     {
      "title": "Herbaland Multi Vitamins Gummies For Adults - 60 Gummies",
      "source": "Re3aya Pharmacy",
@@ -26346,6 +26974,11 @@
     {
      "title": "Hemoclar 0.5% Cream - 30gm",
      "source": "Bloom Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Hemoclar Cream - 40 gm",
+     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
