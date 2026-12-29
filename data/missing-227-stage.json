@@ -11,15 +11,19 @@
         "pharmacareonline.qa",
         "taypharmacies.com",
         "mahmagha.github.io",
-        "altibbi.com"
+        "altibbi.com",
+        "shop.omranpharmacies.com",
+        "agpharmacies.com",
+        "pharonline.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-29",
         "sources": [
-          "https://mahmagha.github.io/eda-viewer/medicines/azgoflox-7920.html",
-          "https://altibbi.com/الأدوية/ادفانكريب"
+          "https://shop.omranpharmacies.com/ar/collections/antibiotics/products/advancrib-400mg-7-film-coated-tablets",
+          "https://agpharmacies.com/product/advancrib-400-mg-7-f-c-tab--283",
+          "https://pharonline.com/dawa/advancrib-8398"
         ],
-        "note": "Advancrib listed as 400 mg film coated tablets, catalog says capsules.",
+        "note": "New sources confirm 400 mg film-coated tablets, including 7 tablet pack; registration lists multiple pack counts. Catalog specifies capsules. No exact match.",
         "decision": "held; no image stored"
       }
     },
@@ -30,15 +34,19 @@
       "attemptedSources": [
         "media.myaster.com",
         "pharonline.com",
-        "rxmisr.com"
+        "rxmisr.com",
+        "adwia.com",
+        "www.vezeeta.com",
+        "adweya.net"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-29",
         "sources": [
-          "https://pharonline.com/dawa/adwivalsar-co-160-12-5-mg-8475",
-          "https://rxmisr.com/ar/drug/adwivalsar-co-160-12-5mg-10-scored-f-c-tab-13557"
+          "https://adwia.com/ar/adwivalsar-co",
+          "https://www.vezeeta.com/en-eg/pharmacy/adwivalsar-co-160-12-5-mg-10-scored-f-c-tablet",
+          "https://adweya.net/drug/adwivalsar-co-160-125mg-10-scored-fctab-13557"
         ],
-        "note": "Registration description permits 1–3 strips of 10; current listing 10 tablets; exact 30 tablet pack photo not verified.",
+        "note": "Manufacturer confirms strength and tablet form; additional listings specify 10 tablets, not catalog 30. Exact pack image unverified.",
         "decision": "held; no image stored"
       }
     },
