@@ -30103,12 +30103,13 @@
       "catalogName": "كرانبى اقراص",
       "englishName": "Cranby",
       "title": "Cranby كرانبى اقراص",
-      "status": "candidate_preview",
+      "status": "quarantined_brand_mismatch",
       "independentlyVerified": false,
-      "shownAsProductThumbnail": true,
+      "shownAsProductThumbnail": false,
       "matchScore": 1,
       "matchReason": "ocr",
       "sha256": "42cb39407c1a170f228978cb03a750ecf200ee3882ea67e98ce031518c550a58",
+      "quarantineReason": "Visual inspection confirmed Walgreens Cranberry 500 mg 60 tablets, not Cranby; candidate hidden pending a verified matching pack.",
       "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
     },
     "3161": {
