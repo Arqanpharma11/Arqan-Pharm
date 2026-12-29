@@ -83,9 +83,9 @@
         "taypharmacies.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-29",
         "sources": [],
-        "note": "Search for Arabic and English Acne Folic capsule yielded no confirmed exact product.",
+        "note": "New Arabic/English search returned no exact product evidence.",
         "decision": "held; no image stored"
       }
     },
@@ -191,11 +191,9 @@
         "altibbi.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
-        "sources": [
-          "https://altibbi.com/الأدوية/الكانازول"
-        ],
-        "note": "Alkanazole listed as fluconazole 50 or 150 mg capsules; catalog shorthand 2-50ك does not establish exact pack.",
+        "date": "2026-12-29",
+        "sources": [],
+        "note": "New search for 50 mg 2 capsules returned only previously checked Altibbi; exact pack unconfirmed.",
         "decision": "held; no image stored"
       }
     },
@@ -234,15 +232,17 @@
       "attemptedSources": [
         "mir-s3-cdn-cf.behance.net",
         "pharonline.com",
-        "drug-zoom.com"
+        "drug-zoom.com",
+        "mahmagha.github.io",
+        "gmedicalx.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-29",
         "sources": [
-          "https://pharonline.com/dawa/awadist-500-mg-7",
-          "https://drug-zoom.com/drug/88540/awadist-tablets-500-mg-box-of-20"
+          "https://mahmagha.github.io/eda-viewer/medicines/awadist-500-mg-1600.html",
+          "https://gmedicalx.com/en/drugs/cmqbxb2w800c2eujks9dyqob4-awadist-500-mg"
         ],
-        "note": "Awadist 500 mg tablets confirmed; catalog says 500 gm and does not specify pack count; no visually verified image.",
+        "note": "500 mg tablets corroborated; catalog says gm, pack count unspecified; register mirror lists 10 tablets and not marketed. No verified image.",
         "decision": "held; no image stored"
       }
     },
@@ -368,15 +368,19 @@
       "attemptedSources": [
         "cdn2.mattca.ro",
         "www.dawaagate.com",
-        "abdinpharmacies.com"
+        "abdinpharmacies.com",
+        "egyptiandrugstore.com",
+        "shampharmacies.com",
+        "taypharmacies.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-19",
+        "date": "2026-12-29",
         "sources": [
-          "https://www.dawaagate.com/medicine/baraka-forte-500-mg-30-caps",
-          "https://abdinpharmacies.com/shop/baraka-forte-cap-1-box-30-cap-90545"
+          "https://egyptiandrugstore.com/index.php?product_id=5978&route=product%2Fproduct",
+          "https://shampharmacies.com/product.php?id=10190&lang=ar",
+          "https://taypharmacies.com/product/baraka-forte-500mg-30cap/"
         ],
-        "note": "500 mg 30 capsules confirmed; catalog says tablets.",
+        "note": "New sources corroborate Pharco 500 mg 30 soft gelatin capsules, not catalog tablets.",
         "decision": "held; no image stored"
       }
     },
