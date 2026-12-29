@@ -2,13 +2,13 @@
  "format": "arkan-image-approval-worklist",
  "version": 1,
  "totalCatalogItems": 4218,
- "candidateItemsReviewed": 1356,
- "metadataPassItemCount": 648,
+ "candidateItemsReviewed": 1346,
+ "metadataPassItemCount": 644,
  "status": "metadata_filtered_NOT_VISUALLY_APPROVED",
  "rejectionCounts": {
-  "metadata_pass_needs_visual_review": 648,
+  "metadata_pass_needs_visual_review": 644,
   "modified_release_not_confirmed": 1,
-  "strength_or_stage_not_present_in_catalog": 1001,
+  "strength_or_stage_not_present_in_catalog": 986,
   "strength_stage_or_pack_mismatch": 80,
   "previous_verified_listing_form_mismatch": 4,
   "dosage_form_mismatch": 17,
@@ -445,7 +445,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "ARTISOY FOR HEALTHY JOINTS WITH  GLUCOSAMINE SULFATE , CHONDROITIN SULFATE & AVOCADO SOYBEAN 30 FILM-COTED TABLETS",
+     "title": "Artisoy for Healthy Joints with Glucosamine Sulfate, Chondroitin Sulfate & Avocado Soybean 30 Film-Coted Tablets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/ARTISOY-400x400.png?v=1735268307",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/artisoy-for-healthy-joints-with-glucosamine-sulfate-chondroitin-sulfate-avocado-soybean-30-film-coted-tablets",
@@ -464,12 +464,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Argento Clear Facial Cleanser Skin Cleanser 200 ml 1+1 Offer",
+     "title": "Argento Clear Facial Cleanser Skin Cleanser 200 ml - 1+1 Offer",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "ARGENTO CLEAR FACIAL CLEANSER 200ML",
+     "title": "Argento Clear Facial Cleanser 200ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -1238,7 +1238,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "ALEJON CICA CREAM 75 GM",
+     "title": "Alejon Cica Cream 75 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -1257,7 +1257,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "ALEJON CICA CREAM 75 GM",
+     "title": "Alejon Cica Cream 75 gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/alejon-cica-cream-75-gm-6711349.jpg?v=1787523581",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/alejon-cica-cream-75-gm",
@@ -1265,7 +1265,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "ALEJON FOOT CREAM UREA 30% 75ML",
+     "title": "Alejon Foot Cream Urea 30% 75ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Foot-Cream.png?v=1781967462",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/alejon-foot-cream-urea-30-75ml",
@@ -1463,7 +1463,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "IMMULANT 175 MG ( ECHINACEA DRY EXTRACT ) 20 CAPSULES",
+     "title": "Immulant 175 mg (Echinacea Dry Extract) 20 Capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -1834,7 +1834,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "INFINITY DAILY MOISTURIZING CREAM ANTI SHINE 50ML",
+     "title": "Infinity Daily Moisturizing Cream Anti Shine 50ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Infinity_Spanish_Labs_product_shoot_2406246315.webp?v=1787430926",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/infinity-oil-control-sunscreen-gel-cream-spf50-50ml-copy",
@@ -1867,11 +1867,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
-    {
-     "title": "Anoxicam 20 mg - 20 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
     {
      "title": "Anoxicam  20 Mg  20 Tab",
      "source": "Azzam Pharmacy",
@@ -1938,7 +1933,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Orovex Strawberry Mouth Wash -  250 ml",
+     "title": "Orovex Strawberry Mouth Wash - 250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -1963,7 +1958,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Orovex Strawberry Mouth Wash -  250 ml",
+     "title": "Orovex Strawberry Mouth Wash - 250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -1988,7 +1983,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Orovex Strawberry Mouth Wash -  250 ml",
+     "title": "Orovex Strawberry Mouth Wash - 250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -2071,7 +2066,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "OCUGUARD LX ANTIOXIDANT FOR EYE HEALTH ( VIT. C 60MG + VIT. E 13.5MG + ZINC 15MG + COPPER 2MG + MARIGOLD FLOWER EXTRACT [ NLT 20% LUTEIN + NLT 4% ZEAXANTHIN ] 6MG ) 30 CAPSULES",
+     "title": "Ocuguard Lx Antioxidant for Eye Health (Vit. C 60mg + Vit. E 13.5mg + Zinc 15mg + Copper 2mg + Marigold Flower Extract [ Nlt 20% Lutein + Nlt 4% Zeaxanthin ] 6mg) 30 Capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -3050,21 +3045,6 @@
    ]
   },
   {
-   "id": 832,
-   "name": "ايفاكيولاكس ج",
-   "englishName": "Evaculax",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Evaculax - 20 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
-  },
-  {
    "id": 835,
    "name": "ايفرزين اقراص",
    "englishName": "Iverzine",
@@ -3142,7 +3122,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "ELEVIT BREASTFEEDING & POSTNATAL CARE DIETARY SUPPLEMENT 30 CAPSULES",
+     "title": "Elevit Breastfeeding & Postnatal Care Dietary Supplement 30 Capsules",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/ELEVIT_20BREAST-400x400.png?v=1735268301",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/elevit-breastfeeding-postnatal-care-dietary-supplement-30-capsules",
@@ -3191,7 +3171,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "INOFOLIC DIETARY SUPPLEMENT ( MYO-INOSITOL 600 MG + FOLIC ACID (+20%) 0.24 MG ) 30 SOFTGELS",
+     "title": "Inofolic Dietary Supplement (Myo-Inositol 600 mg + Folic Acid (+20%) 0.24 mg) 30 Softgels",
      "source": "Re3aya Pharmacy",
      "reason": "previous_verified_listing_form_mismatch"
     }
@@ -3205,11 +3185,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
-    {
-     "title": "AIG Esomeprazole 40 mg - 14 Capsules",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
     {
      "title": "Aig Esomeprazole  40 Mg  21 Cap  (343628)",
      "source": "Azzam Pharmacy",
@@ -3266,17 +3241,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Paracetamol 500 mg - 20 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Paracetamol (Adco) 500 Mg 20 Tab #",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Paracetamol (Adco) 1 Gm 20 Tab",
+     "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Paracetamol (El Nasr) 500 Mg 20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -3421,21 +3396,6 @@
     {
      "title": "Bambedil  5 Mg / 5 Ml Syrup 120 Ml",
      "source": "Azzam Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
-  },
-  {
-   "id": 919,
-   "name": "بانتازول اقراص",
-   "englishName": "Pantazol",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Pantazol 40 mg - 14 Tablets",
-     "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -3720,7 +3680,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Pravotin 100 mg ( Lactofferin ) 14 sachets",
+     "title": "Pravotin 100 mg (Lactofferin) 14 sachets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/pravotin-400x400.png?v=1734054784",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/pravotin-100-mg-lactofferin-14-sachets",
@@ -3927,12 +3887,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Brufen Flu Suspension - 60 ml",
+     "title": "Brufen 600 mg - 30 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Brufen 600 mg - 30 Tablets",
+     "title": "Brufen 400 mg - 30 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -4222,11 +4182,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
-    {
-     "title": "Pectipro Syrup - 100 ml",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
     {
      "title": "Pectipro  300 Mg  Syrup  90 Ml (100 G)",
      "source": "Azzam Pharmacy",
@@ -4539,12 +4494,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "BOBAI Cream bundle SPF+50",
+     "title": "Bobai Sunscreen Cream SPF50 Rich Texture 50gm - Offer",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "BOBAI SUNSCREEN CREAM SPF50 RICH TEXTURE 50GM OFFER",
+     "title": "Bobai Sunscreen Tinted Cream SPF50 60 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -4558,15 +4513,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "BOBAI Cream bundle SPF+50",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/418lWkBETLL._AC_US40.jpg?v=1787517644",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/bobai-cream-bundle-spf50",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    },
-    {
-     "title": "BOBAI SUNSCREEN CREAM SPF50 RICH TEXTURE 50GM OFFER",
+     "title": "Bobai Sunscreen Cream SPF50 Rich Texture 50gm - Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/BOBAISunscreenCreamSPF50_50gm_-ZYNAH4.webp?v=1779466649",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/bobai-sunscreen-cream-spf50-rich-texture-50gm",
@@ -4578,6 +4525,14 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51dZYaimBiL._AC_SL1080.jpg?v=1779466528",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/bobai-sunscreen-tinted-cream-spf50-60-gm",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Bobai  Sunscreen  Spf50+/Spf80  -  50 Gm  Cream",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/310064.webp?v=1786656799",
+     "sourceName": "Azzam Pharmacy",
+     "productPage": "https://azzampharmacy.com/products/bobai-sunscreen-spf50-spf80-50-gm-cream-11124",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -4691,17 +4646,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "B-Fresh Mouthwash Mint Flavor, 250ml, Antiseptic & Fresh",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "B-Fresh  Mouth Wash  250 Ml (ازرق نعناع قوي)",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "B-Fresh  Mouth Wash  500 Ml (ازرق نعناع قوي)",
+     "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "B-Fresh  Mouth Wash  500 Ml  (احمر قرنفل)",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -4716,17 +4671,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "B-Fresh Mouthwash Mint Flavor, 250ml, Antiseptic & Fresh",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "B-Fresh  Mouth Wash  250 Ml (ازرق نعناع قوي)",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "B-Fresh  Mouth Wash  500 Ml (ازرق نعناع قوي)",
+     "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "B-Fresh  Mouth Wash  500 Ml  (احمر قرنفل)",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -4741,17 +4696,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "B-Fresh Mouthwash Mint Flavor, 250ml, Antiseptic & Fresh",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "B-Fresh  Mouth Wash  250 Ml (ازرق نعناع قوي)",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "B-Fresh  Mouth Wash  500 Ml (ازرق نعناع قوي)",
+     "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "B-Fresh  Mouth Wash  500 Ml  (احمر قرنفل)",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -5093,8 +5048,8 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Perfectil Max",
-     "source": "Re3aya Pharmacy",
+     "title": "Perfectil  Hair Extra Support  60 Tab",
+     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -5176,14 +5131,14 @@
    ],
    "excluded": [
     {
-     "title": "Bisocard 5 mg Plus - 30 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "unconfirmed_trade_variant"
-    },
-    {
      "title": "Bisocard  2.5 Mg  30 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_stage_or_pack_mismatch"
+    },
+    {
+     "title": "Bisocard  Plus  5 / 12.5 Mg  30 Tab",
+     "source": "Azzam Pharmacy",
+     "reason": "unconfirmed_trade_variant"
     }
    ]
   },
@@ -5302,11 +5257,6 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Pystinon 60 mg - 20 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Pystinon  60 Mg  20 Tab",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
@@ -5322,17 +5272,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Pectol Eucalyptus Vtamin C - 8 Lozenges",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Pectol Fresh (Eucalyptus +Vit.c) 8 Tab  نعناع",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Pectol Fresh (Orange + Vit.c) 8 Tab",
+     "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Pectol Fresh (Cherry) 8 Tab  كريز",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -5347,17 +5297,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Pectol Eucalyptus Vtamin C - 8 Lozenges",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Pectol Fresh (Eucalyptus +Vit.c) 8 Tab  نعناع",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Pectol Fresh (Orange + Vit.c) 8 Tab",
+     "source": "Azzam Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Pectol Fresh (Cherry) 8 Tab  كريز",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -5584,6 +5534,21 @@
    ]
   },
   {
+   "id": 1293,
+   "name": "بيوفيت امبول سعر جديد",
+   "englishName": "Biovit",
+   "status": "needs_corrected_candidate",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [],
+   "excluded": [
+    {
+     "title": "Biovit 12 2 ml - 2 Ampoules",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    }
+   ]
+  },
+  {
    "id": 1300,
    "name": "تادالونج5 مجم",
    "englishName": "Tadalong",
@@ -5662,14 +5627,6 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
-    {
-     "title": "Tareg 320 mg - 10 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/tareg-320-mg-10-tablets-738209.jpg?v=1735257123",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/tareg-320-mg-10-tablets",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
     {
      "title": "Tareg  320 Mg  10 Tab #",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/114505.webp?v=1786647812",
@@ -6223,14 +6180,6 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
-    {
-     "title": "Trospamexin 20 mg - 20 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/trospamexin-20-mg-20-tablets-916634.jpg?v=1735257532",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/trospamexin-20-mg-20-tablets",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
     {
      "title": "Trospamexin  20 Mg  20 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/290333.webp?v=1786657523",
@@ -6882,7 +6831,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "TEBOFORTIN 80 MG ( GINKGO BILOBA ) 30 FILM-COATED TABLETS",
+     "title": "Tebofortin 80 mg (Ginkgo Biloba) 30 Film-Coated Tablets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/TEBOFORTIN_20TAB-400x400.png?v=1735268147",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/tebofortin-80-mg-ginkgo-biloba-30-film-coated-tablets",
@@ -7272,7 +7221,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "THIOTACID 600 MG ORIGINAL ( THIOCTIC ACID = ALPHA LIPOIC ACID) ) 20 FILM-COATED TABLETS",
+     "title": "Thiotacid 600 mg Original (Thioctic Acid = Alpha Lipoic Acid)) 20 Film-Coated Tablets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Any_20Scanner_02_22_2023_203-400x400.jpg?v=1735268193",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/thiotacid-600-mg-original-thioctic-acid-alpha-lipoic-acid-20-film-coated-tablets",
@@ -7280,7 +7229,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Thiotacid Compound 600 mg ( Thioctic Acid = Alpha Lipoic Acid 600 mg + vitamin B1 80 mg + vitamin B12 500 mcg ) 20 caplets",
+     "title": "Thiotacid Compound 600 mg (Thioctic Acid = Alpha Lipoic Acid 600 mg + vitamin B1 80 mg + vitamin B12 500 mcg) 20 caplets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/thiotacid_20600_20comp-400x400.png?v=1735268194",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/thiotacid-compound-600-mg-thioctic-acid-alpha-lipoic-acid-600-mg-vitamin-b1-80-mg-vitamin-b12-500-mcg-20-caplets",
@@ -7306,7 +7255,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "THIOTACID 600 MG ORIGINAL ( THIOCTIC ACID = ALPHA LIPOIC ACID) ) 20 FILM-COATED TABLETS",
+     "title": "Thiotacid 600 mg Original (Thioctic Acid = Alpha Lipoic Acid)) 20 Film-Coated Tablets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Any_20Scanner_02_22_2023_203-400x400.jpg?v=1735268193",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/thiotacid-600-mg-original-thioctic-acid-alpha-lipoic-acid-20-film-coated-tablets",
@@ -7314,7 +7263,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Thiotacid Compound 600 mg ( Thioctic Acid = Alpha Lipoic Acid 600 mg + vitamin B1 80 mg + vitamin B12 500 mcg ) 20 caplets",
+     "title": "Thiotacid Compound 600 mg (Thioctic Acid = Alpha Lipoic Acid 600 mg + vitamin B1 80 mg + vitamin B12 500 mcg) 20 caplets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/thiotacid_20600_20comp-400x400.png?v=1735268194",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/thiotacid-compound-600-mg-thioctic-acid-alpha-lipoic-acid-600-mg-vitamin-b1-80-mg-vitamin-b12-500-mcg-20-caplets",
@@ -7340,7 +7289,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Thiotex Forte 600 mg ( Thioctic Acid = Alpha Lipoic Acid ) 20 capsules",
+     "title": "Thiotex Forte 600 mg (Thioctic Acid = Alpha Lipoic Acid) 20 capsules",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/thiotex-400x400.png?v=1735268197",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/thiotex-forte-600-mg-thioctic-acid-alpha-lipoic-acid-20-capsules",
@@ -7671,17 +7620,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT BANANA FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Banana Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT CHOCOLATE FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Chocolate Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT STRAWBERRY FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Strawberry Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -7696,17 +7645,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT BANANA FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Banana Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT CHOCOLATE FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Chocolate Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT STRAWBERRY FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Strawberry Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -7721,17 +7670,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT BANANA FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Banana Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT CHOCOLATE FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Chocolate Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT STRAWBERRY FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Strawberry Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -7746,17 +7695,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT BANANA FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Banana Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT CHOCOLATE FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Chocolate Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "GROWTH FORMULA FOR KIDS HIGH PROTEIN DIETARY SUPPLEMENT STRAWBERRY FLAVOR 250 GM",
+     "title": "Growth Formula for Kids High Protein Dietary Supplement Strawberry Flavor 250 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -7876,7 +7825,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Ginger 400 mg Mepaco ( Ginger ) 30 tablets",
+     "title": "Ginger 400 mg Mepaco (Ginger) 30 tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -7906,7 +7855,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Ginkgo Biloba 260 mg ( Ginkgo Biloba ) 30 capsules",
+     "title": "Ginkgo Biloba 260 mg (Ginkgo Biloba) 30 capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -8017,7 +7966,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "JOINTA X COLLAGEN ( COLLAGEN PEPTIDES TYPE II + GLUCOSAMINE + CHONDROITIN + VIT C + VIT E + VIT D + VIT B12 + FOLIC ACID + ZINC + MANGANESE + SELENIUM + COPPER + GINGER ) 30 TABLETS",
+     "title": "Jointa X Collagen (Collagen Peptides Type II + Glucosamine + Chondroitin + Vit C + Vit E + Vit D + Vit B12 + Folic Acid + Zinc + Manganese + Selenium + Copper + Ginger) 30 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -8219,7 +8168,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Genuphil Advance - 30 Sachets",
+     "title": "Genuphil Advance - 10 Sachets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -8244,7 +8193,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Genuphil Advance - 30 Sachets",
+     "title": "Genuphil Advance - 10 Sachets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -8299,7 +8248,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Genuphil Advance - 30 Sachets",
+     "title": "Genuphil Advance - 10 Sachets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -8474,7 +8423,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "DAGO PLUS SHAMPOO CPS COMPLEX WITH CAFFEINE 250ML",
+     "title": "Dago Plus Shampoo Cps Complex with Caffeine 250ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -8494,7 +8443,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "DAGO PLUS SHAMPOO CPS COMPLEX WITH CAFFEINE 250ML",
+     "title": "Dago Plus Shampoo Cps Complex with Caffeine 250ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -8729,7 +8678,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Diet Sweet  350 Tab",
+     "title": "Diet Sweet 350 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/2379.jpg?v=1735268319",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/diet-sweet-350-tab",
@@ -8968,29 +8917,11 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Coenzyme Q10 (Ubiquinol) -200mg (30 caps) For Supporting Heart-Health & Energy-Production, Powerful-Antioxidant, Help Exercise Performance",
+     "title": "Dozova NAD 300mg 60 Caps",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
-  },
-  {
-   "id": 1790,
-   "name": "دوزوفا الفا اميليز200ملل شرب",
-   "englishName": "Dozova",
-   "status": "metadata_pass_needs_visual_review",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [
-    {
-     "title": "Dozova Coenzyme Q10 (Ubiquinol) -200mg (30 caps) For Supporting Heart-Health & Energy-Production, Powerful-Antioxidant, Help Exercise Performance",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/71aYsyBxQEL._AC_SL1500.jpg?v=1787523215",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/dozova-coenzyme-q10-ubiquinol-200mg-30-caps-for-supporting-heart-health-energy-production-powerful-antioxidant-help-exercise-performance",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    }
-   ],
-   "excluded": []
   },
   {
    "id": 1791,
@@ -9031,29 +8962,11 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Coenzyme Q10 (Ubiquinol) -200mg (30 caps) For Supporting Heart-Health & Energy-Production, Powerful-Antioxidant, Help Exercise Performance",
+     "title": "Dozova NAD 300mg 60 Caps",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
-  },
-  {
-   "id": 1793,
-   "name": "دوزوفا كيو10 مجم كيو انزايم",
-   "englishName": "Dozova",
-   "status": "metadata_pass_needs_visual_review",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [
-    {
-     "title": "Dozova Coenzyme Q10 (Ubiquinol) -200mg (30 caps) For Supporting Heart-Health & Energy-Production, Powerful-Antioxidant, Help Exercise Performance",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/71aYsyBxQEL._AC_SL1500.jpg?v=1787523215",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/dozova-coenzyme-q10-ubiquinol-200mg-30-caps-for-supporting-heart-health-energy-production-powerful-antioxidant-help-exercise-performance",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    }
-   ],
-   "excluded": []
   },
   {
    "id": 1794,
@@ -9074,7 +8987,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Coenzyme Q10 (Ubiquinol) -200mg (30 caps) For Supporting Heart-Health & Energy-Production, Powerful-Antioxidant, Help Exercise Performance",
+     "title": "Dozova NAD 300mg 60 Caps",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -9094,9 +9007,9 @@
      "reason": "commercial_brand_mismatch"
     },
     {
-     "title": "Dozova  NAD 300mg 60 Caps",
+     "title": "Dozova NAD 300mg 60 Caps",
      "source": "Re3aya Pharmacy",
-     "reason": "commercial_brand_mismatch"
+     "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "Dozova NAD 300mg 30 Capsules",
@@ -9124,7 +9037,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Dozova Coenzyme Q10 (Ubiquinol) -200mg (30 caps) For Supporting Heart-Health & Energy-Production, Powerful-Antioxidant, Help Exercise Performance",
+     "title": "Dozova NAD 300mg 60 Caps",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -9280,14 +9193,6 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
-    {
-     "title": "Dolcyl 6 mg - 30 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dolcyl-6-mg-30-tablets-189165.jpg?v=1735267507",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/dolcyl-6-mg-30-tablets",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
     {
      "title": "Dolcyl  6 Mg  30 Tab  (156837)",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/307505.webp?v=1786654266",
@@ -10886,7 +10791,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "ROSITA HAIR LOTION 250 ML",
+     "title": "Rosita Hair Lotion 250 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -10997,7 +10902,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "ROYAL CARE DIETARY SUPPLEMENT ( GINSENG 900 MG + ROYAL JELLY 1000 MG + WHEAT GERM OIL 600 MG )  20 CAPSULES",
+     "title": "Royal Care Dietary Supplement (Ginseng 900 mg + Royal Jelly 1000 mg + Wheat Germ Oil 600 mg) 20 Capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -11223,11 +11128,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
-    {
-     "title": "Rivo Micro 320 mg - 200 Tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
     {
      "title": "Rivo  75 Mg  Chew  30 Tab",
      "source": "Azzam Pharmacy",
@@ -11700,42 +11600,6 @@
    "excluded": []
   },
   {
-   "id": 2166,
-   "name": "زيثرون15 مل شراب",
-   "englishName": "Xithrone",
-   "status": "metadata_pass_needs_visual_review",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [
-    {
-     "title": "Xithrone 200 mg-5 ml Suspension - 15 ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/xithrone-200-mg-5-ml-suspension-15-ml-213701.jpg?v=1735257156",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/xithrone-200-mg-5-ml-suspension-15-ml",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    }
-   ],
-   "excluded": []
-  },
-  {
-   "id": 2167,
-   "name": "زيثرون25 مل شراب",
-   "englishName": "Xithrone",
-   "status": "metadata_pass_needs_visual_review",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [
-    {
-     "title": "Xithrone 200 mg-5 ml Suspension - 25 ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/xithrone-200-mg-5-ml-suspension-25-ml-662365.jpg?v=1735257157",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/xithrone-200-mg-5-ml-suspension-25-ml",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    }
-   ],
-   "excluded": []
-  },
-  {
    "id": 2168,
    "name": "زيرتك اقراص",
    "englishName": "Zyrtec",
@@ -12026,7 +11890,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "SANSO D3 VITAMIN D3 10000 IU ( CHOLECALCIFEROL ) 60 TABLETS",
+     "title": "Sanso D3 Vitamin D3 10000 IU (Cholecalciferol) 60 Tablets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/SANSO_20D-400x400.png?v=1735268243",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/sanso-d3-vitamin-d3-10000-iu-cholecalciferol-60-tablets",
@@ -12068,14 +11932,14 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Sanso C Plus - 14 Tablets",
+     "title": "Sanso C Plus 900 mg (Vit. A 450 mcg + Vit. C 900 mg + Vit. D3 1000 IU + Vit. E 15 mg + Zinc 11 mg) 28 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "SANSO C PLUS 900 MG ( VIT. A 450 MCG + VIT. C 900 MG + VIT. D3 1000 IU + VIT. E 15 MG + ZINC  11 MG ) 28 TABLETS",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
+     "title": "Sanso - C  Plus  900 Mg  28 Tab  (393816)",
+     "source": "Azzam Pharmacy",
+     "reason": "commercial_brand_mismatch"
     }
    ]
   },
@@ -12093,16 +11957,34 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Sanso C Plus - 14 Tablets",
+     "title": "Sanso Zinc 25 mg 30-Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Sanso Zinc 25 mg 30-Tablets",
+     "title": "Sanso Magnesium 250mg 28 Tab",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
+  },
+  {
+   "id": 2228,
+   "name": "سانسو ماغنيسيوم250 مجم",
+   "englishName": "Sanso",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Sanso Magnesium 250mg 28 Tab",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/3209920.jpg?v=1798451913",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/sanso-magnesium-250mg-28-tab",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
   },
   {
    "id": 2231,
@@ -12112,7 +11994,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "SANSOVIT PLUS MULTIVITAMIN + MINERALS WITH IRON SUGAR FREE DIETARY SUPPLEMENT ORANGE FLAVOR SYRUP 100 ML",
+     "title": "Sansovit Plus Multivitamin + Minerals with Iron Sugar Free Dietary Supplement Orange Flavor Syrup 100 ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/SANSOVIT_20PLUS_20100-400x400.png?v=1735268145",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/sansovit-plus-multivitamin-minerals-with-iron-sugar-free-dietary-supplement-orange-flavor-syrup-100-ml",
@@ -12876,7 +12758,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Stopadol 500 mg  - 24 Tablets",
+     "title": "Stopadol 500 mg - 24 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -12901,7 +12783,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Stopadol 500 mg  - 24 Tablets",
+     "title": "Stopadol 500 mg - 24 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -12926,7 +12808,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Stopadol 500 mg  - 24 Tablets",
+     "title": "Stopadol 500 mg - 24 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -12951,7 +12833,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Stopadol 500 mg  - 24 Tablets",
+     "title": "Stopadol 500 mg - 24 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -12991,7 +12873,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Stopadol 500 mg  - 24 Tablets",
+     "title": "Stopadol 500 mg - 24 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -13135,24 +13017,6 @@
    "excluded": []
   },
   {
-   "id": 2321,
-   "name": "ستيمولان800 مجم",
-   "englishName": "Stimulan",
-   "status": "metadata_pass_needs_visual_review",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [
-    {
-     "title": "Stimulan 800 mg - 30 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/stimulan-800-mg-30-tablets-564992.jpg?v=1735257636",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/stimulan-800-mg-30-tablets",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    }
-   ],
-   "excluded": []
-  },
-  {
    "id": 2322,
    "name": "ستيميولان شراب",
    "englishName": "Stimulan",
@@ -13237,14 +13101,6 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
-    {
-     "title": "Sulfozinc 10 mg-5 ml Suspension - 80 ml",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sulfozinc-10-mg-5-ml-suspension-80-ml-258041.jpg?v=1735257637",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/sulfozinc-10-mg-5-ml-suspension-80-ml",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    },
     {
      "title": "Sulfozinc  10 Mg / 5 Ml  Powder For Syrup  80 Ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/196802.webp?v=1786651218",
@@ -13951,7 +13807,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Sweetal  75 Sachets X 1 Gm (75 Gm) معلقة",
+     "title": "Sweetal Stevia 75 Sachets x 1 gm (75 gm)",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/300335.webp?v=1735268315",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/sweetal-75-sachets-x-1-gm-75-gm-معلقة",
@@ -13977,14 +13833,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Sweetal - 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-100-tablets-231964.jpg?v=1735267292",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/sweetal-100-tablets",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "Sweetal - 100 Sachets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-100-sachets-857646.jpg?v=1735257222",
      "sourceName": "Re3aya Pharmacy",
@@ -13999,6 +13847,14 @@
      "productPage": "https://azzampharmacy.com/products/sweetal-stevia-50-sachets-x-2-gm-100-gm-معلقتين-34338",
      "score": 0.76,
      "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Sweetal  100 Tab  8 Gm",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/235407.webp?v=1786650757",
+     "sourceName": "Azzam Pharmacy",
+     "productPage": "https://azzampharmacy.com/products/sweetal-100-tab-8-gm-8452",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
     }
    ],
    "excluded": []
@@ -14010,14 +13866,6 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
-    {
-     "title": "Sweetal - 100 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-100-tablets-231964.jpg?v=1735267292",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/sweetal-100-tablets",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    },
     {
      "title": "Sweetal  100 Tab  8 Gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/235407.webp?v=1786650757",
@@ -14037,15 +13885,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Sweetal - 300 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/sweetal-300-tablets-550300.jpg?v=1735267313",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/sweetal-300-tablets",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    },
-    {
-     "title": "Sweetal  300 Tab  24 Gm",
+     "title": "Sweetal 300 Tab 24 Gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/324023.webp?v=1735268316",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/sweetal-300-tab-24-gm",
@@ -14130,7 +13970,7 @@
    ],
    "excluded": [
     {
-     "title": "C-RETARD 500 MG ( VITAMIN C / ASCORBIC ACID ) 10 CAPSULES",
+     "title": "C - Retard + Zinc (Vitamin C 500 mg + Zinc 25 mg) 20 slow release capsules",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -14145,7 +13985,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "C Zinc For Immunity Support ( Vitamin C 600 mg + Zinc 20 mg ) 30 capsules",
+     "title": "C Zinc For Immunity Support (Vitamin C 600 mg + Zinc 20 mg) 30 capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -14253,7 +14093,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "SEBACLAR HYDRA MOISTURIZING CREAM 50ML+STRALINE LIP BALM 1+1 OFF25",
+     "title": "Sebaclar Hydra Moisturizing Cream 50ML+STRALINE Lip Balm - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/c77f49e6-71b9-409f-8761-b92dc2d2f088.jpg?v=1798449829",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/sebaclar-hydra-moisturizing-cream-50ml-straline-lip-balm-1-1-off25",
@@ -14755,7 +14595,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "SIDERAL ACTIVE FOOD SUPPLEMENT WITH IRON & VITAMIN C 20 CAPSULES",
+     "title": "Sideral Active Food Supplement with Iron & Vitamin C 20 Capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -14998,21 +14838,6 @@
    "excluded": []
   },
   {
-   "id": 2526,
-   "name": "سيستينول كبسول س ج",
-   "englishName": "Cystinol",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Cystinol 450 mg - 20 Capsules",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
-  },
-  {
    "id": 2527,
    "name": "سيف توب شراب",
    "englishName": "Safe Top",
@@ -15067,14 +14892,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Cefaxone 1 gm IM - 1 Vial",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/cefaxone-1-gm-im-1-vial-359610.jpg?v=1735257207",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/cefaxone-1-gm-im-1-vial",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
-    {
      "title": "Cefaxone  0.5 Gm  I . V  1 Vial",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/160451.webp?v=1786661283",
      "sourceName": "Azzam Pharmacy",
@@ -15087,6 +14904,14 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/235510.webp?v=1786655791",
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/cefaxone-2-gm-i-v-1-vial-8462",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Cefaxone  0.25 Gm  I . M  1 Vial",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/99887.webp?v=1786652115",
+     "sourceName": "Azzam Pharmacy",
+     "productPage": "https://azzampharmacy.com/products/cefaxone-0-25-gm-i-m-1-vial-4970",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -15102,7 +14927,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "SAFETRIUM MULTIVITAMINS & MINERALS 30 FILM-COATED TABLETS",
+     "title": "Safetrium Multivitamins & Minerals 30 Film-Coated Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -15606,7 +15431,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "SELENOSTAR DIETARY SUPPLEMENT ( SELENIUM 200 MCG + VITAMIN A 400 MCG + VITAMIN C 80 MG + VITAMIN E 24 MG ) 30 TABLETS",
+     "title": "Selenostar Dietary Supplement (Selenium 200 mcg + Vitamin A 400 mcg + Vitamin C 80 mg + Vitamin E 24 mg) 30 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -15636,7 +15461,7 @@
      "reason": "commercial_brand_mismatch"
     },
     {
-     "title": "Selenium - ACE tablets ( Vitamin A 1500 IU + Vitamin E 22 IU + Vitamin C 90 mg + Selenium 55 ug ) 30 tablets",
+     "title": "Selenium - ACE tablets (Vitamin A 1500 IU + Vitamin E 22 IU + Vitamin C 90 mg + Selenium 55 ug) 30 tablets",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -15918,7 +15743,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "SINOMARIN® HYPERTONIC NOSE CARE BABIES 18 SINGLE USE VIAL×5 ML",
+     "title": "Sinomarin® Hypertonic Nose Care Babies 18 Single Use VIAL×5 ml",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -15943,7 +15768,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "SINOMARIN® HYPERTONIC NOSE CARE BABIES 18 SINGLE USE VIAL×5 ML",
+     "title": "Sinomarin® Hypertonic Nose Care Babies 18 Single Use VIAL×5 ml",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -15977,7 +15802,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Shaan SOOTHING GEL OILY AND COMBINATION SKIN 60GM",
+     "title": "Shaan Soothing Gel Oily and Combination Skin 60gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/633333333.png?v=1779986673",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/shaan-soothing-gel-oily-and-combination-skin-60gm",
@@ -16062,7 +15887,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "SHAAN INTIMATE FEMININE CLEANSER VITAMIN E 250ML",
+     "title": "Shaan Intimate Feminine Cleanser Vitamin E 250ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/2024-06-22T152926.726.webp?v=1780274151",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/shaan-intimate-feminine-cleanser-vitamin-e-250ml",
@@ -16148,7 +15973,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "FATTACHE GUIDE 30 TABLETS",
+     "title": "Fattache Guide 30 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -16529,7 +16354,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "VACATION WHITE NIGHT CREAM  60ML",
+     "title": "Vacation White Night Cream 60ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16604,7 +16429,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "VACATION WHITE NIGHT CREAM  60ML",
+     "title": "Vacation White Night Cream 60ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -16858,24 +16683,6 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/feburic-80-mg-30-tablets-644207.jpg?v=1735257619",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/feburic-80-mg-30-tablets",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    }
-   ],
-   "excluded": []
-  },
-  {
-   "id": 2768,
-   "name": "فبيوريك120مجم",
-   "englishName": "Feburic",
-   "status": "metadata_pass_needs_visual_review",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [
-    {
-     "title": "Feburic 120 mg - 10 Tablets",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/feburic-120-mg-10-tablets-319469.jpg?v=1735256978",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/feburic-120-mg-10-tablets",
      "score": 0.76,
      "status": "needs_visual_pack_review"
     }
@@ -17798,21 +17605,6 @@
    ]
   },
   {
-   "id": 2916,
-   "name": "فيتاهير اقراص",
-   "englishName": "Vita",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Vita - Stress Tab. High Potency Stress Formula 600 + Vitamins with Zinc 20 film-coated tablets",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
-  },
-  {
    "id": 2917,
    "name": "فيتايامى اقراص",
    "englishName": "Vitayami",
@@ -17894,12 +17686,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Vidrop Oral Drops - 15 ml",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "VIDROP 2800 IU / ML ( CHOLECALCIFEROL = VITAMIN D3 ) ORAL DROPS 15 ML",
+     "title": "Vidrop 2800 IU / ml (Cholecalciferol = Vitamin D3) Oral Drops 15 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -18039,11 +17826,6 @@
      "title": "Feroglobin - 30 Capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "Feroglobin Capsules",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
   },
@@ -18056,7 +17838,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "FERRODEP SYRUP ( SUNACTIVE ® 93% + VITAMIN C 81% + PIDO-ZINC ® ZINC PIDOLATE 80% + COPPER GLUCONATE 70% + VIT. B12 64% + VIT. B6 64% + VIT. B2 71% + FOLIC ACID 130% ) 150 ML",
+     "title": "Ferrodep Syrup (Sunactive ® 93% + Vitamin C 81% + Pido-Zinc ® Zinc Pidolate 80% + Copper Gluconate 70% + Vit. B12 64% + Vit. B6 64% + Vit. B2 71% + Folic Acid 130%) 150 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -18091,7 +17873,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "FERRODUONAL ( Ferrous II Glycine Sulphate 567.7 mg Equivalent to 100 mg Elemental Iron ) 30 Capsules",
+     "title": "FERRODUONAL (Ferrous II Glycine Sulphate 567.7 mg Equivalent to 100 mg Elemental Iron) 30 Capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -19055,7 +18837,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "CARNITOL PLUS ( L-CARNITINE 1000 MG + ZINC GLUCONATE 50 MG ) 20 FILM-COATED TABLETS",
+     "title": "Carnitol Plus (L-Carnitine 1000 mg + Zinc Gluconate 50 mg) 20 Film-Coated Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -19195,7 +18977,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "CALCIMAX PLUS DIETARY SUPPLEMENT ( CALCIUM + VITAMIN D3 ) 30 TABLETS",
+     "title": "Calcimax Plus Dietary Supplement (Calcium + Vitamin D3) 30 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -19264,7 +19046,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "CALCIUM D3F 30 TAB",
+     "title": "Calcium D3F 30 Tab",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -19286,7 +19068,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "CALCIUM D3F 30 TAB",
+     "title": "Calcium D3F 30 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/calcium_20d3f-400x400.png?v=1735268095",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/calcium-d3f-30-tab",
@@ -19569,7 +19351,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Chromium 200 mcg Mepaco ( Chromium ) 20 capsules",
+     "title": "Chromium 200 mcg Mepaco (Chromium) 20 capsules",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -19587,6 +19369,14 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/crestor-10-mg-28-tablets-126459.jpg?v=1735257966",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/crestor-10-mg-28-tablets",
+     "score": 0.86,
+     "status": "needs_visual_pack_review"
+    },
+    {
+     "title": "Crestor 10mg 28 Tablets (Rosuvastatin)",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0935/9550/0847/files/CRESTOR-10-MG-28-TABLETS_0.webp?v=1798462410",
+     "sourceName": "AlFouad Pharmacies",
+     "productPage": "https://alfouadpharmacies.com/products/crestor-10mg-28-tablets-rosuvastatin",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -19694,7 +19484,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "CLARY HAIR SERUM FOR DRY & DAMAGED HAIR 100ML",
+     "title": "Clary Hair Serum for Dry & Damaged Hair 100ml",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Clary-Serum-100ml-_1_fb2c5ed4-ad4e-4c13-90c4-efb2e9cfe6a7-357899.jpg?v=1779488957",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/clary-hair-serum-for-dry-damaged-hair-100ml",
@@ -19904,17 +19694,17 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "CLEAR Men's Anti Dandruff Shampoo Deep Cleanse 600ML",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "CLEAR MEN ANTI DANDRUFF SHAMPOO DEEP CLEANSE 180ML",
+     "title": "Clear Men Anti Dandruff Shampoo Deep Cleanse 180ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
      "title": "CLEAR Women's Anti Dandruff Shampoo Soft & Shiny 600ML Promo",
+     "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Clear Smooth and Shiny Shampoo for Women - 600 ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -20336,12 +20126,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20360,7 +20150,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20368,7 +20158,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20376,7 +20166,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20393,14 +20183,6 @@
    "status": "metadata_pass_needs_visual_review",
    "exactMatchConfirmed": false,
    "reviewCandidates": [
-    {
-     "title": "Kolagra Roll on Berry 3 in1 promo pack 1+1",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Kolagraroll-on-packberry-ZYNAH_720x_1c244493-061b-4ac5-8078-f2d3eb9f9a18.jpg?v=1798449828",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/kolagra-roll-on-berry-3-in1-promo-pack-1-1",
-     "score": 0.76,
-     "status": "needs_visual_pack_review"
-    },
     {
      "title": "Kolagra ANTI SHINE FACE TONER 3 IN 1 200ML",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/Picture1.webp?v=1779754614",
@@ -20428,7 +20210,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20436,7 +20218,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20444,7 +20226,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20463,12 +20245,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20487,7 +20269,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20495,7 +20277,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20503,7 +20285,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20521,7 +20303,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20529,7 +20311,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20537,7 +20319,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20555,7 +20337,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20563,7 +20345,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20571,7 +20353,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20589,7 +20371,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20597,7 +20379,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20605,7 +20387,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20624,12 +20406,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20649,12 +20431,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20674,12 +20456,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20699,12 +20481,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20723,7 +20505,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20731,7 +20513,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20739,7 +20521,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20757,7 +20539,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20765,7 +20547,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra Whitening Roll On 2X1 Promopack 1+1 Oud 120ML Yellow",
+     "title": "Kolagra Whitening Roll On Oud 120ML Yellow - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/61Y9iTCHJYL._AC_SL1500.jpg?v=1779754784",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-whitening-roll-on-2x1-promopack-11-oud-120ml-yellow",
@@ -20773,7 +20555,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra Whitening Roll On 2X1 Promopack 1+1 Cotton Candy 120ML Pink",
+     "title": "Kolagra Whitening Roll On Cotton Candy 120ML Pink - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/71gaDIhRR2L._AC_SL1500.jpg?v=1779754732",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-whitening-roll-on-2x1-promopack-11-cotton-candy-120ml-pink",
@@ -20791,7 +20573,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20799,7 +20581,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20807,7 +20589,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20825,7 +20607,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Kolagra Sun Screen Lotion 120 ML (1+1) Promoback",
+     "title": "Kolagra Sun Screen Lotion 120 ML - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/e0661e24-b4b0-4095-a626-12d4568fd03f.jpg?v=1779754886",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sun-screen-lotion-120-ml-11-promoback",
@@ -20833,7 +20615,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sunscreen gel(1+1)",
+     "title": "Kolagra sunscreen gel - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/51VedonCavL._AC_SL1080.jpg?v=1779754856",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/kolagra-sunscreen-gel11",
@@ -20841,7 +20623,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "Kolagra sun screen roll on 1+1 kids",
+     "title": "Kolagra sun screen roll on kids - 1+1 Offer",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/dd84b0d0-8711-4398-bbfd-a773a3a885bd.jpg?v=1779754835",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/كولاجرا-عرض-صن-سكرين-رول-اون-للاطفال1-1",
@@ -20860,12 +20642,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20885,12 +20667,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA LIP BALM SPF30 5GM",
+     "title": "Kolagra Hydrensa Lip Balm SPF30 5gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -20910,7 +20692,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "KOLAGRA HYDRENSA REPARATIVE HAND CREAM 50ml",
+     "title": "Kolagra Hydrensa Reparative Hand Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -21604,7 +21386,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "care by care  soap 100gm",
+     "title": "care by care soap 100gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/care-by-care-soap-100gm.webp?v=1779475650",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/care-by-care-soap-100gm",
@@ -21691,24 +21473,6 @@
      "imageUrl": "https://cdn.shopify.com/s/files/1/0677/4849/5435/files/606187.webp?v=1786654722",
      "sourceName": "Azzam Pharmacy",
      "productPage": "https://azzampharmacy.com/products/kinomoxi-400-mg-10-tab-340261-23462",
-     "score": 0.86,
-     "status": "needs_visual_pack_review"
-    }
-   ],
-   "excluded": []
-  },
-  {
-   "id": 3423,
-   "name": "كيوريسيف500 كبسول",
-   "englishName": "Curisafe",
-   "status": "metadata_pass_needs_visual_review",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [
-    {
-     "title": "Curisafe 500 mg - 8 Capsules",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/curisafe-500-mg-8-capsules-112621.jpg?v=1735267086",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/curisafe-500-mg-8-capsules",
      "score": 0.86,
      "status": "needs_visual_pack_review"
     }
@@ -21964,12 +21728,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Lantus 100 I.U-1 ml 3 ml - 5 cartridges",
-     "source": "Re3aya Pharmacy",
+     "title": "Lantus Solostar 100 I.u/Ml 5 Prefilled Pens 3 Ml",
+     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Lantus Solostar 100 I.u/Ml 5 Prefilled Pens 3 Ml",
+     "title": "Lantus  100I.u/Ml  5 Cartridges 3 Ml",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -21989,12 +21753,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Lantus 100 I.U-1 ml 3 ml - 5 cartridges",
-     "source": "Re3aya Pharmacy",
+     "title": "Lantus Solostar 100 I.u/Ml 5 Prefilled Pens 3 Ml",
+     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Lantus Solostar 100 I.u/Ml 5 Prefilled Pens 3 Ml",
+     "title": "Lantus  100I.u/Ml  5 Cartridges 3 Ml",
      "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -22339,12 +22103,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "lit up brightening serum  50GM",
+     "title": "lit up brightening serum 50GM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "LIT UP CLEANCER WHITENING FOAM 200ML",
+     "title": "Lit Up Cleancer Whitening Foam 200ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -23300,7 +23064,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "MAG WHITES 30 TAB",
+     "title": "Mag Whites 30 Tab",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/1777391139581267783.png?v=1798449322",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/mag-whites-30-tab",
@@ -23522,7 +23286,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "MACRO PANTHENOL CREAM 50GM",
+     "title": "Macro Panthenol Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -23942,7 +23706,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "MOVENTOR ( UNDENATURED COLLAGEN TYPE II + HYALURONIC ACID + BORON ) 30 TABLETS",
+     "title": "Moventor (Undenatured Collagen Type II + Hyaluronic Acid + Boron) 30 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -24228,12 +23992,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "MOIST-1 HYDRATING FOAM CLEANSER FOR OILY SKIN 150ML",
+     "title": "Moist-1 Hydrating Foam Cleanser for Oily Skin 150ml",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     },
     {
-     "title": "MOIST-1 MILKY CLEANSER FOR DRY&NORMAL SKIN 200ML",
+     "title": "Moist-1 Milky Cleanser for DRY&NORMAL Skin 200ml",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -24258,7 +24022,7 @@
      "reason": "commercial_brand_mismatch"
     },
     {
-     "title": "MOIST-1 CICA CREAM 50ML",
+     "title": "Moist-1 Cica Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -24283,7 +24047,7 @@
      "reason": "commercial_brand_mismatch"
     },
     {
-     "title": "MOIST-1 CICA CREAM 50ML",
+     "title": "Moist-1 Cica Cream 50ml",
      "source": "Re3aya Pharmacy",
      "reason": "commercial_brand_mismatch"
     }
@@ -24573,6 +24337,42 @@
    ]
   },
   {
+   "id": 3846,
+   "name": "ميﻼتونين5 مجم فيلم",
+   "englishName": "Melatonin",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Melatonin 5mg 20 Dissolvable Strips",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/pmsLIDRxLjYhVFO82filf_Znsl7N9fmPYaBJlt4CvetKVEFk0fmN5fVm5xGx1_ZvV4oENbfJdCYs_ejcD9Mdeo_ItY-_DLWeKUuFgPYuaU0c7oQvDh8Z-XSqm7gH3clHj8Z2GR7yOhUYDhD_AgVM0Z-DDnGIL_wqyc-tdUntCYGrzWnkVm3J9V5.jpg?v=1798465327",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/melatonin-5mg-20-dissolvable-strips",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
+   "id": 3847,
+   "name": "ميﻼكريست3 مجم",
+   "englishName": "Melacryst",
+   "status": "metadata_pass_needs_visual_review",
+   "exactMatchConfirmed": false,
+   "reviewCandidates": [
+    {
+     "title": "Melacryst 3mg 20oro-dispersible Film",
+     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/LRmTaU6aIflSVxR2xa2HZ44sOAV3tqS7676LS_Iz7_tEOonTRZQ9nA93nbGECs0ShE-9f_tlt4P7Ny1O4KlcGNugtFZQgEsnwBmwYCT0geRE4P30hKAhkeYR3OHtjN2k1o_2AeMD0DMBaikZ-NqWYNswq4AEqlrmsbG8ee_Zo8jAG6ktgr8Wy7F.jpg?v=1798465327",
+     "sourceName": "Re3aya Pharmacy",
+     "productPage": "https://re3ayapharmacy.com/products/melacryst-3mg-20oro-dispersible-film",
+     "score": 0.76,
+     "status": "needs_visual_pack_review"
+    }
+   ],
+   "excluded": []
+  },
+  {
    "id": 3850,
    "name": "ميﻼنوفرى كريم",
    "englishName": "Melanofree",
@@ -24581,7 +24381,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "MELANOFREE CREAM 30 GM",
+     "title": "Melanofree Cream 30 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -24601,12 +24401,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "MELANOFREE CREAM 30 GM",
+     "title": "Melanofree Cream 30 gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "MELANOFREE  Lotion 200ml - White",
+     "title": "MELANOFREE Lotion 200ml - White",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -25127,14 +24927,6 @@
      "productPage": "https://www.bloompharmacy.com/products/now-l-lysine-500-mg-100-capsules",
      "score": 0.82,
      "status": "needs_visual_pack_review"
-    },
-    {
-     "title": "Now Foods vitamin k2 100 mcg Caps",
-     "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/fZmtnQRRnxl3rtrNfL9p5ICRlhI17j5lfO8H0RGL.jpg?v=1735268447",
-     "sourceName": "Re3aya Pharmacy",
-     "productPage": "https://re3ayapharmacy.com/products/now-foods-vitamin-k2-100-mcg-caps",
-     "score": 0.82,
-     "status": "needs_visual_pack_review"
     }
    ],
    "excluded": []
@@ -25332,51 +25124,6 @@
     }
    ],
    "excluded": []
-  },
-  {
-   "id": 3964,
-   "name": "نوفورابيد بنفل س ج",
-   "englishName": "Novorapid",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Novorapid Penfill 100 IU-ml 3 ml - 5 Cartridges",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
-  },
-  {
-   "id": 3965,
-   "name": "نوفورابيد علب",
-   "englishName": "Novorapid",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Novorapid Penfill 100 IU-ml 3 ml - 5 Cartridges",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
-  },
-  {
-   "id": 3966,
-   "name": "نوفورابيد قلم",
-   "englishName": "Novorapid",
-   "status": "needs_corrected_candidate",
-   "exactMatchConfirmed": false,
-   "reviewCandidates": [],
-   "excluded": [
-    {
-     "title": "Novorapid Penfill 100 IU-ml 3 ml - 5 Cartridges",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    }
-   ]
   },
   {
    "id": 3967,
@@ -25701,7 +25448,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "Nexium 40 mg -  28 Tablets",
+     "title": "Nexium 40 mg - 28 Tablets",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/nexium-40-mg-28-tablets-652079.jpg?v=1735258063",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/nexium-40-mg-28-tablets",
@@ -25719,11 +25466,6 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [],
    "excluded": [
-    {
-     "title": "New Age Chlorophyll Liquid Drops",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
     {
      "title": "New Hair Solution 150 Ml",
      "source": "Azzam Pharmacy",
@@ -25776,7 +25518,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "NUTRIVILLE ASHWAGANDHA 30TAB",
+     "title": "Nutriville Ashwagandha 30Tab",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -25801,7 +25543,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "NUTRIVILLE ASHWAGANDHA 30TAB",
+     "title": "Nutriville Ashwagandha 30Tab",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -25826,7 +25568,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "NUTRIVILLE ASHWAGANDHA 30TAB",
+     "title": "Nutriville Ashwagandha 30Tab",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
@@ -25991,7 +25733,7 @@
    "exactMatchConfirmed": false,
    "reviewCandidates": [
     {
-     "title": "HYALO 4 START OINT 30GM",
+     "title": "Hyalo 4 Start Oint 30gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/hyalo4-start-ointment-30g.8e3cd4-768x768.jpg?v=1779751791",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/hyalo-4-start-oint-30gm",
@@ -25999,7 +25741,7 @@
      "status": "needs_visual_pack_review"
     },
     {
-     "title": "HYALO 4 SKIN GEL 30GM",
+     "title": "Hyalo 4 Skin Gel 30gm",
      "imageUrl": "https://cdn.shopify.com/s/files/1/0579/5305/8919/files/hyalo4-skin-gel-30g.a00ac1.jpg?v=1779751770",
      "sourceName": "Re3aya Pharmacy",
      "productPage": "https://re3ayapharmacy.com/products/hyalo-4-skin-gel-30gm",
@@ -26087,12 +25829,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26107,7 +25849,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "title": "Hepta Panthenol Plus Carbamide Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26122,12 +25864,12 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "title": "Hepta Panthenol Plus Carbamide Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE BODY LOTION 120GM",
+     "title": "Hepta Panthenol Plus Carbamide Body Lotion 120gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26147,12 +25889,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26187,12 +25929,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26212,12 +25954,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26237,12 +25979,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26262,12 +26004,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26287,12 +26029,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26312,12 +26054,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26337,12 +26079,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "title": "Hepta Panthenol Plus Carbamide Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
+     "title": "Hepta Panthenol Max Cream for FACE&BODY 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26362,12 +26104,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "title": "Hepta Panthenol Plus Carbamide Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
+     "title": "Hepta Panthenol Max Cream for FACE&BODY 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26387,12 +26129,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "title": "Hepta Panthenol Plus Carbamide Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
+     "title": "Hepta Panthenol Max Cream for FACE&BODY 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26412,12 +26154,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "title": "Hepta Panthenol Plus Carbamide Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
+     "title": "Hepta Panthenol Max Cream for FACE&BODY 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26447,7 +26189,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "HEPTA PANTHENOL MAX CREAM FOR FACE&BODY 50GM",
+     "title": "Hepta Panthenol Max Cream for FACE&BODY 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26467,12 +26209,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26492,12 +26234,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL FACE SERUM 40ML",
+     "title": "Hepta Panthenol Face Serum 40ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Hepta Panthenol Hair Serum with Ceramide and Amino Acids, Frizz Control, Heat Protection, Split End Repair, Hydration and Shine Boost, 100ml",
+     "title": "Hepta Panthenol Hair Mask 300gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26522,7 +26264,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA PANTHENOL PLUS CARBAMIDE CREAM 50GM",
+     "title": "Hepta Panthenol Plus Carbamide Cream 50gm",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26537,7 +26279,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "HEPTA CARBAMIDE BODY WASH FOR DRY TO VERY DRY SKIN 300ML",
+     "title": "Hepta Carbamide Body Wash for Dry to Very Dry Skin 300ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26577,12 +26319,12 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA CARBAMIDE LOTION 120ML",
+     "title": "Hepta Carbamide Lotion 120ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HEPTA CARBAMIDE BODY WASH FOR DRY TO VERY DRY SKIN 300ML",
+     "title": "Hepta Carbamide Body Wash for Dry to Very Dry Skin 300ml",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26612,7 +26354,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Hydroquine 200 mg  - 20 Tablets",
+     "title": "Hydroquine 200 mg - 20 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26632,7 +26374,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HERBALAND KIDS CALCIUM&D3 SUGAR FREE 60GUM",
+     "title": "Herbaland Kids CALCIUM&D3 Sugar Free 60GUM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26652,7 +26394,7 @@
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "HERBALAND KIDS CALCIUM&D3 SUGAR FREE 60GUM",
+     "title": "Herbaland Kids CALCIUM&D3 Sugar Free 60GUM",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26667,7 +26409,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "HAIRVOGINE TRIPLE ACTION FOR HEALTHY HAIR, SKIN & NAILS 30 FILM-COATED TABLETS",
+     "title": "Hairvogine Triple Action for Healthy Hair, Skin & Nails 30 Film-Coated Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -26682,7 +26424,7 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "HAIRVOGINE TRIPLE ACTION FOR HEALTHY HAIR, SKIN & NAILS 30 FILM-COATED TABLETS",
+     "title": "Hairvogine Triple Action for Healthy Hair, Skin & Nails 30 Film-Coated Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
@@ -27069,18 +26811,18 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Wellman 50+",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
      "title": "Wellman Original",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "WELLMAN ORIGINAL 29 NUTRIENTS FOR HEALTH & VITALITY 30 TABLETS",
+     "title": "Wellman Original 29 Nutrients for Health & Vitality 30 Tablets",
      "source": "Re3aya Pharmacy",
+     "reason": "strength_or_stage_not_present_in_catalog"
+    },
+    {
+     "title": "Wellman  Original  30 Tab",
+     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
@@ -27094,18 +26836,13 @@
    "reviewCandidates": [],
    "excluded": [
     {
-     "title": "Wellwoman 50+",
+     "title": "Wellwoman Original 24 Nutrients for Health & Vitality 60 Tablets",
      "source": "Re3aya Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     },
     {
-     "title": "Wellwoman Original30 Capsules",
-     "source": "Re3aya Pharmacy",
-     "reason": "strength_or_stage_not_present_in_catalog"
-    },
-    {
-     "title": "WELLWOMAN ORIGINAL 24 NUTRIENTS FOR HEALTH & VITALITY 60 TABLETS",
-     "source": "Re3aya Pharmacy",
+     "title": "Wellwoman  Original  60 Tab",
+     "source": "Azzam Pharmacy",
      "reason": "strength_or_stage_not_present_in_catalog"
     }
    ]
