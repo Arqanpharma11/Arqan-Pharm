@@ -30095,6 +30095,22 @@
       "attribution": "Re3aya Pharmacy",
       "note": "External candidate preview; image availability and visual package not independently verified."
     },
+    "3160": {
+      "url": "https://raw.githubusercontent.com/Arqanpharma11/Arqan-Pharm/main/assets/product-images/3160.webp",
+      "source": "pics.walgreens.com",
+      "sourcePage": "https://www.walgreens.com/store/c/walgreens-cranberry-500-mg-tablets-(60-days)/ID=300428035-product",
+      "originalImageUrl": "https://pics.walgreens.com/prodimg/649700/900.jpg",
+      "catalogName": "كرانبى اقراص",
+      "englishName": "Cranby",
+      "title": "Cranby كرانبى اقراص",
+      "status": "candidate_preview",
+      "independentlyVerified": false,
+      "shownAsProductThumbnail": true,
+      "matchScore": 1,
+      "matchReason": "ocr",
+      "sha256": "42cb39407c1a170f228978cb03a750ecf200ee3882ea67e98ce031518c550a58",
+      "provenance": "Image downloaded and matched by image discovery bot; commercial reuse license unverified"
+    },
     "3161": {
       "catalogName": "كرايوفيرد اسبراى",
       "englishName": "Craiofird Spray",
