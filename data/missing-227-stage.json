@@ -389,12 +389,15 @@
       "name": "بروبابيوتكس360مجم اقراص",
       "status": "pending",
       "attemptedSources": [
-        "f.nooncdn.com"
+        "f.nooncdn.com",
+        "dinapharmacy.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
-        "sources": [],
-        "note": "Search for Probabiotics 360 mg and Arabic name did not establish exact product.",
+        "date": "2026-12-30",
+        "sources": [
+          "https://dinapharmacy.com/product/360-nutrition-probiotics-14-cap/"
+        ],
+        "note": "Search returned 360 Nutrition Probiotics 14 capsules, not exact Probabiotics 360 mg tablets. Reject candidate.",
         "decision": "held; no image stored"
       }
     },
@@ -421,14 +424,17 @@
       "status": "pending",
       "attemptedSources": [
         "www.rosheta.com",
-        "agpharmacies.com"
+        "agpharmacies.com",
+        "www.dawaagate.com",
+        "new.mtalaatpharmacy.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-30",
         "sources": [
-          "https://agpharmacies.com/product/profer-extra-30-chewable-tablets--d8edc3ec-1acb-4d9b-b7f7-6d3ecd919861"
+          "https://www.dawaagate.com/medicine/profer-extra-30-chewable-pieces",
+          "https://new.mtalaatpharmacy.com/en/products/41788/brofyr-akstra-30-krs"
         ],
-        "note": "30 chewable tablets; catalog tablet matches broadly, pack count and visual not independently confirmed",
+        "note": "Additional listings corroborate 30 chewables but Dawaagate barcode 2664007751136 differs from previously checked AG barcode 2000010000869. Catalog pack count and visual identity remain unconfirmed.",
         "decision": "held; no image stored"
       }
     },
@@ -473,15 +479,17 @@
       "attemptedSources": [
         "www.rosheta.com",
         "www.sallypharmacies.com",
-        "dawasyr.com"
+        "dawasyr.com",
+        "orchidiapharma.com",
+        "www.vezeeta.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-30",
         "sources": [
-          "https://www.sallypharmacies.com/ar/bromoflam-eye-drops-5ml",
-          "https://dawasyr.com/eg/drug/bromoflam-0-09-eye-drops/"
+          "https://orchidiapharma.com/en/galleries/bromoflam-launch-in-egypt",
+          "https://www.vezeeta.com/en-eg/pharmacy/bromoflam-0-09-eye-drops-5-ml"
         ],
-        "note": "Bromoflam Orchidia 0.09% 5 ml found; catalog spelling and discontinued status not confirmed.",
+        "note": "Manufacturer confirms Bromoflam 5 ml Egyptian launch; Vezeeta confirms Orchidia 0.09% 5 ml. Catalog discontinued variant and image bytes not verified.",
         "decision": "held; no image stored"
       }
     },
