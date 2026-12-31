@@ -2759,8 +2759,19 @@
       "name": "ماتركس75مجم كريم",
       "status": "pending",
       "attemptedSources": [
-        "aminpharmacyeg.com"
-      ]
+        "aminpharmacyeg.com",
+        "prima-pharm.com",
+        "www.dawaagate.com"
+      ],
+      "latestEvidence": {
+        "date": "2027-01-01",
+        "sources": [
+          "https://prima-pharm.com/en/product/matrix-cream/",
+          "https://www.dawaagate.com/medicine/matrix-cream-75-gm"
+        ],
+        "note": "Manufacturer and pharmacy database confirm 75 g cream, catalog specifies 75 mg; exact identity held.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3637,
@@ -2832,8 +2843,21 @@
       "name": "ماكسيﻼيت محلول",
       "status": "pending",
       "attemptedSources": [
-        "code-grow.com"
-      ]
+        "code-grow.com",
+        "shop.omranpharmacies.com",
+        "www.dawaagate.com",
+        "quadpharm.com"
+      ],
+      "latestEvidence": {
+        "date": "2027-01-01",
+        "sources": [
+          "https://shop.omranpharmacies.com/ar/collections/vendors?q=Maxilyte",
+          "https://www.dawaagate.com/medicine/maxilyte-drink-solution-240-ml",
+          "https://quadpharm.com/%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9/maxilyte/"
+        ],
+        "note": "240 ml apple variant listed; catalog lacks flavor and volume; image not visually verified.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3697,
@@ -2857,8 +2881,19 @@
       "name": "مايوتونكس -- كبسول",
       "status": "pending",
       "attemptedSources": [
-        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com"
-      ]
+        "api.c0umyt3cda-pharmaove1-p1-public.model-t.cc.commerce.ondemand.com",
+        "seif-online.com",
+        "integrapharmaceuticals.net"
+      ],
+      "latestEvidence": {
+        "date": "2027-01-01",
+        "sources": [
+          "https://seif-online.com/en/mytonex-30-tab",
+          "https://integrapharmaceuticals.net/our-product/"
+        ],
+        "note": "Manufacturer confirms Mytonex tablets, pharmacy 30 tablets; catalog specifies capsules.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3712,
