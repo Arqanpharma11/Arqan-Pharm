@@ -286,15 +286,17 @@
       "status": "pending",
       "attemptedSources": [
         "almasrypharmacy.com",
-        "www.dawaagate.com"
+        "www.dawaagate.com",
+        "pharonline.com",
+        "seif-online.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-31",
         "sources": [
-          "https://almasrypharmacy.com/arabic/icosalip-1-gm-20-caps.html",
-          "https://www.dawaagate.com/medicine/icosalip-1-gm-20-capsules"
+          "https://pharonline.com/dawa/icosalip-5145",
+          "https://seif-online.com/en/icosalip-1-gm-20-cap"
         ],
-        "note": "1 g 20 capsules, catalog says tablets; price reference alone insufficient",
+        "note": "20 soft gelatin capsules correspond to historical 276 EGP listing; catalog specifies tablets. Other pack sizes exist. No exact match.",
         "decision": "held; no image stored"
       }
     },
@@ -330,15 +332,17 @@
       "attemptedSources": [
         "re3ayapharmacy.com",
         "seif-online.com",
-        "pharonline.com"
+        "pharonline.com",
+        "drsamerpharmacy.com",
+        "taypharmacies.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-31",
         "sources": [
-          "https://seif-online.com/ar/bi-profenid-150-mg-20-tab",
-          "https://pharonline.com/dawa/bi-profenid-10366"
+          "https://drsamerpharmacy.com/ar/product/healthy-lifestyle/bi-profenid-150-mg-20-tablets",
+          "https://taypharmacies.com/en/product/865371/bi-profenid-150mg-20tab-2"
         ],
-        "note": "150 mg 20 tablets confirmed; catalog says capsules.",
+        "note": "150 mg 20 scored tablets, catalog specifies capsules.",
         "decision": "held; no image stored"
       }
     },
@@ -407,14 +411,16 @@
       "status": "pending",
       "attemptedSources": [
         "waelsamirpharma.com",
-        "egapteka.com"
+        "egapteka.com",
+        "trendpharm.net"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-31",
         "sources": [
-          "https://egapteka.com/product/prostality-20-capsules-6024"
+          "https://trendpharm.net/product/prostality/",
+          "https://trendpharm.net/content/uploads/2026/11/TrendPharm-Company-Profile-2026.pdf#page=12"
         ],
-        "note": "20 capsules; catalog tablets",
+        "note": "Manufacturer confirms 20 capsules and pack illustration; catalog specifies tablets.",
         "decision": "held; no image stored"
       }
     },
