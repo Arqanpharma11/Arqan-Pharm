@@ -353,15 +353,17 @@
       "attemptedSources": [
         "www.allam-pharmacy-shop.com",
         "rovymedx.net",
-        "pharonline.com"
+        "pharonline.com",
+        "www.mohieldeenpharmacy.com",
+        "egyptiandrugstore.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-31",
         "sources": [
-          "https://rovymedx.net/product/primerose_e/",
-          "https://pharonline.com/dawa/primrose-e-13459"
+          "https://www.mohieldeenpharmacy.com/shop/primrose-e-30-soft-gelatin-capsules-26328?category=225",
+          "https://egyptiandrugstore.com/index.php?product_id=5562&route=product%2Fproduct"
         ],
-        "note": "30 softgel capsules confirmed; catalog says tablets.",
+        "note": "New sources confirm 30 soft gelatin capsules, not catalog tablets.",
         "decision": "held; no image stored"
       }
     },
@@ -467,14 +469,17 @@
       "status": "pending",
       "attemptedSources": [
         "images-na.ssl-images-amazon.com",
-        "www.lotusonline.com"
+        "www.lotusonline.com",
+        "mashpremiere.net",
+        "e-mashshop.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-31",
         "sources": [
-          "https://www.lotusonline.com/ar/products/pregnavix-30-film-coated-tablet"
+          "https://mashpremiere.net/product/pregnavix/",
+          "https://e-mashshop.com/ar/collections/vitamins-supplements/products/pregnavix-30-tablets"
         ],
-        "note": "30 film coated tablets; catalog capsules",
+        "note": "Manufacturer confirms tablet form and brand shop lists 30 tablets, not catalog capsules.",
         "decision": "held; no image stored"
       }
     },
@@ -560,14 +565,17 @@
       "attemptedSources": [
         "www.lotusonline.com",
         "4eshopping.com",
-        "seif-online.com"
+        "seif-online.com",
+        "www.mouradpharmacy.com",
+        "pharmamartgroup.net"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2026-12-31",
         "sources": [
-          "https://seif-online.com/ar/polymart-25-gm-gel"
+          "https://www.mouradpharmacy.com/shop/polymart-topical-gel-25-gm-بوليمارت-جل-25-جم-477347",
+          "https://pharmamartgroup.net/product/polymart/"
         ],
-        "note": "25 g vs catalog 25 ml",
+        "note": "New pharmacy listing confirms 25 g, manufacturer lists 50 g variant; catalog specifies 25 ml. Exact match unconfirmed.",
         "decision": "held; no image stored"
       }
     },
