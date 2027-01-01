@@ -2927,8 +2927,21 @@
       "name": "مورالاكت اقراص -هيربانا",
       "status": "pending",
       "attemptedSources": [
-        "safelife.website"
-      ]
+        "safelife.website",
+        "taypharmacies.com",
+        "www.lotusonline.com",
+        "drug-zoom.com"
+      ],
+      "latestEvidence": {
+        "date": "2027-01-01",
+        "sources": [
+          "https://taypharmacies.com/product/920168/moralact-20hard-gelatin-cap?lang=en",
+          "https://www.lotusonline.com/ar/products/moralact-breastfeeding-health-support-supplement",
+          "https://drug-zoom.com/drug/51192/moralact-capsules%2C-pack-of-20"
+        ],
+        "note": "Three independent listings identify Moralact as 20 capsules; staged catalog name specifies tablets. No exact tablet pack confirmed.",
+        "decision": "held; no image stored"
+      }
     },
     {
       "id": 3727,
