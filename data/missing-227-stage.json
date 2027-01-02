@@ -546,15 +546,19 @@
       "attemptedSources": [
         "www.rosheta.com",
         "www.alserafy.com",
-        "rxmisr.com"
+        "rxmisr.com",
+        "www.esraapharma.com",
+        "www.vezeeta.com",
+        "mohieldeenpharmacy.com"
       ],
       "latestEvidence": {
-        "date": "2026-12-20",
+        "date": "2027-01-02",
         "sources": [
-          "https://www.alserafy.com/products/bengiride-05-mg-30-capsules",
-          "https://rxmisr.com/ar/drug/bengiride-0-5-mg-30-caps-15070"
+          "https://www.esraapharma.com/bengiride-capsules",
+          "https://www.vezeeta.com/en-eg/pharmacy/bengiride-0-5-mg-30-capsules",
+          "https://mohieldeenpharmacy.com/ar/shop/0-5-30-7186?category=248"
         ],
-        "note": "30 capsules, catalog says tablets.",
+        "note": "Manufacturer confirms 0.5 mg capsules; pharmacy sources confirm 30 soft gelatin capsules, barcode 6223004160301. Catalog specifies tablets. No exact match; no image stored.",
         "decision": "held; no image stored"
       }
     },
